@@ -2,17 +2,18 @@
   "format_version": 3,
   "header": {
     "name": "§4R§ce§6c§eo§al§2o§3ur§9fu§5l §rContainers §lBE§r",
-    "description": "Original textures by Vi_Tul\nUI Code by Ashura_temps\n§lJoin Discord! §9discord.gg/zTYjykBHkJ§r",
+    //replaced the \n with a | so now people should be able to see the whole desc at once
+    "description": "Original textures by Vi_Tul  |  UI Code by Ashura_Tepes\n§lJoin Discord! §9discord.gg/zTYjykBHkJ§r",
     "uuid": "994527d4-81ca-46a6-a428-901065b960b3",
-    "version": "1.4.0",
-    "min_engine_version": "1.26.40"
+    "version": "1.5.0",
+    "min_engine_version": "1.26.70"
   },
   "modules": [
     {
       "type": "resources",
       "description": "§3By Vi_Tul",
       "uuid": "20e8d34d-7cb3-47c8-b80e-c2ccd6c50ca2",
-      "version": "1.4.0"
+      "version": "1.5.0"
     }
   ],
   "metadata": {
@@ -21,8 +22,8 @@
       "Vi_Tul",
       "https://www.curseforge.com/members/vi_tul/projects",
       // ui code developer
-      "Ashura_temps",
-      "https://www.planetminecraft.com/member/ashura_tepes/",
+      "Ashura_Tepes",
+      "https://www.curseforge.com/members/ashura_tepes/projects",
       // offical download!
       "https://www.curseforge.com/minecraft-bedrock/texture-packs/recolourful-containers-be"
     ]

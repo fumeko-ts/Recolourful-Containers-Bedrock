@@ -1,0 +1,233 @@
+/**
+// © 2026 Ashura_Tepes  All Rights Reserved.
+//
+// This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
+// Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
+// layout structure, or design.
+//
+// Not allowed:
+//   - Editing the UI (even for private/personal use)
+//   - Using parts of the code or layout in your own pack
+//   - Reuploading, redistributing, or hosting these files elsewhere
+//   - Converting texture packs to Bedrock using this UI
+//
+// By using this project, you agree to these terms.
+*/
+
+/*
+    1. #has_saddle_slot -                      [1] - mule donkey camel_husk camel
+    2. #has_only_carpet_slot -                 [2] - Llama and trader_llama
+    3. #has_horse_armor_and_saddle_slot -      [3] - horse and zombie_horse
+    4. #has_nautilus_armor_and_saddle_slot -   [4] - Nautilus and zombie_Nautilus
+
+    5. #has_only_nautilus_armor_slot -         [5] - appears to be unused?
+    6. #has_carpet_and_saddle_slot -           [6] - appears to be unused?
+    7. #has_only_horse_armor_slot -            [7] - appears to be unused?
+
+    $chest_size is a global that outputs the ammount of chest slots a mount has as a int
+*/
+
+{
+  "namespace": "mount_screen",
+  "mount_panel@container_common.container_details": {
+    "size": [176, 166],
+    "$screen_controls": [
+      {
+        "common_panel@global.empty_panel": {
+          "controls": [
+            { "horse_armor@recolourful_mount.horse_mount": {} }, //horse and zombie_horse
+            { "llama_mount_control@recolourful_mount.llama_mount": {} }, //Llama and trader_llama
+            { "nautilus_armor@recolourful_mount.nautilus_mount": {} }, //Nautilus and zombie_Nautilus
+            { "saddle@recolourful_mount.generic_mount": {} }, // mule donkey camel_husk camel     [currently these use the same texture but it can be changed if needed]
+            {
+              "close_button@global.close_button": {
+                "$close_button_offset": [18, 7]
+              }
+            }
+          ]
+        }
+      },
+      { "extensions@rcc-extensions.mount_screen": {} },
+      {
+        "mount_renderer@global.empty_panel": {
+          "offset": [26, 18],
+          "size": [52, 52],
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "clips_children": "$clip_entity_renderers",
+          "controls": [
+            {
+              "renderer_wrapper@global.empty_panel": {
+                "size": [18, 40],
+                "offset": [0, 18],
+                "layer": 18,
+                "controls": [
+                  {
+                    "mount_entity_renderer@global.custom_renderer": {
+                      "$type": "live_horse_renderer",
+                      "size": ["100%", "100%"],
+                      "animation_reset_name": "screen_animation_reset",
+                      "anims": "$renderer_animations",
+                      "bindings": [{ "binding_name": "#entity_id" }]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "inventory@global.empty_panel": {
+          "size": [97, 71],
+          "anchor_to": "top_right",
+          "anchor_from": "top_right",
+          "controls": [
+            {
+              "inventory_grid@global.empty_grid": {
+                "anchor_to": "bottom_left",
+                "anchor_from": "bottom_left",
+                "$item_collection": "container_items",
+                "collection_name": "$item_collection",
+                "grid_item_template": "jc_container_item.container_item",
+                "grid_dimension_binding": "#inv_grid_dimensions",
+                "$background_control": "mount_screen.slot_collection",
+                "bindings": [{ "binding_name": "#inv_grid_dimensions" }]
+              }
+            }
+          ],
+          "bindings": [{ "binding_name": "#is_chested", "binding_name_override": "#visible" }]
+        }
+      },
+      {
+        "input_contents_stack@global.empty_stack": {
+          "size": [25, 71],
+          "orientation": "vertical",
+          "anchor_to": "top_left",
+          "anchor_from": "top_left",
+          "controls": [
+            { "top_filler@global.empty_panel": { "size": [25, 17] } },
+            {
+              "input_and_underlay_container@global.empty_stack": {
+                "orientation": "horizontal",
+                "size": [25, 54],
+                "controls": [
+                  { "left_filler@global.empty_panel": { "size": [7, 54] } },
+                  {
+                    "input_grids_holder@global.empty_stack": {
+                      "size": [18, 54],
+                      "orientation": "vertical",
+                      "controls": [
+                        {
+                          "top_filler@global.empty_panel": {
+                            "size": [18, "fill"],
+                            "bindings": [
+                              { "binding_name": "#has_only_carpet_slot", "binding_name_override": "#visible" }
+                            ]
+                          }
+                        },
+                        {
+                          "equip_grid@global.empty_grid": {
+                            "max_size": [18, 36],
+                            "min_size": [18, 18],
+                            "collection_name": "horse_equip_items",
+                            "grid_item_template": "mount_screen.container_item",
+                            "grid_dimension_binding": "#equip_grid_dimensions",
+                            "bindings": [{ "binding_name": "#equip_grid_dimensions" }]
+                          }
+                        },
+                        {
+                          "bottom_expanding_filler@global.empty_panel": {
+                            "size": [18, "fill"],
+                            "bindings": [
+                              { "binding_name": "#has_only_carpet_slot", "binding_name_override": "#visible" }
+                            ]
+                          }
+                        },
+                        {
+                          "bottom_filler@global.empty_panel": {
+                            "size": [18, 18],
+                            "bindings": [
+                              { "binding_name": "(not #has_only_carpet_slot)", "binding_name_override": "#visible" }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      { "inventory_section@container_common.inventory_section_with_label": {} }
+    ]
+  },
+  "container_item@global.empty_panel": {
+    "size": [18, 18],
+    "$index|default": 0,
+    "controls": [
+      { "slot@jc_container_item.container_item": { "$item_collection": "horse_equip_items" } },
+      {
+        "saddle_slot@mount_screen.slot_icon_template": {
+          "texture": "assets/sprites/container/slot/saddle",
+          "$binding_name": "#has_saddle_slot"
+        }
+      },
+      {
+        "carpet_slot@mount_screen.slot_icon_template": {
+          "texture": "assets/sprites/container/slot/llama_armor",
+          "$binding_name": "#has_only_carpet_slot"
+        }
+      },
+      {
+        "horse_armor_slot@mount_screen.slot_icon_template": {
+          "texture": "assets/sprites/container/slot/horse_armor",
+          "$binding_name": "#has_horse_armor_and_saddle_slot",
+          "$index": 1
+        }
+      },
+      {
+        "nautilus_armor_slot@mount_screen.slot_icon_template": {
+          "texture": "assets/sprites/container/slot/nautilus_armor",
+          "$binding_name": "#has_nautilus_armor_and_saddle_slot",
+          "$index": 1
+        }
+      }
+    ]
+  },
+  "slot_icon_template@screen_content.image_element": {
+    "layer": 3,
+    "size": [16, 16],
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "$binding_name|default": "#has_saddle_slot",
+    "bindings": [
+      { "binding_name": "$binding_name" },
+      {
+        "binding_type": "collection_details",
+        "binding_collection_name": "horse_equip_items",
+        "binding_name": "#collection_index"
+      },
+      {
+        "binding_type": "collection",
+        "binding_collection_name": "horse_equip_items",
+        "binding_name": "#item_id_aux"
+      },
+      {
+        "binding_type": "view",
+        "binding_condition": "always",
+        "source_property_name": "(((#collection_index = $index) and $binding_name) and (#item_id_aux = -1))",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "slot_collection@screen_content.image_element": {
+    "texture": "assets/variants/mounts/horse",
+    "layer": 2,
+    "uv": [0, 166],
+    "uv_size": [18, 18],
+    "size": [18, 18]
+  }
+}

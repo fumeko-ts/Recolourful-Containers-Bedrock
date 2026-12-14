@@ -1,5 +1,5 @@
 /**
-// © 2026 ashura_temps,    All Rights Reserved.
+// © 2026 Ashura_Tepes  All Rights Reserved.
 //
 // This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
 // Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
@@ -23,13 +23,13 @@
       { "extensions@rcc-extensions.cartography_screen": {} },
       {
         "compass@screen_content.image_element": {
-          "texture": "assets/variants/animated/compass.png",
+          "texture": "assets/variants/animated/compass",
           "size": [21, 21],
           "layer": 5,
+          "uv_size": [21, 21],
           "offset": [-7, 6],
           "animation_reset_name": "screen_animation_reset",
-          "uv_size": [21, 21],
-          "uv": "@compass.compass_0",
+          "uv": "@recolourful_animations.cartography_compass_0",
           "anchor_from": "top_right",
           "anchor_to": "top_right",
           "disable_anim_fast_forward": true
@@ -168,12 +168,10 @@
             {
               "error@screen_content.image_element": {
                 "size": [28, 21],
-                "uv": [226, 132],
-                "uv_size": [28, 21],
                 "anchor_from": "bottom_right",
                 "anchor_to": "bottom_right",
                 "layer": 4,
-                "texture": "assets/sprites/cartography_table.png"
+                "texture": "assets/sprites/container/cartography_table/error"
               }
             }
           ],
@@ -204,9 +202,7 @@
           ]
         }
       },
-      {
-        "inventory_and_hotbar@container_common.container_bottom_section": {}
-      }
+      { "inventory_section@container_common.inventory_section_with_label": {} }
     ]
   },
   "map_image@global.empty_image": {

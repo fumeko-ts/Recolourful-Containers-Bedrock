@@ -1,5 +1,5 @@
 /**
-// © 2026 ashura_temps,    All Rights Reserved.
+// © 2026 Ashura_Tepes  All Rights Reserved.
 //
 // This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
 // Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
@@ -51,9 +51,7 @@
           ]
         }
       },
-      {
-        "inventory_and_hotbar@container_common.container_bottom_section": {}
-      }
+      { "inventory_section@container_common.inventory_section_with_label": {} }
     ]
   }
 }

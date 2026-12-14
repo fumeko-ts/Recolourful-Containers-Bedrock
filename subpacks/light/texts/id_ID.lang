@@ -40,6 +40,7 @@ atemp.trade.index:_2= - Murid
 atemp.trade.index:_3= - Pekerja Harian
 atemp.trade.index:_4= - Pakar
 atemp.trade.index:_5= - Master
+
 tile.shulkerBoxWhite.name=§f§rKotak Shulker Putih 
 tile.shulkerBoxOrange.name=§p§rKotak Shulker Oranye 
 tile.shulkerBoxMagenta.name=§5§rKotak Shulker Magenta 
@@ -114,6 +115,7 @@ action.interact.wax_off=§8Lilin Nonaktif
 action.interact.drop_item=§8Jatuhkan Item
 action.interact.allay=§8Berikan item ke Allay
 action.interact.exit.raft=§8Tinggalkan Rakit
+
 item.bundle=§z§rBundel
 item.black_bundle=§0§rBundel Hitam
 item.white_bundle=§f§rBundel Putih
@@ -134,9 +136,36 @@ item.cyan_bundle=§3§rBundel Sian
 
 container.enchant.clue=%s §r. . . ?
 
-atemp.recipe_book.searchBox=§oCari...
+atemp.recipe_book.searchBox=Cari...
+
 ashur.tab.items=Lain-lain
 ashur.tab.nature=Alam
 ashur.tab.equipment=Peralatan
 ashur.tab.construction=Konstruksi
 ashur.tab.search=Cari
+
+item.chest_boat.pale_oak.name=§f§rPerahu Ek Pucat dengan Peti 
+item.chest_boat.oak.name=§7§rPerahu Ek dengan Peti 
+item.chest_boat.spruce.name=§0§rPerahu Spruce dengan Peti 
+item.chest_boat.birch.name=§v§rPerahu Betula dengan Peti 
+item.chest_boat.jungle.name=§2§rPerahu Rimba dengan Peti 
+item.chest_boat.acacia.name=§6§rPerahu Akasia dengan Peti 
+item.chest_boat.big_oak.name=§8§rPerahu Ek Gelap dengan Peti 
+item.chest_boat.mangrove.name=§c§rPerahu Bakau dengan Peti 
+item.chest_boat.cherry.name=§d§rPerahu Sakura dengan Peti 
+item.chest_boat.poplar.name=§a§rPerahu dengan Peti Poplar 
+
+atemp.recipebook.next_page=Halaman Berikutnya
+atemp.recipebook.previous_page=Halaman Sebelumnya
+atemp.recipebook.toggleRecipes.all=Menampilkan Semua
+atemp.recipebook.toggleRecipes.blastable=Dapat Dilebur
+atemp.recipebook.toggleRecipes.craftable=Dapat Dibuat
+atemp.recipebook.toggleRecipes.smeltable=Dapat Dibakar
+atemp.recipebook.toggleRecipes.smokable=Dapat Diasap
+
+tile.exposed_copper_chest.name=§e§rPeti Tembaga Terbuka 
+tile.weathered_copper_chest.name=§w§rPeti Tembaga Usang 
+tile.oxidized_copper_chest.name=§x§rPeti Tembaga Teroksidasi 
+tile.waxed_exposed_copper_chest.name=§e§rPeti Tembaga Terbuka Berlapis Lilin 
+tile.waxed_weathered_copper_chest.name=§w§rPeti Tembaga Usang Berlapis Lilin 
+tile.waxed_oxidized_copper_chest.name=§x§rPeti Tembaga Teroksidasi Berlapis Lilin 

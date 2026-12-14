@@ -26,7 +26,7 @@ atemp.entity.id::lb:.villager=Kütüphaneci
 atemp.entity.id::sh:.villager=Çoban
 atemp.entity.id::tl:.villager=Alet Yapımcısı
 atemp.entity.id::ws:.villager=Silâhtar
-atemp.entity.id::ms:.villager=Mason
+atemp.entity.id::ms:.villager=Taşçı
 atemp.entity.villager.unskilled=Vasıfsız Köylü
 entity.wandering_trader.name=§zGezgin Tüccar
 ashur.mode.manifest=Açık Mod
@@ -40,6 +40,7 @@ atemp.trade.index:_2= - Çırak
 atemp.trade.index:_3= - Kalfa
 atemp.trade.index:_4= - Uzman
 atemp.trade.index:_5= - Usta
+
 tile.shulkerBoxWhite.name=§f§rBeyaz Shulker Kutusu 
 tile.shulkerBoxOrange.name=§p§rTuruncu Shulker Kutusu 
 tile.shulkerBoxMagenta.name=§5§rEflatun Shulker Kutusu 
@@ -57,6 +58,7 @@ tile.shulkerBoxGreen.name=§2§rYeşil Shulker Kutusu
 tile.shulkerBoxRed.name=§c§rKırmızı Shulker Kutusu 
 tile.shulkerBoxBlack.name=§0§rSiyah Shulker Kutusu 
 container.shulkerbox=§z§rShulker Kutusu 
+
 item.bundle=§z§rPaket
 item.black_bundle=§0§rSiyah Paket
 item.white_bundle=§f§rBeyaz Paket
@@ -76,9 +78,36 @@ item.purple_bundle=§5§rMor Paket
 item.cyan_bundle=§3§rCamgöbeği Paket
 
 container.enchant.clue=%s §r. . . ?
-atemp.recipe_book.searchBox=§oAra...
+atemp.recipe_book.searchBox=Ara...
+
 ashur.tab.items=Çeşitli
 ashur.tab.nature=Doğa
 ashur.tab.equipment=Ekipman
 ashur.tab.construction=İnşaat
 ashur.tab.search=Ara
+
+item.chest_boat.pale_oak.name=§f§rSandıklı Soluk Meşe Teknesi 
+item.chest_boat.oak.name=§7§rSandıklı Meşe Tekne 
+item.chest_boat.spruce.name=§0§rSandıklı Ladin Tekne 
+item.chest_boat.birch.name=§v§rSandıklı Huş Ağacından Tekne 
+item.chest_boat.jungle.name=§2§rSandıklı Büyük Orman Tekne 
+item.chest_boat.acacia.name=§6§rSandıklı Akasya Tekne 
+item.chest_boat.big_oak.name=§8§rSandıklı Koyu Meşe Tekne 
+item.chest_boat.mangrove.name=§c§rSandıklı Mangrov Tekne 
+item.chest_boat.cherry.name=§d§rKiraz Sandıklı Tekne 
+item.chest_boat.poplar.name=§a§rKavak Sandıklı Tekne 
+
+atemp.recipebook.next_page=Sonraki Sayfa
+atemp.recipebook.previous_page=Önceki Sayfa
+atemp.recipebook.toggleRecipes.all=Tamamı Gösteriliyor
+atemp.recipebook.toggleRecipes.blastable=Eritilebilen Madenler Gösteriliyor
+atemp.recipebook.toggleRecipes.craftable=Üretilebilenler Gösteriliyor
+atemp.recipebook.toggleRecipes.smeltable=Eritilebilenler Gösteriliyor
+atemp.recipebook.toggleRecipes.smokable=Pişirilebilen Etler Gösteriliyor
+
+tile.exposed_copper_chest.name=§e§rÇıplak Bakır Sandık 
+tile.weathered_copper_chest.name=§w§rYıpranmış Bakır Sandık 
+tile.oxidized_copper_chest.name=§x§rOksitlenmiş Bakır Sandık 
+tile.waxed_exposed_copper_chest.name=§e§rMumlu Çıplak Bakır Sandık 
+tile.waxed_weathered_copper_chest.name=§w§rMumlu Yıpranmış Bakır Sandık 
+tile.waxed_oxidized_copper_chest.name=§x§rMumlu Oksitlenmiş Bakır Sandık 

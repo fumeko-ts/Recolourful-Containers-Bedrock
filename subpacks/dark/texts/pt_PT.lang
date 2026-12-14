@@ -40,6 +40,7 @@ atemp.trade.index:_2= - Aprendiz
 atemp.trade.index:_3= - Artífice
 atemp.trade.index:_4= - Especialista
 atemp.trade.index:_5= - Mestre
+
 tile.shulkerBoxWhite.name=§f§rCaixa de Shulker Branca 
 tile.shulkerBoxOrange.name=§p§rCaixa de Shulker Cor de Laranja 
 tile.shulkerBoxMagenta.name=§5§rCaixa de Shulker Magenta 
@@ -57,6 +58,7 @@ tile.shulkerBoxGreen.name=§2§rCaixa de Shulker Verde
 tile.shulkerBoxRed.name=§c§rCaixa de Shulker Vermelha 
 tile.shulkerBoxBlack.name=§0§rCaixa de Shulker Preta 
 container.shulkerbox=§z§rCaixa de Shulker 
+
 item.bundle=§z§rPacote
 item.black_bundle=§0§rPacote Preto
 item.white_bundle=§f§rPacote Branco
@@ -76,9 +78,36 @@ item.purple_bundle=§5§rPacote Roxo
 item.cyan_bundle=§3§rPacote Ciano
 
 container.enchant.clue=%s §r. . . ?
-atemp.recipe_book.searchBox=§oPesquisar...
+atemp.recipe_book.searchBox=Pesquisar...
+
 ashur.tab.items=Diversos
 ashur.tab.nature=Natureza
 ashur.tab.equipment=Equipamento
 ashur.tab.construction=Construção
 ashur.tab.search=Pesquisar
+
+item.chest_boat.pale_oak.name=§f§rBarco com Baú de Carvalho Pálido 
+item.chest_boat.oak.name=§7§rBarco de Carvalho com Baú 
+item.chest_boat.spruce.name=§0§rBarco de Abeto com Baú 
+item.chest_boat.birch.name=§v§rBarco de Bétula com Baú 
+item.chest_boat.jungle.name=§2§rBarco da Selva com Baú 
+item.chest_boat.acacia.name=§6§rBarco de Acácia com Baú 
+item.chest_boat.big_oak.name=§8§rBarco de Carvalho Escuro com Baú 
+item.chest_boat.mangrove.name=§c§rBarco de Mangue com Baú 
+item.chest_boat.cherry.name=§d§rBarco de Cerejeira com Baú 
+item.chest_boat.poplar.name=§a§rBarco de Choupo com Baú 
+
+atemp.recipebook.next_page=Página seguinte
+atemp.recipebook.previous_page=Página anterior
+atemp.recipebook.toggleRecipes.all=Todas
+atemp.recipebook.toggleRecipes.blastable=Possíveis
+atemp.recipebook.toggleRecipes.craftable=Possíveis
+atemp.recipebook.toggleRecipes.smeltable=Possíveis
+atemp.recipebook.toggleRecipes.smokable=Possíveis
+
+tile.exposed_copper_chest.name=§e§rBaú de Cobre Exposto 
+tile.weathered_copper_chest.name=§w§rBaú de Cobre Desgastado 
+tile.oxidized_copper_chest.name=§x§rBaú de Cobre Oxidado 
+tile.waxed_exposed_copper_chest.name=§e§rBaú de Cobre Exposto Encerado 
+tile.waxed_weathered_copper_chest.name=§w§rBaú de Cobre Desgastado Encerado 
+tile.waxed_oxidized_copper_chest.name=§x§rBaú de Cobre Oxidado Encerado 

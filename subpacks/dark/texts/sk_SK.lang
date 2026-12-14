@@ -40,6 +40,7 @@ atemp.trade.index:_2= - Učeň
 atemp.trade.index:_3= - Tovariš
 atemp.trade.index:_4= - Odborník
 atemp.trade.index:_5= - Majster
+
 tile.shulkerBoxWhite.name=§f§rBiela škatuľa shulkera 
 tile.shulkerBoxOrange.name=§p§rOranžová škatuľa shulkera 
 tile.shulkerBoxMagenta.name=§5§rPurpurová škatuľa shulkera 
@@ -57,6 +58,7 @@ tile.shulkerBoxGreen.name=§2§rZelená škatuľa shulkera
 tile.shulkerBoxRed.name=§c§rČervená škatuľa shulkera 
 tile.shulkerBoxBlack.name=§0§rČierna škatuľa shulkera 
 container.shulkerbox=§z§rŠkatuľa shulkera 
+
 item.bundle=§z§rBalík
 item.black_bundle=§0§rČierny balík
 item.white_bundle=§f§rBiely balík
@@ -76,9 +78,36 @@ item.purple_bundle=§5§rFialový balík
 item.cyan_bundle=§3§rAzúrový balík
 
 container.enchant.clue=%s §r. . . ?
-atemp.recipe_book.searchBox=§oHľadať...
+atemp.recipe_book.searchBox=Hľadať...
+
 ashur.tab.items=Rôzne
 ashur.tab.nature=Príroda
 ashur.tab.equipment=Výbava
 ashur.tab.construction=Stavba
 ashur.tab.search=Hľadať
+
+item.chest_boat.pale_oak.name=§f§rČln s truhlicou z bledého duba 
+item.chest_boat.oak.name=§7§rDubový čln s truhlicou 
+item.chest_boat.spruce.name=§0§rSmrekový čln s truhlicou 
+item.chest_boat.birch.name=§v§rBrezový čln s truhlicou 
+item.chest_boat.jungle.name=§2§rČln z tropického dreva s truhlicou 
+item.chest_boat.acacia.name=§6§rAgátový čln s truhlicou 
+item.chest_boat.big_oak.name=§8§rČln z tmavého duba s truhlicou 
+item.chest_boat.mangrove.name=§c§rMangrovový čln s truhlicou 
+item.chest_boat.cherry.name=§d§rČerešňový čln s truhlicou 
+item.chest_boat.poplar.name=§a§rTopoľový čln s truhlicou 
+
+atemp.recipebook.next_page=Nasledujúca strana
+atemp.recipebook.previous_page=Predchádzajúca strana
+atemp.recipebook.toggleRecipes.all=Zobrazuje sa všetko
+atemp.recipebook.toggleRecipes.blastable=Zobrazujú sa vytaviteľné
+atemp.recipebook.toggleRecipes.craftable=Zobrazujú sa vyrobiteľné
+atemp.recipebook.toggleRecipes.smeltable=Zobrazujú sa vypáliteľné
+atemp.recipebook.toggleRecipes.smokable=Zobrazujú sa vyúditeľné
+
+tile.exposed_copper_chest.name=§e§rOdkrytá medená truhlica 
+tile.weathered_copper_chest.name=§w§rZvetraná medená truhlica 
+tile.oxidized_copper_chest.name=§x§rZoxidovaná medená truhlica 
+tile.waxed_exposed_copper_chest.name=§e§rVoskovaná odkrytá medená truhlica 
+tile.waxed_weathered_copper_chest.name=§w§rVoskovaná zvetraná medená truhlica 
+tile.waxed_oxidized_copper_chest.name=§x§rVoskovaná zoxidovaná medená truhlica 

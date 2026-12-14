@@ -40,6 +40,7 @@ atemp.trade.index:_2= - 学徒
 atemp.trade.index:_3= - 熟手
 atemp.trade.index:_4= - 专家
 atemp.trade.index:_5= - 大师
+
 tile.shulkerBoxWhite.name=§f§r白色潜影盒 
 tile.shulkerBoxOrange.name=§p§r橙色潜影盒 
 tile.shulkerBoxMagenta.name=§5§r品红色潜影盒 
@@ -57,6 +58,7 @@ tile.shulkerBoxGreen.name=§2§r绿色潜影盒
 tile.shulkerBoxRed.name=§c§r红色潜影盒 
 tile.shulkerBoxBlack.name=§0§r黑色潜影盒 
 container.shulkerbox=§z§r潜影盒 
+
 item.bundle=§z§r同捆包
 item.black_bundle=§0§r黑色收纳袋
 item.white_bundle=§f§r白色收纳袋
@@ -76,9 +78,36 @@ item.purple_bundle=§5§r紫色收纳袋
 item.cyan_bundle=§3§r青色收纳袋
 
 container.enchant.clue=%s §r. . . ?
-atemp.recipe_book.searchBox=§o搜索...
+atemp.recipe_book.searchBox=搜索...
+
 ashur.tab.items=杂项
 ashur.tab.nature=自然
 ashur.tab.equipment=装备
 ashur.tab.construction=建筑
 ashur.tab.search=搜索
+
+item.chest_boat.pale_oak.name=§f§r苍白橡木运输船 
+item.chest_boat.oak.name=§7§r橡木运输船 
+item.chest_boat.spruce.name=§0§r云杉木运输船 
+item.chest_boat.birch.name=§v§r白桦木运输船 
+item.chest_boat.jungle.name=§2§r丛林木运输船 
+item.chest_boat.acacia.name=§6§r金合欢木运输船 
+item.chest_boat.big_oak.name=§8§r深色橡木运输船 
+item.chest_boat.mangrove.name=§c§r红树木运输船 
+item.chest_boat.cherry.name=§d§r樱花木运输船 
+item.chest_boat.poplar.name=§a§r白杨木运输船 
+
+atemp.recipebook.next_page=下一页
+atemp.recipebook.previous_page=上一页
+atemp.recipebook.toggleRecipes.all=显示全部
+atemp.recipebook.toggleRecipes.blastable=仅显示可冶炼
+atemp.recipebook.toggleRecipes.craftable=仅显示可合成
+atemp.recipebook.toggleRecipes.smeltable=仅显示可烧炼
+atemp.recipebook.toggleRecipes.smokable=仅显示可熏制
+
+tile.exposed_copper_chest.name=§e§r斑驳铜箱子 
+tile.weathered_copper_chest.name=§w§r风化铜箱子 
+tile.oxidized_copper_chest.name=§x§r氧化铜箱子 
+tile.waxed_exposed_copper_chest.name=§e§r涂蜡斑驳铜箱子 
+tile.waxed_weathered_copper_chest.name=§w§r涂蜡风化铜箱子 
+tile.waxed_oxidized_copper_chest.name=§x§r涂蜡氧化铜箱子 

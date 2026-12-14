@@ -40,6 +40,7 @@ atemp.trade.index:_2= - Terminator
 atemp.trade.index:_3= - Czeladnik
 atemp.trade.index:_4= - Ekspert
 atemp.trade.index:_5= - Mistrz
+
 tile.shulkerBoxWhite.name=§f§rBiała shulkerowa skrzynia 
 tile.shulkerBoxOrange.name=§p§rPomarańczowa shulkerowa skrzynia 
 tile.shulkerBoxMagenta.name=§5§rPurpurowa shulkerowa skrzynia 
@@ -57,6 +58,7 @@ tile.shulkerBoxGreen.name=§2§rZielona shulkerowa skrzynia
 tile.shulkerBoxRed.name=§c§rCzerwona shulkerowa skrzynia 
 tile.shulkerBoxBlack.name=§0§rCzarna shulkerowa skrzynia 
 container.shulkerbox=§z§rShulkerowa skrzynia 
+
 item.bundle=§z§rZestaw
 item.black_bundle=§0§rCzarny zestaw
 item.white_bundle=§f§rBiały zestaw
@@ -76,9 +78,36 @@ item.purple_bundle=§5§rFioletowy zestaw
 item.cyan_bundle=§3§rBłękitny zestaw
 
 container.enchant.clue=%s §r. . . ?
-atemp.recipe_book.searchBox=§oSzukaj...
+atemp.recipe_book.searchBox=Szukaj...
+
 ashur.tab.items=Różne
 ashur.tab.nature=Natura
 ashur.tab.equipment=Wyposażenie
 ashur.tab.construction=Budownictwo
 ashur.tab.search=Szukaj
+
+item.chest_boat.pale_oak.name=§f§rŁódka z bladego dębu ze skrzynią 
+item.chest_boat.oak.name=§7§rDębowa łódka ze skrzynią 
+item.chest_boat.spruce.name=§0§rŚwierkowa łódka ze skrzynią 
+item.chest_boat.birch.name=§v§rBrzozowa łódka ze skrzynią 
+item.chest_boat.jungle.name=§2§rŁódka z drewna tropikalnego ze skrzynią 
+item.chest_boat.acacia.name=§6§rAkacjowa łódka ze skrzynią 
+item.chest_boat.big_oak.name=§8§rCiemna dębowa łódka ze skrzynią 
+item.chest_boat.mangrove.name=§c§rMangrowcowa łódka ze skrzynią 
+item.chest_boat.cherry.name=§d§rWiśniowa łódka ze skrzynią 
+item.chest_boat.poplar.name=§a§rTopolowa łódka ze skrzynią 
+
+atemp.recipebook.next_page=Następna strona
+atemp.recipebook.previous_page=Poprzednia strona
+atemp.recipebook.toggleRecipes.all=Pokazuje wszystkie
+atemp.recipebook.toggleRecipes.blastable=Pokazuje wytapialne
+atemp.recipebook.toggleRecipes.craftable=Pokazuje wytwarzalne
+atemp.recipebook.toggleRecipes.smeltable=Pokazuje przetwarzalne
+atemp.recipebook.toggleRecipes.smokable=Pokazuje wędzalne
+
+tile.exposed_copper_chest.name=§e§rOdsłonięta miedziana skrzynia 
+tile.weathered_copper_chest.name=§w§rZwietrzała miedziana skrzynia 
+tile.oxidized_copper_chest.name=§x§rUtleniona miedziana skrzynia 
+tile.waxed_exposed_copper_chest.name=§e§rWoskowana odsłonięta miedziana skrzynia 
+tile.waxed_weathered_copper_chest.name=§w§rWoskowana zwietrzała miedziana skrzynia 
+tile.waxed_oxidized_copper_chest.name=§x§rWoskowana utleniona miedziana skrzynia 

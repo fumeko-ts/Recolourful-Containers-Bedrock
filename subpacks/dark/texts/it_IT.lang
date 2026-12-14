@@ -40,6 +40,7 @@ atemp.trade.index:_2= - Apprendista
 atemp.trade.index:_3= - Specialista
 atemp.trade.index:_4= - Esperto
 atemp.trade.index:_5= - Maestro
+
 tile.shulkerBoxWhite.name=§f§rCassa Shulker bianca 
 tile.shulkerBoxOrange.name=§p§rCassa Shulker arancione 
 tile.shulkerBoxMagenta.name=§5§rCassa Shulker magenta 
@@ -57,6 +58,7 @@ tile.shulkerBoxGreen.name=§2§rCassa Shulker verde
 tile.shulkerBoxRed.name=§c§rCassa Shulker rossa 
 tile.shulkerBoxBlack.name=§0§rCassa Shulker nera 
 container.shulkerbox=§z§rCassa Shulker 
+
 item.bundle=§z§rBundle
 item.black_bundle=§0§rBundle nero
 item.white_bundle=§f§rBundle bianco
@@ -76,9 +78,36 @@ item.purple_bundle=§5§rBundle viola
 item.cyan_bundle=§3§rBundle ciano
 
 container.enchant.clue=%s §r. . . ?
-atemp.recipe_book.searchBox=§oCerca...
+atemp.recipe_book.searchBox=Cerca...
+
 ashur.tab.items=Varie
 ashur.tab.nature=Natura
 ashur.tab.equipment=Equipaggiamento
 ashur.tab.construction=Costruzione
 ashur.tab.search=Cerca
+
+item.chest_boat.pale_oak.name=§f§rBarca di quercia pallida con baule 
+item.chest_boat.oak.name=§7§rBarca di quercia con baule 
+item.chest_boat.spruce.name=§0§rBarca in abete con baule 
+item.chest_boat.birch.name=§v§rBarca in betulla con baule 
+item.chest_boat.jungle.name=§2§rBarca della giungla con baule 
+item.chest_boat.acacia.name=§6§rBarca in acacia con baule 
+item.chest_boat.big_oak.name=§8§rBarca di quercia scura con baule 
+item.chest_boat.mangrove.name=§c§rBarca in mangrovia con baule 
+item.chest_boat.cherry.name=§d§rBarca di ciliegio con baule 
+item.chest_boat.poplar.name=§a§rBarca di pioppo con baule 
+
+atemp.recipebook.next_page=Pagina successiva
+atemp.recipebook.previous_page=Pagina precedente
+atemp.recipebook.toggleRecipes.all=Tutte le ricette
+atemp.recipebook.toggleRecipes.blastable=Fusioni realizzabili
+atemp.recipebook.toggleRecipes.craftable=Ricette realizzabili
+atemp.recipebook.toggleRecipes.smeltable=Cotture realizzabili
+atemp.recipebook.toggleRecipes.smokable=Affumicature realizzabili
+
+tile.exposed_copper_chest.name=§e§rBaule di rame esposto 
+tile.weathered_copper_chest.name=§w§rBaule di rame corroso 
+tile.oxidized_copper_chest.name=§x§rBaule di rame ossidato 
+tile.waxed_exposed_copper_chest.name=§e§rBaule di rame esposto cerato 
+tile.waxed_weathered_copper_chest.name=§w§rBaule di rame corroso cerato 
+tile.waxed_oxidized_copper_chest.name=§x§rBaule di rame ossidato cerato 

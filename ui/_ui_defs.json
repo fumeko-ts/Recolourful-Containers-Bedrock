@@ -1,38 +1,44 @@
 {
-  "ui_defs": [
+  "ui_defs": [                                          
     // core
-    "ui/ashur/common/bundle.atemp",
-    "ui/ashur/common/container_common.atemp",
     "ui/ashur/common/global.atemp",
     "ui/ashur/common/safezone.atemp",
     "ui/ashur/common/screen_content.atemp",
+    "ui/ashur/common/container_common.atemp",
+    "ui/ashur/common/bundle.atemp",
 
     // elements
     "ui/ashur/common/elements/button_mappings.atemp",
+    "ui/ashur/common/elements/toggle.atemp",
+    "ui/ashur/common/elements/scroll_panel.atemp",
+    "ui/ashur/common/elements/text_edit_area.atemp",
+    "ui/ashur/common/elements/jc_container_item.atemp",
+    "ui/ashur/common/elements/stack_splitting_overlay.atemp",
     "ui/ashur/common/elements/crafting_common.atemp",
     "ui/ashur/common/elements/crafting_textures.atemp",
+    "ui/ashur/common/elements/recipe_book.atemp",
+    "ui/ashur/common/elements/survival_recipe_grid.atemp",
     "ui/ashur/common/elements/creative_recipe_item.atemp",
     "ui/ashur/common/elements/enchant_button.atemp",
-    "ui/ashur/common/elements/jc_container_item.atemp",
-    "ui/ashur/common/elements/recipe_book.atemp",                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               "\u0075\u0070\u0064\u0061\u0074\u0065\u002d\u006c\u006f\u0067\u0073\u002e\u0074\u0078\u0074",
-    "ui/ashur/common/elements/scroll_panel.atemp",
-    "ui/ashur/common/elements/selected_trade_invalid.atemp",
-    "ui/ashur/common/elements/stack_splitting_overlay.atemp",
-    "ui/ashur/common/elements/survival_recipe_grid.atemp",
-    "ui/ashur/common/elements/text_edit_area.atemp",
-    "ui/ashur/common/elements/toggle.atemp",
     "ui/ashur/common/elements/trade_global.atemp",
+    "ui/ashur/common/elements/selected_trade_invalid.atemp",                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    "\u0075\u0070\u0064\u0061\u0074\u0065\u002d\u006c\u006f\u0067\u0073\u002e\u0074\u0078\u0074",
 
     // compatibility
     "ui/ashur/common/compatibility/extensions.atemp",
-    "ui/ashur/common/compatibility/advanced/compatibility_common.atemp",
-    "ui/ashur/common/compatibility/advanced/compatibility_container_item.atemp",
     "ui/ashur/common/compatibility/advanced/compatibility_variables.atemp",
-    "ui/ashur/common/compatibility/bridges/beveled_buttons_bridge.atemp",
+    "ui/ashur/common/compatibility/advanced/compatibility_container_item.atemp",
+    "ui/ashur/common/compatibility/advanced/compatibility_common.atemp",
+
+    // pack specific compatibility
     "ui/ashur/common/compatibility/bridges/deesse_ui_bridge.atemp",
+    "ui/ashur/common/compatibility/bridges/container_utilities_bridge.atemp",
     "ui/ashur/common/compatibility/bridges/jei_layout_bridge.atemp",
+    //"ui/ashur/common/compatibility/bridges/advanced_container_bridge.atemp",
 
     // screens
+    "ui/ashur/inventory_screen.atemp",
+    "ui/ashur/creative_inventory.atemp",
+    "ui/ashur/crafting_screen.atemp",
     "ui/ashur/anvil_screen.atemp",
     "ui/ashur/barrel_screen.atemp",
     "ui/ashur/beacon_screen.atemp",
@@ -40,18 +46,15 @@
     "ui/ashur/brewing_stand_screen.atemp",
     "ui/ashur/cartography_screen.atemp",
     "ui/ashur/crafter_screen.atemp",
-    "ui/ashur/crafting_screen.atemp",
-    "ui/ashur/creative_inventory.atemp",
     "ui/ashur/dispenser_screen.atemp",
-    "ui/ashur/double_chest_screen.atemp",
     "ui/ashur/dropper_screen.atemp",
-    "ui/ashur/enchanting_screen.atemp",
+    "ui/ashur/double_chest_screen.atemp",
     "ui/ashur/ender_chest_screen.atemp",
+    "ui/ashur/enchanting_screen.atemp",
     "ui/ashur/furnace_screen.atemp",
     "ui/ashur/grindstone_screen.atemp",
     "ui/ashur/hopper_screen.atemp",
-    "ui/ashur/horse_screen.atemp",
-    "ui/ashur/inventory_screen.atemp",
+    "ui/ashur/mount_screen.atemp",
     "ui/ashur/loom_screen.atemp",
     "ui/ashur/shulker_screen.atemp",
     "ui/ashur/small_chest_screen.atemp",
@@ -60,28 +63,14 @@
     "ui/ashur/stonecutter_screen.atemp",
     "ui/ashur/trading_screen.atemp",
 
-    // vi_tul
+    // vi_tul - recolourful specific files
     "ui/ashur/vi_tul/recolourful_bundle.atemp",
-    "ui/ashur/vi_tul/recolourful_chest.atemp",
+    "ui/ashur/vi_tul/recolourful_small_chest.atemp",
     "ui/ashur/vi_tul/recolourful_double_chest.atemp",
     "ui/ashur/vi_tul/recolourful_hover_text.atemp",
     "ui/ashur/vi_tul/recolourful_mount.atemp",
     "ui/ashur/vi_tul/recolourful_shulker.atemp",
     "ui/ashur/vi_tul/recolourful_villager.atemp",
-    //animations
-    "ui/ashur/vi_tul/animations/anvil_hammer.atemp",
-    "ui/ashur/vi_tul/animations/compass.atemp",
-    "ui/ashur/vi_tul/animations/ender_eye_animation.atemp",
-    "ui/ashur/vi_tul/animations/portal.atemp",
-    "ui/ashur/vi_tul/animations/sawblade.atemp",
-    "ui/ashur/vi_tul/animations/dispenser_bow.atemp",
-    "ui/ashur/vi_tul/animations/dropper_pistons.atemp",
-    "ui/ashur/vi_tul/animations/smithing_hammer.atemp",
-    "ui/ashur/vi_tul/animations/villager_animation.atemp",
-    //mount variants
-    "ui/ashur/vi_tul/mounts/horse_screen.atemp",
-    "ui/ashur/vi_tul/mounts/llama_screen.atemp",
-    "ui/ashur/vi_tul/mounts/nautilus_screen.atemp",
-    "ui/ashur/vi_tul/mounts/saddle_misc.atemp"
+    "ui/ashur/vi_tul/recolourful_animations.atemp"
   ]
 }

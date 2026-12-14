@@ -1,0 +1,33 @@
+name: Release
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  TZ: UTC
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build
+        run: |
+          SHORT=$(git rev-parse --short=7 HEAD)
+          FILE=Recolourful-Containers-BE-gh-release-$SHORT.mcpack
+          git ls-files | grep -Ev '(^|/)\.git|\.md$|^LICENSE$' | sort > /tmp/files.txt
+          xargs -d '\n' -a /tmp/files.txt touch -d "@$(git log -1 --format=%ct)"
+          zip -X -q -9 $FILE -@ < /tmp/files.txt
+          echo "SHORT=$SHORT" >> $GITHUB_ENV
+          echo "FILE=$FILE" >> $GITHUB_ENV
+
+      - name: Release
+        run: |
+          gh release create build-$SHORT $FILE --target $GITHUB_SHA --title "${FILE%.mcpack}" --prerelease --notes "$(git log -1 --format='%s%n%n%b' $GITHUB_SHA)"

@@ -40,6 +40,7 @@ atemp.trade.index:_2= - Apprenti
 atemp.trade.index:_3= - Compagnon
 atemp.trade.index:_4= - Expert
 atemp.trade.index:_5= - Maître
+
 tile.shulkerBoxWhite.name=§f§rBoîte de shulker blanche 
 tile.shulkerBoxOrange.name=§p§rBoîte de shulker orange 
 tile.shulkerBoxMagenta.name=§5§rBoîte de shulker magenta 
@@ -114,6 +115,7 @@ action.interact.wax_off=§8Cire désactivée
 action.interact.drop_item=§8Jeter objet
 action.interact.allay=§8Donner un objet à l'allay
 action.interact.exit.raft=§8Descendre du radeau
+
 item.bundle=§z§rLot
 item.black_bundle=§0§rLot noir
 item.white_bundle=§f§rLot blanc
@@ -134,9 +136,36 @@ item.cyan_bundle=§3§rLot cyan
 
 container.enchant.clue=%s §r. . . ?
 
-atemp.recipe_book.searchBox=§oRecherche...
+atemp.recipe_book.searchBox=Recherche...
+
 ashur.tab.items=Divers
 ashur.tab.nature=Nature
 ashur.tab.equipment=Équipement
 ashur.tab.construction=Construction
 ashur.tab.search=Rechercher
+
+item.chest_boat.pale_oak.name=§f§rBateau de stockage en chêne pâle 
+item.chest_boat.oak.name=§7§rBateau de stockage en chêne 
+item.chest_boat.spruce.name=§0§rBateau de stockage en sapin 
+item.chest_boat.birch.name=§v§rBateau de stockage en bouleau 
+item.chest_boat.jungle.name=§2§rBateau en acajou avec coffre 
+item.chest_boat.acacia.name=§6§rBateau de stockage en acacia 
+item.chest_boat.big_oak.name=§8§rBateau de stockage en chêne noir 
+item.chest_boat.mangrove.name=§c§rBateau de stockage en palétuvier 
+item.chest_boat.cherry.name=§d§rBateau de stockage en cerisier 
+item.chest_boat.poplar.name=§a§rBateau de stockage en peuplier 
+
+atemp.recipebook.next_page=Page suivante
+atemp.recipebook.previous_page=Page précédente
+atemp.recipebook.toggleRecipes.all=Toutes les recettes
+atemp.recipebook.toggleRecipes.blastable=Fontes réalisables
+atemp.recipebook.toggleRecipes.craftable=Fabrications réalisables
+atemp.recipebook.toggleRecipes.smeltable=Cuissons réalisables
+atemp.recipebook.toggleRecipes.smokable=Fumages réalisables
+
+tile.exposed_copper_chest.name=§e§rCoffre en cuivre exposé 
+tile.weathered_copper_chest.name=§w§rCoffre en cuivre semi-oxydé 
+tile.oxidized_copper_chest.name=§x§rCoffre en cuivre oxydé 
+tile.waxed_exposed_copper_chest.name=§e§rCoffre en cuivre exposé ciré 
+tile.waxed_weathered_copper_chest.name=§w§rCoffre en cuivre semi-oxydé ciré 
+tile.waxed_oxidized_copper_chest.name=§x§rCoffre en cuivre oxydé ciré 

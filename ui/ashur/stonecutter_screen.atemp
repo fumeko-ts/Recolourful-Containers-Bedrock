@@ -1,5 +1,5 @@
 /**
-// © 2026 ashura_temps,    All Rights Reserved.
+// © 2026 Ashura_Tepes  All Rights Reserved.
 //
 // This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
 // Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
@@ -18,19 +18,18 @@
   "namespace": "stonecutter_screen",
   "stonecutter_panel@container_common.container_details": {
     "size": [176, 166],
-    "$item_collection|default": "stones",
     "$screen_controls": [
       { "common_panel@screen_content.stonecutter": {} },
       { "extensions@rcc-extensions.stonecutter_screen": {} },
       {
         "sawblade@screen_content.image_element": {
-          "texture": "assets/variants/animated/sawblade.png",
+          "texture": "assets/variants/animated/sawblade",
           "anchor_from": "top_middle",
           "anchor_to": "top_middle",
           "size": [168, 67],
           "layer": 2,
           "uv_size": [168, 67],
-          "uv": "@sawblade.sawblade_0",
+          "uv": "@recolourful_animations.stonecutter_sawblade_0",
           "disable_anim_fast_forward": true
         }
       },
@@ -39,13 +38,11 @@
           "$scroll_size": [12, 56],
           "size": [80, 56],
           "offset": [3, -40],
-          "layer": 2,
-          "$scroll_view_port_size": [79, 54.2],
+          "$scroll_view_port_size": [79, 54],
           "$scrolling_pane_size": ["100%", "100%"],
-          "$scroll_track_offset": [32.2, 0],
+          "$scroll_track_offset": [32.2, -1],
           "anchor_to": "center",
           "anchor_from": "center",
-          "$stack_count_required|default": false,
           "$scroll_box_image_control": "stonecutter_screen.scroller",
           "$scrolling_content": "stonecutter_screen.grid_holder"
         }
@@ -110,29 +107,18 @@
           "size": [57, 30],
           "controls": [
             {
-              "locked_scroll_box@global.empty_panel": {
+              "locked_scroll_box@screen_content.image_element": {
+                "texture": "assets/sprites/container/stonecutter/scroller_disabled",
                 "size": [12, 15],
+                "layer": 5,
                 "anchor_to": "bottom_left",
                 "anchor_from": "bottom_left",
-                "controls": [
+                "bindings": [
                   {
-                    "locked_scroll_box@screen_content.image_element": {
-                      "allow_clipping": true,
-                      "texture": "assets/sprites/container/stonecutter/scroller_disabled.png",
-                      "size": [12, 15],
-                      "alpha": 1,
-                      "anchor_from": "center",
-                      "anchor_to": "center",
-                      "layer": 5,
-                      "bindings": [
-                        {
-                          "binding_name": "(#stone_selector_total_items < 13)",
-                          "binding_name_override": "#visible",
-                          "binding_type": "collection",
-                          "binding_collection_name": "$item_collection"
-                        }
-                      ]
-                    }
+                    "binding_name": "(#stone_selector_total_items < 13)",
+                    "binding_name_override": "#visible",
+                    "binding_type": "collection",
+                    "binding_collection_name": "stones"
                   }
                 ]
               }
@@ -140,18 +126,8 @@
           ]
         }
       },
-      {
-        "inventory_and_hotbar@container_common.container_bottom_section": {}
-      }
+      { "inventory_section@container_common.inventory_section_with_label": {} }
     ]
-  },
-  "button_sprite_template@screen_content.image_element": {
-    "size": [16, 18],
-    "nineslice_size": 2,
-    "keep_ratio": true,
-    "texture": "$sprite",
-    "layer": 4,
-    "offset": [1, 1]
   },
   "stone_slot_button": {
     "type": "button",
@@ -224,14 +200,12 @@
           "controls": [
             {
               "hover_text@global.hover_text": {
-                "layer": 100,
-                "offset": [7, -10],
+                "offset": [6, -10],
                 "bindings": [
                   {
-                    "binding_name": "#hover_text",
-                    "binding_condition": "visible",
                     "binding_type": "collection",
-                    "binding_collection_name": "stones"
+                    "binding_collection_name": "$item_collection",
+                    "binding_name": "#hover_text"
                   }
                 ]
               }
@@ -242,7 +216,7 @@
                 "offset": [1, 1],
                 "layer": 3,
                 "nineslice_size": 1,
-                "texture": "assets/sprites/container/stonecutter/recipe_highlighted.png",
+                "texture": "assets/sprites/container/stonecutter/recipe_highlighted",
                 "bindings": [
                   {
                     "binding_type": "collection",
@@ -262,7 +236,7 @@
           "size": [16, 18],
           "nineslice_size": 1,
           "offset": [1, 1],
-          "texture": "assets/sprites/container/stonecutter/recipe.png",
+          "texture": "assets/sprites/container/stonecutter/recipe",
           "bindings": [
             {
               "binding_type": "collection",
@@ -280,7 +254,7 @@
           "nineslice_size": 1,
           "offset": [1, 1],
           "layer": 4,
-          "texture": "assets/sprites/container/stonecutter/recipe_selected.png",
+          "texture": "assets/sprites/container/stonecutter/recipe_selected",
           "bindings": [
             {
               "binding_type": "collection",
@@ -310,14 +284,26 @@
     ]
   },
   "scroller@screen_content.image_element": {
-    "tiled": true,
-    "nineslice_size": [6, 6, 6, 7],
-    "tiled_scale": [1, 1],
+    "nineslice_size": 2,
     "offset": [2, 0],
-    "anchor_to": "center",
-    "anchor_from": "center",
-    "texture": "assets/sprites/container/stonecutter/scroller.png",
-    "size": [12, "100%"]
+    "texture": "assets/sprites/container/stonecutter/scroller",
+    "size": [12, "100% - 2px"],
+    "controls": [
+      {
+        "scroller_ridges@screen_content.image_element": {
+          "tiled": true,
+          "tiled_scale": [1, 1],
+          "layer": 1,
+          "nineslice_size": [0, 0, 0, 1],
+          "uv": [1, 1],
+          "uv_size": [10, 3],
+          "anchor_to": "center",
+          "anchor_from": "center",
+          "texture": "assets/sprites/container/stonecutter/scroller",
+          "size": ["100% - 2px", "100% - 2px"]
+        }
+      }
+    ]
   },
   "grid_holder@global.empty_panel": {
     "size": [64, "100%cm"],
@@ -332,6 +318,7 @@
           "anchor_to": "top_middle",
           "anchor_from": "top_middle",
           "collection_name": "$item_collection",
+          "$item_collection": "stones",
           "grid_rescaling_type": "horizontal",
           "grid_item_template": "stonecutter_screen.stone_slot_button",
           "bindings": [

@@ -40,6 +40,7 @@ atemp.trade.index:_2= - 學徒
 atemp.trade.index:_3= - 老手
 atemp.trade.index:_4= - 專家
 atemp.trade.index:_5= - 大師
+
 tile.shulkerBoxWhite.name=§f§r白色界伏蚌盒 
 tile.shulkerBoxOrange.name=§p§r橙色界伏蚌盒 
 tile.shulkerBoxMagenta.name=§5§r洋紅色界伏蚌盒 
@@ -114,6 +115,7 @@ action.interact.wax_off=§8關閉蠟
 action.interact.drop_item=§8丟棄物品
 action.interact.allay=§8把物品給亞萊
 action.interact.exit.raft=§8離開木筏
+
 item.bundle=§z§r組合包
 item.black_bundle=§0§r黑色組合包
 item.white_bundle=§f§r白色組合包
@@ -134,9 +136,36 @@ item.cyan_bundle=§3§r青綠色組合包
 
 container.enchant.clue=%s §r. . . ?
 
-atemp.recipe_book.searchBox=§o搜尋…
+atemp.recipe_book.searchBox=搜尋…
+
 ashur.tab.items=雜項
 ashur.tab.nature=自然
 ashur.tab.equipment=裝備
 ashur.tab.construction=建築
 ashur.tab.search=搜尋
+
+item.chest_boat.pale_oak.name=§f§r蒼白橡木儲物箱船 
+item.chest_boat.oak.name=§7§r橡木儲物箱船 
+item.chest_boat.spruce.name=§0§r杉木儲物箱船 
+item.chest_boat.birch.name=§v§r樺木儲物箱船 
+item.chest_boat.jungle.name=§2§r叢林儲物箱船 
+item.chest_boat.acacia.name=§6§r相思木儲物箱船 
+item.chest_boat.big_oak.name=§8§r黑橡木儲物箱船 
+item.chest_boat.mangrove.name=§c§r紅樹林木儲物箱船 
+item.chest_boat.cherry.name=§d§r櫻花木儲物箱船 
+item.chest_boat.poplar.name=§a§r儲物箱楊木船 
+
+atemp.recipebook.next_page=下一頁
+atemp.recipebook.previous_page=上一頁
+atemp.recipebook.toggleRecipes.all=已列出所有項目
+atemp.recipebook.toggleRecipes.blastable=已列出高爐可熔煉項目
+atemp.recipebook.toggleRecipes.craftable=已列出可合成項目
+atemp.recipebook.toggleRecipes.smeltable=已列出可熔煉項目
+atemp.recipebook.toggleRecipes.smokable=已列出可燻製項目
+
+tile.exposed_copper_chest.name=§e§r外露的銅儲物箱 
+tile.weathered_copper_chest.name=§w§r風化的銅儲物箱 
+tile.oxidized_copper_chest.name=§x§r氧化的銅儲物箱 
+tile.waxed_exposed_copper_chest.name=§e§r上蠟的外露銅儲物箱 
+tile.waxed_weathered_copper_chest.name=§w§r上蠟的風化銅儲物箱 
+tile.waxed_oxidized_copper_chest.name=§x§r上蠟的氧化銅儲物箱 

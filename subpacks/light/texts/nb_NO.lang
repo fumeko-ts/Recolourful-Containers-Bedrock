@@ -40,6 +40,7 @@ atemp.trade.index:_2= - Lærling
 atemp.trade.index:_3= - Utlært
 atemp.trade.index:_4= - Ekspert
 atemp.trade.index:_5= - Mester
+
 tile.shulkerBoxWhite.name=§f§rHvit shulkerboks 
 tile.shulkerBoxOrange.name=§p§rOransje shulkerboks 
 tile.shulkerBoxMagenta.name=§5§rMagentarød shulkerboks 
@@ -114,6 +115,7 @@ action.interact.wax_off=§8Voks av
 action.interact.drop_item=§8Slipp gjenstand
 action.interact.allay=§8Gi gjenstand til alliert
 action.interact.exit.raft=§8Forlat flåten
+
 item.bundle=§z§rPakke
 item.black_bundle=§0§rSvart pakke
 item.white_bundle=§f§rHvit pakke
@@ -134,9 +136,36 @@ item.cyan_bundle=§3§rCyanfarget pakke
 
 container.enchant.clue=%s §r. . . ?
 
-atemp.recipe_book.searchBox=§oSøk...
+atemp.recipe_book.searchBox=Søk...
+
 ashur.tab.items=Gjenstander
 ashur.tab.nature=Natur
 ashur.tab.equipment=Utstyr
 ashur.tab.construction=Konstruksjon
 ashur.tab.search=Søk
+
+item.chest_boat.pale_oak.name=§f§rBlekeikebåt med kiste 
+item.chest_boat.oak.name=§7§rEikebåt med kiste 
+item.chest_boat.spruce.name=§0§rGranbåt med kiste 
+item.chest_boat.birch.name=§v§rBjørkebåt med kiste 
+item.chest_boat.jungle.name=§2§rJungeltrebåt med kiste 
+item.chest_boat.acacia.name=§6§rAkasiebåt med kiste 
+item.chest_boat.big_oak.name=§8§rMørkeikebåt med kiste 
+item.chest_boat.mangrove.name=§c§rMangrovebåt med kiste 
+item.chest_boat.cherry.name=§d§rKirsebærtrebåt med kiste 
+item.chest_boat.poplar.name=§a§rPoppelbåt med kiste 
+
+atemp.recipebook.next_page=Neste side
+atemp.recipebook.previous_page=Forrige side
+atemp.recipebook.toggleRecipes.all=Viser alle
+atemp.recipebook.toggleRecipes.blastable=Viser smeltbare
+atemp.recipebook.toggleRecipes.craftable=Viser lagbare
+atemp.recipebook.toggleRecipes.smeltable=Viser smeltbare
+atemp.recipebook.toggleRecipes.smokable=Viser røykbare
+
+tile.exposed_copper_chest.name=§e§rEksponert kobberkiste 
+tile.weathered_copper_chest.name=§w§rVærbitt kobberkiste 
+tile.oxidized_copper_chest.name=§x§rIrret kobberkiste 
+tile.waxed_exposed_copper_chest.name=§e§rVokset utsatt kobberkiste 
+tile.waxed_weathered_copper_chest.name=§w§rVokset værbitt kobberkiste 
+tile.waxed_oxidized_copper_chest.name=§x§rVokset irret kobberkiste 

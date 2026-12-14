@@ -40,6 +40,7 @@ atemp.trade.index:_2= - Leerling
 atemp.trade.index:_3= - Gezel
 atemp.trade.index:_4= - Deskundige
 atemp.trade.index:_5= - Meester
+
 tile.shulkerBoxWhite.name=§f§rWitte Sjoelkerdoos 
 tile.shulkerBoxOrange.name=§p§rOranje Sjoelkerdoos 
 tile.shulkerBoxMagenta.name=§5§rMagenta Sjoelkerdoos 
@@ -57,6 +58,7 @@ tile.shulkerBoxGreen.name=§2§rGroene Sjoelkerdoos
 tile.shulkerBoxRed.name=§c§rRode Sjoelkerdoos 
 tile.shulkerBoxBlack.name=§0§rZwarte Sjoelkerdoos 
 container.shulkerbox=§z§rSjoelkerdoos 
+
 item.bundle=§z§rBundel
 item.black_bundle=§0§rZwarte bundel
 item.white_bundle=§f§rWitte bundel
@@ -76,9 +78,36 @@ item.purple_bundle=§5§rPaarse bundel
 item.cyan_bundle=§3§rCyaanblauwe bundel
 
 container.enchant.clue=%s §r. . . ?
-atemp.recipe_book.searchBox=§oZoeken...
+atemp.recipe_book.searchBox=Zoeken...
+
 ashur.tab.items=Diversen
 ashur.tab.nature=Natuur
 ashur.tab.equipment=Uitrusting
 ashur.tab.construction=Bouw
 ashur.tab.search=Zoeken
+
+item.chest_boat.pale_oak.name=§f§rVale eiken boot met kist 
+item.chest_boat.oak.name=§7§rEiken boot met kist 
+item.chest_boat.spruce.name=§0§rSparren boot met kist 
+item.chest_boat.birch.name=§v§rBerken boot met kist 
+item.chest_boat.jungle.name=§2§rJunglehouten boot met kist 
+item.chest_boat.acacia.name=§6§rAcaciahouten boot met kist 
+item.chest_boat.big_oak.name=§8§rDonkereiken boot met kist 
+item.chest_boat.mangrove.name=§c§rMangrovehouten boot met kist 
+item.chest_boat.cherry.name=§d§rKersenboot met kist 
+item.chest_boat.poplar.name=§a§rPopulieren boot met kist 
+
+atemp.recipebook.next_page=Volgende pagina
+atemp.recipebook.previous_page=Vorige pagina
+atemp.recipebook.toggleRecipes.all=Alles tonen
+atemp.recipebook.toggleRecipes.blastable=Smeltbaar in hoogoven tonen
+atemp.recipebook.toggleRecipes.craftable=Vervaardigbaar tonen
+atemp.recipebook.toggleRecipes.smeltable=Smeltbaar tonen
+atemp.recipebook.toggleRecipes.smokable=Rookbaar tonen
+
+tile.exposed_copper_chest.name=§e§rBlootgestelde koperen kist 
+tile.weathered_copper_chest.name=§w§rVerweerde koperen kist 
+tile.oxidized_copper_chest.name=§x§rGeoxideerde koperen kist 
+tile.waxed_exposed_copper_chest.name=§e§rGewaxte blootgestelde koperen kist 
+tile.waxed_weathered_copper_chest.name=§w§rGewaxte verweerde koperen kist 
+tile.waxed_oxidized_copper_chest.name=§x§rGewaxte geoxideerde koperen kist 

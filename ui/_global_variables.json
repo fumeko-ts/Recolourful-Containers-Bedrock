@@ -2,84 +2,64 @@
   //used for compatibility
   "$is_recolourful_containers": true,
   "$_pack_name": "recolourful",
+
   //set UI transparency
   "$container_opacity": 1,
-  "$background_blur_opacity": 0.4, //the base png is transparent
+  "$screen_blur_opacity": 0.45, 
 
-  //if true forces the container close buttons to render no matter the input type
-  "$show_exit_buttons": false,
-  //if true allows pc users to trigger the page buttons useing the scroll wheel
-  "$use_experimental_recipe_scroll_input": false,
-  //if true allows the user to hover over a tab to auto select it
-  "$use_experimental_tab_toggle_input": false,
-  //if false it will remove the container open animation
-  "$use_container_ui_animations": true,
-  //if true will unlock villager trades
-  "$use_unlocked_villager_trades": false,
-  //if true will show villager trades
-  "$use_view_villager_trades": false,
-  //if true removes the empty bundle text and makes the bundle ui more compact
-  "$use_slim_bundle_tooltips": true,
-  //if true will make the tooltip text have shadow
-  "$use_tooltip_text_shadow": false,
+  //-->
+  "$always_show_close_buttons": false,
+  "$unlock_villager_trades": false,
+  "$show_villager_trades": false,
+  "$tile_scroll_boxes": false,
+  "$keep_hud_visible_in_containers": false,
+  "$clip_entity_renderers": false,
+  "$hide_custom_tooltips": true,
+  
+  "$enable_recipe_page_mouse_scroll": false, 
+  "$enable_tab_hover_to_select": false,
+  "$enable_slim_bundle_tooltips": true,
+  "$enable_tooltip_text_shadow": false,
+  "$enable_container_ui_animations": true,
+  "$enable_hide_armor_toggle": true,
+  //<--
+  /*
+    these item indexes are whats used to render the items in the recipe book tabs
+    you can find the index for a item using this --> https://www.planetminecraft.com/texture-pack/item-id-visualizer-mcbe-mcpe/
+  */
 
-  //title text color
-  "$container_title_color": [0.247, 0.247, 0.247],
+  "$recipe_tab_chest_item_index": 54,
+  "$recipe_tab_purple_froglight_item_index": -469,
+  "$recipe_tab_bricks_item_index": 45,
+  "$recipe_tab_stone_item_index": 1,
 
-  //these item indexes are whats used to render the items in the recipe book tabs
-  //you can find the index for a item useing this --> https://www.planetminecraft.com/texture-pack/item-id-visualizer-mcbe-mcpe/
-  //item_index = (#item_id_aux / 65536)
-
-  //creative inventory tabs
-  "$chest_item_index": 54,
-  "$redstone_item_index": 376,
-  "$iron_sword_item_index": 309,
-  "$purple_froglight_item_index": -469,
-  "$bricks_item_index": 45,
-
-  //crafting recipe book tabs
-  "$apple_item_index": 878,
-  "$bucket_lava_item_index": 366,
-  "$golden_sword_item_index": 325,
-  "$iron_axe_item_index": 300,
-
-  //furnace recipe book tabs
-  "$raw_porkchop_item_index": 262,
-  "$stone_item_index": 1,
-  "$emerald_item_index": 523,
-
-  //blast furnace recipe book tabs
-  "$golden_leggings_item_index": 356,
-  "$iron_shovel_item_index": 298,
+  //hex to rgba converter --> https://fumeko-ts.github.io/fumeko-ts/hex_to_rgba.html
+  "$stack_split_overlay_color": [0.000, 1.000, 0.000],
+  "$creative_inventory_catagory_text_color": [0.247, 0.247, 0.247],
 
   //enchanting table text colors
-  "$xp_price_color_enabled_state": [0.475, 0.95, 0.11875],
-  "$xp_price_shadow_color_enabled_state": [0.1255, 0.2431, 0.0314, 1],
+  "$enchant_exp_enabled_color": [0.4941, 0.9882, 0.1255],
+  "$enchant_exp_enabled_shadow_color": [0.1255, 0.2431, 0.0314],
+  "$enchant_exp_disabled_color": [0.318, 0.475, 0.216],
+  "$enchant_exp_disabled_shadow_color": [0.0627, 0.1216, 0.0157],
+  "$enchant_rune_disabled_color": [0.2, 0.18, 0.145],
+  "$enchant_rune_enabled_color": [0.2, 0.18, 0.145],
+  "$enchant_rune_hover_color": [0.404, 0.365, 0.286],
 
-  "$xp_price_color_disabled_state": [0.318, 0.475, 0.216],
-  "$xp_price_shadow_color_disabled_state": [0.0627, 0.1216, 0.0157, 1],
+  //reacipe UI colors
+  "$recipe_edit_placeholder_shadow_color": [0.717765, 0.717765, 0.717765],
+  "$recipe_edit_placeholder_color": [0.8392, 0.8392, 0.8392],
+  "$recipe_edit_box_content_color": [0.247, 0.247, 0.247],
+  "$recipe_page_count_shadow_color": [0.717765, 0.717765, 0.717765],
+  "$recipe_page_count_color": [0.95686, 0.95686, 0.95686],
 
-  "$runes_disabled_color": [0.2, 0.18, 0.145],
-  "$runes_enabled_color": [0.2, 0.18, 0.145],
-
-  "$runes_enabled_hover_color": [0.404, 0.365, 0.286],
-
-  //villager label colors    'if needed the wandering traders color can be separated'
-  "$villager_name_color": [0.247, 0.247, 0.247, 1.0],
-  "$villager_trade_color": [0.247, 0.247, 0.247, 1.0], //trade label above scroll pane
-
-  //recipe book
-  "$recipe_text_box_content_color": [0.247, 0.247, 0.247, 1.0],
-  "$recipe_edit_shadow_text_color": [0.717765, 0.717765, 0.717765],
-  "$recipe_edit_text_color": [0.8392, 0.8392, 0.8392, 1.0],
-  "$page_count_shadow_color": [0.717765, 0.717765, 0.717765],
-  "$page_count_color": [0.95686, 0.95686, 0.95686, 1.0],
-
-  //development variables (dont modify)
-  //will add links to each creators pages when i get the chance
-  "$is_jei_recipe_book_layout_pack": false,
-  "$is_déesse_ui_pack": false,
-  "$is_overcomplicated_brewing_guide": false,
+  /* 
+    Compatibility variables (dont modify)
+  */
+  "$is_jei_recipe_book_layout_pack": false,   /*https://www.curseforge.com/minecraft-bedrock/texture-packs/jei-recipe-book-layout        */ 
+  "$is_déesse_ui_pack": false,                /*https://www.curseforge.com/minecraft-bedrock/texture-packs/deesse-ui-pack                */ 
+  "$is_overcomplicated_brewing_guide": false, /*https://www.curseforge.com/minecraft-bedrock/texture-packs/overcomplicated-brewing-guide */ 
+  "$is_container_utilities": false,           /*https://www.curseforge.com/minecraft-bedrock/texture-packs/container-utilities           */ 
 
   "$pack_scope": "global"
 }

@@ -3,6 +3,7 @@
   "namespace": "button_mappings",
 
   "custom_mapping_template@button_mappings.bundle_item_slot_button": {
+    "size": [18, 18],
     "focus_enabled": "$game_pad",
     "focus_wrap_enabled": false,
     "focus_magnet_enabled": false,
@@ -141,7 +142,7 @@
         "binding_type": "collection_details",
         "binding_collection_name": "$item_collection",
         "binding_condition": "once"
-      } 
+      }
     ],
     "sound_name": "random.click",
     "sound_volume": 0,
@@ -187,7 +188,7 @@
       },
       {
         "$hover_control@global.empty_panel": {
-          "controls": [ 
+          "controls": [
             {
               "hover_slot@$hover_control": {}
             }

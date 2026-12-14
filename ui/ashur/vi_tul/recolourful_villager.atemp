@@ -1,5 +1,5 @@
 /**
-// © 2026 ashura_temps,    All Rights Reserved.
+// © 2026 Ashura_Tepes  All Rights Reserved.
 //
 // This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
 // Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
@@ -21,25 +21,13 @@
     "layer": 1,
     "$profession|default": "none",
     "controls": [
-      /*
-        redstone chicken stay out of this file ik you been reading these if your going to yoink my code again atleast credit me this time
-      */
+      //please do not steal
       {
         "villager_renamed@screen_content.image_element": {
           "size": [276, 166],
           "uv_size": [276, 166],
           "layer": 1,
           "texture": "assets/variants/trade/villager"
-          // for now i am just underlaying this because useing this binding makes the screen flicker with no texture on first load 
-          //,
-          // "bindings": [
-          //   {
-          //     "binding_type": "view",
-          //     "source_control_name": "profession_bindings",
-          //     "source_property_name": "#is_renamed",
-          //     "target_property_name": "#visible"
-          //   }
-          // ]
         }
       },
       {
@@ -88,7 +76,11 @@
               "source_property_name": "('#profession_' + #villager_name)",
               "target_property_name": "#texture"
             },
-            { "binding_type": "view", "source_property_name": "(not #is_renamed)", "target_property_name": "#visible" }
+            {
+              "binding_type": "view",
+              "source_property_name": "(not #is_renamed)",
+              "target_property_name": "#visible"
+            }
           ]
         }
       },
@@ -115,14 +107,40 @@
                   {
                     "weaponsmith@recolourful_villager.villager_eye_template": {
                       "texture": "assets/variants/animated/trade/default/weaponsmith",
-                      "uv": "@villager_animation.weaponsmith_eyes_0",
+                      "uv": "@recolourful_animations.weaponsmith_villager_eyes_0",
                       "$profession": "id::ws:"
                     }
                   },
-                  {"armorer@recolourful_villager.villager_eye_template"      : {"texture": "assets/variants/animated/trade/default/armorer"      ,  "$profession": "id::ar:"}},
-                  {"cartographer@recolourful_villager.villager_eye_template" : {"texture": "assets/variants/animated/trade/default/cartographer" ,  "$profession": "id::ct:"}},
-                  {"farmer@recolourful_villager.villager_eye_template"       : {"texture": "assets/variants/animated/trade/default/farmer"       ,  "$profession": "id::fr:"}},
-                  {"fletcher@recolourful_villager.villager_eye_template"     : {"texture": "assets/variants/animated/trade/default/fletcher"     ,  "$profession": "id::fl:"}}
+                  {
+                    "armorer@recolourful_villager.villager_eye_template": {
+                      "texture": "assets/variants/animated/trade/default/armorer",
+                      "$profession": "id::ar:"
+                    }
+                  },
+                  {
+                    "cartographer@recolourful_villager.villager_eye_template": {
+                      "texture": "assets/variants/animated/trade/default/cartographer",
+                      "$profession": "id::ct:"
+                    }
+                  },
+                  {
+                    "farmer@recolourful_villager.villager_eye_template": {
+                      "texture": "assets/variants/animated/trade/default/farmer",
+                      "$profession": "id::fr:"
+                    }
+                  },
+                  {
+                    "fletcher@recolourful_villager.villager_eye_template": {
+                      "texture": "assets/variants/animated/trade/default/fletcher",
+                      "$profession": "id::fl:"
+                    }
+                  },
+                  {
+                    "librarian@recolourful_villager.villager_eye_template": {
+                      "texture": "assets/variants/animated/trade/default/librarian",
+                      "$profession": "id::lb:"
+                    }
+                  }
                 ]
               }
             },
@@ -135,11 +153,7 @@
                 "layer": 3,
                 "controls": [
                   {
-                    "profession@global.empty_label": {
-                      "text": "#text",
-                      "size": ["default", 10],
-                      "localize": true,
-                      "color": "$villager_name_color",
+                    "profession@recolourful_villager.villager_title_template": {
                       "bindings": [
                         {
                           "binding_type": "view",
@@ -157,11 +171,7 @@
                     }
                   },
                   {
-                    "profession_renamed@global.empty_label": {
-                      "text": "#text",
-                      "size": ["default", 10],
-                      "localize": true,
-                      "color": "$villager_name_color",
+                    "profession_renamed@recolourful_villager.villager_title_template": {
                       "bindings": [
                         {
                           "binding_type": "view",
@@ -178,22 +188,7 @@
                       ]
                     }
                   },
-                  {
-                    "skill_level@global.empty_label": {
-                      "text": "#text",
-                      "size": ["default", 10],
-                      "localize": true,
-                      "color": "$villager_name_color",
-                      "bindings": [
-                        {
-                          "binding_type": "view",
-                          "source_control_name": "profession_bindings",
-                          "source_property_name": "('atemp.trade.' + #villager_level)",
-                          "target_property_name": "#text"
-                        }
-                      ]
-                    }
-                  }
+                  { "skill_level@recolourful_villager.villager_title_template": {} }
                 ]
               }
             }
@@ -208,20 +203,34 @@
       }
     ]
   },
-  "villager_eye_template@screen_content.image_element": {
-    "layer": 4,
-    "uv_size": [12, 5],
-    "animation_reset_name": "screen_animation_reset",
-    "anchor_from": "bottom_left",
-    "anchor_to": "bottom_left",
-    "size": [12, 5],
-    "uv": "@villager_animation.default_eyes_0",
-    "$source_property": "(#villager_name = $profession)",
+  "villager_title_template@global.empty_label": {
+    "text": "#text",
+    "size": ["default", 10],
+    "localize": true,
+    "enable_profanity_filter": true,
+    "color": [0.247, 0.247, 0.247],
     "bindings": [
       {
         "binding_type": "view",
         "source_control_name": "profession_bindings",
-        "source_property_name": "$source_property",
+        "source_property_name": "('atemp.trade.' + #villager_level)",
+        "target_property_name": "#text"
+      }
+    ]
+  },
+  "villager_eye_template@screen_content.image_element": {
+    "layer": 4,
+    "uv_size": [12, 5],
+    "size": [12, 5],
+    "uv": "@recolourful_animations.villager_eyes_0",
+    "animation_reset_name": "screen_animation_reset",
+    "anchor_from": "bottom_left",
+    "anchor_to": "bottom_left",
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "profession_bindings",
+        "source_property_name": "(#villager_name = $profession)",
         "target_property_name": "#visible"
       }
     ]

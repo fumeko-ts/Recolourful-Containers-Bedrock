@@ -1,5 +1,5 @@
 /**
-// © 2026 ashura_temps,    All Rights Reserved.
+// © 2026 Ashura_Tepes  All Rights Reserved.
 //
 // This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
 // Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
@@ -53,20 +53,6 @@
                 "size": ["100%", "fill"],
                 "controls": [
                   { "root_screen_panel@$screen_content": {} },
-                  { "stack_splitting_overlay@stack_splitting_overlay.stack_splitting_overlay": {} },
-                  {
-                    "selected_hover_text@global.empty_collection": {
-                      "size": ["100%c", "100%c"],
-                      "anchor_to": "bottom_middle",
-                      "anchor_from": "bottom_middle",
-                      "layer": 3000,
-                      "collection_name": "selected_hover_text_collection",
-                      "factory": {
-                        "name": "selected_item_details_factory",
-                        "control_name": "@recolourful_hover_text.touch_tooltip_base"
-                      }
-                    }
-                  },
                   {
                     "bundle_tooltip_wrapper@global.empty_panel": {
                       "size": ["100%", "100% - 22px"],
@@ -87,10 +73,7 @@
                             "anchor_from": "bottom_middle",
                             "anchor_to": "bottom_middle",
                             "bindings": [
-                              {
-                                "binding_name": "#show_bundle_tooltip_pocket",
-                                "binding_name_override": "#visible"
-                              }
+                              { "binding_name": "#show_bundle_tooltip_pocket", "binding_name_override": "#visible" }
                             ]
                           }
                         }

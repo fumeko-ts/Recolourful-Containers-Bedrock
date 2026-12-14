@@ -40,6 +40,7 @@ atemp.trade.index:_2= - Підмайстер
 atemp.trade.index:_3= - Наймит
 atemp.trade.index:_4= - Умілець
 atemp.trade.index:_5= - Майстер
+
 tile.shulkerBoxWhite.name=§f§rБілий ящик шалкера 
 tile.shulkerBoxOrange.name=§p§rПомаранчевий ящик шалкера 
 tile.shulkerBoxMagenta.name=§5§rМалиновий ящик шалкера 
@@ -114,6 +115,7 @@ action.interact.wax_off=§8Зітріть віск
 action.interact.drop_item=§8Викиньте предмет
 action.interact.allay=§8Дати предмет служці
 action.interact.exit.raft=§8Зійти з плоту
+
 item.bundle=§z§rНабір
 item.black_bundle=§0§rЧорний набір
 item.white_bundle=§f§rБілий набір
@@ -134,9 +136,36 @@ item.cyan_bundle=§3§rБірюзовий набір
 
 container.enchant.clue=%s §r. . . ?
 
-atemp.recipe_book.searchBox=§oПошук…
+atemp.recipe_book.searchBox=Пошук…
+
 ashur.tab.items=Різне
 ashur.tab.nature=Природа
 ashur.tab.equipment=Спорядження
 ashur.tab.construction=Будівництво
 ashur.tab.search=Пошук
+
+item.chest_boat.pale_oak.name=§f§rЧовен із блідого дуба зі скринею 
+item.chest_boat.oak.name=§7§rДубовий човен зі скринею 
+item.chest_boat.spruce.name=§0§rЧовен із хвойного дерева зі скринею 
+item.chest_boat.birch.name=§v§rБерезовий човен зі скринею 
+item.chest_boat.jungle.name=§2§rЧовен із тропічного дерева зі скринею 
+item.chest_boat.acacia.name=§6§rЧовен з акації зі скринею 
+item.chest_boat.big_oak.name=§8§rЧовен із темного дуба зі скринею 
+item.chest_boat.mangrove.name=§c§rМангровий човен зі скринею 
+item.chest_boat.cherry.name=§d§rВишневий човен зі скринею 
+item.chest_boat.poplar.name=§a§rЧовен із тополі зі скринею 
+
+atemp.recipebook.next_page=Наступна сторінка
+atemp.recipebook.previous_page=Попередня сторінка
+atemp.recipebook.toggleRecipes.all=Усі
+atemp.recipebook.toggleRecipes.blastable=Доступні для перетоплення
+atemp.recipebook.toggleRecipes.craftable=Доступні для майстрування
+atemp.recipebook.toggleRecipes.smeltable=Доступні для витоплення
+atemp.recipebook.toggleRecipes.smokable=Доступні для копчення
+
+tile.exposed_copper_chest.name=§e§rТрохи окислена мідна скриня 
+tile.weathered_copper_chest.name=§w§rНапівокислена мідна скриня 
+tile.oxidized_copper_chest.name=§x§rОкиснена мідна скриня 
+tile.waxed_exposed_copper_chest.name=§e§rВощена трохи окислена мідна скриня 
+tile.waxed_weathered_copper_chest.name=§w§rВощена напівокислена мідна скриня 
+tile.waxed_oxidized_copper_chest.name=§x§rВощена окиснена мідна скриня 

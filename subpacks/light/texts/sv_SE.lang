@@ -26,7 +26,7 @@ atemp.entity.id::lb:.villager=Bibliotekarie
 atemp.entity.id::sh:.villager=Herde
 atemp.entity.id::tl:.villager=Verktygssmed
 atemp.entity.id::ws:.villager=Vapensmed
-atemp.entity.id::ms:.villager=Mason
+atemp.entity.id::ms:.villager=Murare
 atemp.entity.villager.unskilled=Outbildad bybo
 entity.wandering_trader.name=§zHandelsresande
 ashur.mode.manifest=Ljust läge
@@ -40,6 +40,7 @@ atemp.trade.index:_2= - Lärling
 atemp.trade.index:_3= - Gesäll
 atemp.trade.index:_4= - Expert
 atemp.trade.index:_5= - Mästare
+
 tile.shulkerBoxWhite.name=§f§rVit shulkerlåda 
 tile.shulkerBoxOrange.name=§p§rOrange shulkerlåda 
 tile.shulkerBoxMagenta.name=§5§rLjuslila shulkerlåda 
@@ -114,6 +115,7 @@ action.interact.wax_off=§8Vaxa av
 action.interact.drop_item=§8Släpp föremål
 action.interact.allay=§8Ge föremål till hjälpare
 action.interact.exit.raft=§8Lämna flotten
+
 item.bundle=§z§rPaket
 item.black_bundle=§0§rSvart paket
 item.white_bundle=§f§rVitt paket
@@ -134,9 +136,36 @@ item.cyan_bundle=§3§rTurkost paket
 
 container.enchant.clue=%s §r. . . ?
 
-atemp.recipe_book.searchBox=§oSök ...
+atemp.recipe_book.searchBox=Sök ...
+
 ashur.tab.items=Diverse
 ashur.tab.nature=Natur
 ashur.tab.equipment=Utrustning
 ashur.tab.construction=Byggnad
 ashur.tab.search=Sök
+
+item.chest_boat.pale_oak.name=§f§rGrå ekbåt med kista 
+item.chest_boat.oak.name=§7§rEkbåt med kista 
+item.chest_boat.spruce.name=§0§rGranbåt med kista 
+item.chest_boat.birch.name=§v§rBjörkbåt med kista 
+item.chest_boat.jungle.name=§2§rDjungelbåt med kista 
+item.chest_boat.acacia.name=§6§rAkaciabåt med kista 
+item.chest_boat.big_oak.name=§8§rMörk ekbåt med kista 
+item.chest_boat.mangrove.name=§c§rMangrovebåt med kista 
+item.chest_boat.cherry.name=§d§rKörsbärsbåt med kista 
+item.chest_boat.poplar.name=§a§rPoppelbåt med kista 
+
+atemp.recipebook.next_page=Nästa sida
+atemp.recipebook.previous_page=Föregående sida
+atemp.recipebook.toggleRecipes.all=Visar alla
+atemp.recipebook.toggleRecipes.blastable=Visar smältbara
+atemp.recipebook.toggleRecipes.craftable=Visar tillverkningsbara
+atemp.recipebook.toggleRecipes.smeltable=Visar smältbara
+atemp.recipebook.toggleRecipes.smokable=Visar rökbara
+
+tile.exposed_copper_chest.name=§e§rExponerad kopparkista 
+tile.weathered_copper_chest.name=§w§rNött kopparkista 
+tile.oxidized_copper_chest.name=§x§rÄrgad kopparkista 
+tile.waxed_exposed_copper_chest.name=§e§rVaxad och exponerad kopparkista 
+tile.waxed_weathered_copper_chest.name=§w§rVaxad och nött kopparkista 
+tile.waxed_oxidized_copper_chest.name=§x§rVaxad ärgad kopparkista 

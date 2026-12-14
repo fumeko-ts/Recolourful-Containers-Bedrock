@@ -40,6 +40,7 @@ atemp.trade.index:_3= - Калфа
 atemp.trade.index:_4= - Експерт
 atemp.trade.index:_5= - Майстор
 trade.nameAndLevel=%s%s
+
 tile.shulkerBoxWhite.name=§f§rБяла кутия на потайник 
 tile.shulkerBoxOrange.name=§p§rОранжева кутия на потайник 
 tile.shulkerBoxMagenta.name=§5§rКутия на потайник с цвят магента 
@@ -114,6 +115,7 @@ action.interact.wax_off=§8Восък изкл.
 action.interact.drop_item=§8Пускане на предмет
 action.interact.allay=§8Даване на предмет на помощник
 action.interact.exit.raft=§8Напускане на сала
+
 item.bundle=§z§rКолекция
 item.black_bundle=§0§rЧерна колекция
 item.white_bundle=§f§rБяла колекция
@@ -134,9 +136,36 @@ item.cyan_bundle=§3§rЦианова колекция
 
 container.enchant.clue=%s §r. . . ?
 
-atemp.recipe_book.searchBox=§oТърсене...
+atemp.recipe_book.searchBox=Търсене...
+
 ashur.tab.items=Разни
 ashur.tab.nature=Природа
 ashur.tab.equipment=Екипировка
 ashur.tab.construction=Строителство
 ashur.tab.search=Търсене
+
+item.chest_boat.pale_oak.name=§f§rЛодка от блед дъб със сандък 
+item.chest_boat.oak.name=§7§rДъбова лодка със сандък 
+item.chest_boat.spruce.name=§0§rСмърчова лодка със сандък 
+item.chest_boat.birch.name=§v§rБрезова лодка със сандък 
+item.chest_boat.jungle.name=§2§rЛодка от дърво от джунглата със сандък 
+item.chest_boat.acacia.name=§6§rАкациева лодка със сандък 
+item.chest_boat.big_oak.name=§8§rЛодка от черен дъб със сандък 
+item.chest_boat.mangrove.name=§c§rЛодка от мангрово дърво със сандък 
+item.chest_boat.cherry.name=§d§rЧерешова лодка със сандък 
+item.chest_boat.poplar.name=§a§rЛодка от топола със сандък 
+
+atemp.recipebook.next_page=Следваща страница
+atemp.recipebook.previous_page=Предишна страница
+atemp.recipebook.toggleRecipes.all=Показване на всички
+atemp.recipebook.toggleRecipes.blastable=Показват се претопяемите предмети
+atemp.recipebook.toggleRecipes.craftable=Показват се изработваемите предмети
+atemp.recipebook.toggleRecipes.smeltable=Показват се претопяемите предмети
+atemp.recipebook.toggleRecipes.smokable=Показване на възможни за изпушване
+
+tile.exposed_copper_chest.name=§e§rИзложен меден сандък 
+tile.weathered_copper_chest.name=§w§rЕрозирал меден сандък 
+tile.oxidized_copper_chest.name=§x§rОкислен меден сандък 
+tile.waxed_exposed_copper_chest.name=§e§rНамазан с восък изложен меден сандък 
+tile.waxed_weathered_copper_chest.name=§w§rНамазан с восък ерозирал меден сандък 
+tile.waxed_oxidized_copper_chest.name=§x§rНамазан с восък окислен меден сандък 

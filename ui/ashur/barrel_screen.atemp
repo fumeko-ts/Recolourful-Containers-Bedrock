@@ -1,24 +1,40 @@
+/**
+// © 2026 Ashura_Tepes  All Rights Reserved.
+//
+// This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
+// Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
+// layout structure, or design.
+//
+// Not allowed:
+//   - Editing the UI (even for private/personal use)
+//   - Using parts of the code or layout in your own pack
+//   - Reuploading, redistributing, or hosting these files elsewhere
+//   - Converting texture packs to Bedrock using this UI
+//
+// By using this project, you agree to these terms.
+*/
+
 {
   "namespace": "barrel_screen",
   "barrel@container_common.container_details": {
-    "size": [176, 166],
+    "size": [176, 167],
     "$screen_controls": [
       { "common_panel@screen_content.barrel": {} },
       { "extensions@rcc-extensions.barrel_screen": {} },
       {
-        "barrel_top_half@global.empty_stack": {
+        "barrel_top_section@global.empty_stack": {
           "orientation": "vertical",
-          "size": [176, 77],
-          "anchor_to": "top_middle",
+          "size": [176, 71],
           "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
           "controls": [
-            { "filler_0@global.empty_panel": { "size": [176, 17] } },
+            { "filler_0@global.empty_panel": { "size": ["fill", 17] } },
             {
-              "barrel_grid_holder@global.empty_stack": {
+              "container_grid_stack@global.empty_stack": {
                 "orientation": "horizontal",
                 "size": [176, 54],
                 "controls": [
-                  { "filler_3@global.empty_panel": { "size": [7, "fill"] } },
+                  { "filler_1@global.empty_panel": { "size": [7, "fill"] } },
                   {
                     "barrel_grid@global.empty_grid": {
                       "size": [162, 54],
@@ -28,7 +44,7 @@
                       "collection_name": "$item_collection"
                     }
                   },
-                  { "filler_4@global.empty_panel": { "size": [7, "fill"] } }
+                  { "filler_2@global.empty_panel": { "size": [7, "fill"] } }
                 ]
               }
             }
@@ -36,7 +52,9 @@
         }
       },
       {
-        "inventory_and_hotbar@container_common.container_bottom_section": {}
+        "inventory_section@container_common.inventory_section_with_label": {
+          "$inventory_label_control_offset": [1, 0]
+        }
       }
     ]
   }

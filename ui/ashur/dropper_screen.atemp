@@ -1,5 +1,5 @@
 /**
-// © 2026 ashura_temps,    All Rights Reserved.
+// © 2026 Ashura_Tepes  All Rights Reserved.
 //
 // This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
 // Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
@@ -32,25 +32,31 @@
           "uv": { "anim_type": "aseprite_flip_book", "initial_uv": [0, 0] },
           "controls": [
             {
-              "4@dropper_screen.dropper_piston_template": {
+              "4@screen_content.image_element": {
+                "animation_reset_name": "screen_animation_reset",
+                "disable_anim_fast_forward": true,
+                "layer": 2,
                 "size": [16, 32],
                 "uv_size": [16, 32],
                 "anchor_from": "top_right",
                 "anchor_to": "top_right",
                 "offset": [-28, 19],
                 "texture": "assets/variants/animated/dropper/piston_1",
-                "uv": "@dropper_pistons.piston_10"
+                "uv": "@recolourful_animations.piston_one_0"
               }
             },
             {
-              "6@dropper_screen.dropper_piston_template": {
+              "6@screen_content.image_element": {
+                "animation_reset_name": "screen_animation_reset",
+                "disable_anim_fast_forward": true,
+                "layer": 2,
                 "size": [32, 16],
                 "uv_size": [32, 16],
                 "offset": [-28, -8],
                 "anchor_from": "bottom_right",
                 "anchor_to": "bottom_right",
                 "texture": "assets/variants/animated/dropper/piston_2",
-                "uv": "@dropper_pistons.piston_20"
+                "uv": "@recolourful_animations.piston_two_0"
               }
             }
           ]
@@ -75,7 +81,7 @@
                       "orientation": "vertical",
                       "size": [54, 64],
                       "controls": [
-                        { "filler_0@global.empty_panel": { "size": [54, 10] } },
+                        { "filler_3@global.empty_panel": { "size": [54, 10] } },
                         {
                           "dropper_item_input@global.empty_grid": {
                             "size": [54, 54],
@@ -88,22 +94,14 @@
                       ]
                     }
                   },
-                  { "filler_3@global.empty_panel": { "size": [61, "fill"] } }
+                  { "filler_4@global.empty_panel": { "size": [61, "fill"] } }
                 ]
               }
             }
           ]
         }
       },
-      {
-        "inventory_and_hotbar@container_common.container_bottom_section": {}
-      }
+      { "inventory_section@container_common.inventory_section_with_label": {} }
     ]
-  },
-  "dropper_piston_template@screen_content.image_element": {
-    "uv": [0, 0],
-    "animation_reset_name": "screen_animation_reset",
-    "disable_anim_fast_forward": true,
-    "layer": 2
   }
 }

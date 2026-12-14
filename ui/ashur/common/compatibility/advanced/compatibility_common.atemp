@@ -6,10 +6,6 @@
     "$unchecked_hover": "compatibility_common.hover",
     "$checked": "compatibility_common.default",
     "$checked_hover": "compatibility_common.hover",
-    "default_focus_precedence": 1,
-    "focus_enabled": "$game_pad",
-    "focus_wrap_enabled": false,
-    "focus_magnet_enabled": false,
 
     "$toggle_name": "layout_toggle"
   },

@@ -42,6 +42,7 @@ atemp.trade.index:_2= - Apprentice
 atemp.trade.index:_3= - Journeyman
 atemp.trade.index:_4= - Expert
 atemp.trade.index:_5= - Master
+
 tile.shulkerBoxWhite.name=§f§rWhite Shulker Box 
 tile.shulkerBoxOrange.name=§p§rOrange Shulker Box 
 tile.shulkerBoxMagenta.name=§5§rMagenta Shulker Box 
@@ -59,6 +60,7 @@ tile.shulkerBoxGreen.name=§2§rGreen Shulker Box
 tile.shulkerBoxRed.name=§c§rRed Shulker Box 
 tile.shulkerBoxBlack.name=§0§rBlack Shulker Box 
 container.shulkerbox=§z§rShulker Box 
+
 action.interact.creeper=§8Ignite
 action.interact.edit=§8Edit
 action.interact.exit.boat=§8Leave Boat
@@ -116,6 +118,7 @@ action.interact.wax_off=§8Wax Off
 action.interact.drop_item=§8Drop Item
 action.interact.allay=§8Give item to Allay
 action.interact.exit.raft=§8Leave Raft
+
 item.bundle=§z§rBundle
 item.black_bundle=§0§rBlack Bundle
 item.white_bundle=§f§rWhite Bundle
@@ -136,9 +139,36 @@ item.cyan_bundle=§3§rCyan Bundle
 
 container.enchant.clue=%s §r. . . ?
 
-atemp.recipe_book.searchBox=§oSearch...
+atemp.recipe_book.searchBox=Search...
+
 ashur.tab.items=Misc
 ashur.tab.nature=Nature
 ashur.tab.equipment=Equipment
 ashur.tab.construction=Construction
 ashur.tab.search=Search
+
+item.chest_boat.pale_oak.name=§f§rPale Oak Boat with Chest 
+item.chest_boat.oak.name=§7§rOak Boat with Chest 
+item.chest_boat.spruce.name=§0§rSpruce Boat with Chest 
+item.chest_boat.birch.name=§v§rBirch Boat with Chest 
+item.chest_boat.jungle.name=§2§rJungle Boat with Chest 
+item.chest_boat.acacia.name=§6§rAcacia Boat with Chest 
+item.chest_boat.big_oak.name=§8§rDark Oak Boat with Chest 
+item.chest_boat.mangrove.name=§c§rMangrove Boat with Chest 
+item.chest_boat.cherry.name=§d§rCherry Boat with Chest 
+item.chest_boat.poplar.name=§a§rPoplar Boat with Chest 
+
+atemp.recipebook.next_page=Next Page
+atemp.recipebook.previous_page=Previous Page
+atemp.recipebook.toggleRecipes.all=Showing All
+atemp.recipebook.toggleRecipes.blastable=Showing Blastable
+atemp.recipebook.toggleRecipes.craftable=Showing Craftable
+atemp.recipebook.toggleRecipes.smeltable=Showing Smeltable
+atemp.recipebook.toggleRecipes.smokable=Showing Smokable
+
+tile.exposed_copper_chest.name=§e§rExposed Copper Chest 
+tile.weathered_copper_chest.name=§w§rWeathered Copper Chest 
+tile.oxidized_copper_chest.name=§x§rOxidized Copper Chest 
+tile.waxed_exposed_copper_chest.name=§e§rWaxed Exposed Copper Chest 
+tile.waxed_weathered_copper_chest.name=§w§rWaxed Weathered Copper Chest 
+tile.waxed_oxidized_copper_chest.name=§x§rWaxed Oxidized Copper Chest 

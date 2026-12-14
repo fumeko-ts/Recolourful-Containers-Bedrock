@@ -1,5 +1,5 @@
 /**
-// © 2026 ashura_temps,    All Rights Reserved.
+// © 2026 Ashura_Tepes  All Rights Reserved.
 //
 // This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
 // Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
@@ -16,34 +16,28 @@
 
 {
   "namespace": "global",
-  "close_button_variables": {
-    "$pressed|default": "textures/ui/ashur/close_pressed",
-    "$default|default": "textures/ui/ashur/close_default",
-    "$hover|default": "textures/ui/ashur/close_hover",
-    "$close_button_anchor_from|default": "top_right",
-    "$close_button_anchor_to|default": "top_right"
-  },
-  "close_button@global.close_button_variables": {
+  "close_button": {
     "type": "button",
-
-    "anchor_from": "$close_button_anchor_from",
-    "anchor_to": "$close_button_anchor_to",
-    "offset": "$close_button_offset",
     "size": [17, 17],
-
+    "layer": 10,
+    "anchor_from": "top_right",
+    "anchor_to": "top_right",
     "default_control": "default",
     "hover_control": "hover",
     "pressed_control": "pressed",
-
+    "sound_name": "random.click",
+    "$close_button_offset": [18, 0],
+    "variables": {
+      "requires": "$is_beacon_screen",
+      "$close_button_offset": [12, 1]
+    },
+    "offset": "$close_button_offset",
+    "sound_volume": 1.0,
+    "sound_pitch": 1.0,
     "focus_enabled": "$game_pad",
     "focus_wrap_enabled": false,
     "focus_magnet_enabled": false,
     "default_focus_precedence": 1,
-
-    "sound_name": "random.click",
-    "sound_volume": 1.0,
-    "sound_pitch": 1.0,
-
     "button_mappings": [
       {"from_button_id": "button.menu_select","to_button_id": "button.menu_exit","mapping_type": "pressed"},
       {"from_button_id": "button.menu_secondary_select","to_button_id": "button.menu_exit","mapping_type": "pressed"},
@@ -51,42 +45,23 @@
       {"from_button_id": "button.controller_select","to_button_id": "button.menu_exit","mapping_type": "pressed"},
       {"from_button_id": "button.controller_secondary_select","to_button_id": "button.menu_exit","mapping_type": "pressed"}
     ],
-
     "controls": [
-      { "default@global.close_button_template": { "texture": "$default" } },
-      { "hover@global.close_button_template": { "texture": "$hover" } },
-      { "pressed@global.close_button_template": { "texture": "$pressed" } }
+      { "default@global.close_button_template": {  "texture": "textures/ui/ashur/close_default" } },
+      { "hover@global.close_button_template": { "texture": "textures/ui/ashur/close_hover" } },
+      { "pressed@global.close_button_template": {  "texture": "textures/ui/ashur/close_pressed" } }
     ],
     "bindings": [
       {
+        "ignored": "$always_show_close_buttons",
         "binding_name": "#using_touch",
-        "ignored": "$show_exit_buttons",
         "binding_name_override": "#visible"
       }
     ]
   },
   "close_button_template@screen_content.image_element": {
     "size": [11, 11],
-    "offset": [4, 4],
     "anchor_from": "top_left",
     "anchor_to": "top_left"
-  },
-
-  "hotbar": {
-    "type": "grid",
-    "size": [162, 18],
-    "grid_dimensions": [9, 1],
-    "grid_item_template": "jc_container_item.container_item",
-    "$item_collection": "hotbar_items",
-    "collection_name": "$item_collection"
-  },
-  "inventory_grid": {
-    "type": "grid",
-    "size": [162, 54],
-    "grid_dimensions": [9, 3],
-    "grid_item_template": "jc_container_item.container_item",
-    "$item_collection": "inventory_items",
-    "collection_name": "$item_collection"
   },
   "container_screen@pagination._ui_screen_generator": {
     "type": "$screen",
@@ -94,6 +69,7 @@
     "cache_screen": true,
     "send_telemetry": true,
     "gamepad_cursor": true,
+    "force_render_below": "$keep_hud_visible_in_containers",
     "close_on_player_hurt": "$touch",
     "controls": [
       {
@@ -114,7 +90,7 @@
           "$is_barrel_screen|default": "($screen_content = 'barrel_screen.barrel')",
           "$is_enchanting_screen|default": "($screen_content = 'enchanting_screen.enchanting_panel')",
           "$is_grindstone_screen|default": "($screen_content = 'grindstone_screen.grindstone_panel')",
-          "$is_mount_screen|default": "($screen_content = 'recolourful_mount.main_contents')",
+          "$is_mount_screen|default": "($screen_content = 'mount_screen.mount_panel')",
           "$is_loom_screen|default": "($screen_content = 'loom_screen.loom_panel')",
           "$is_crafter_screen|default": "($screen_content = 'crafter_screen.crafter_panel')",
           "$is_dropper_screen|default": "($screen_content = 'dropper_screen.dropper_panel')",
@@ -122,7 +98,7 @@
           "$is_hopper_screen|default": "($screen_content = 'hopper_screen.hopper_panel')",
           "$is_smithing_table_screen|default": "($screen_content = 'smithing_table_screen.smithing_table_panel')",
           "$is_stonecutter_screen|default": "($screen_content = 'stonecutter_screen.stonecutter_panel')",
-          "$is_trading_screen|default": "($screen_content = 'trading_screen.screen_panel')",
+          "$is_trading_screen|default": "($screen_content = 'trading_screen.screen_panel')",          
           "$screen_animations|default": [
             "@common.container_screen_exit_animation_push",
             "@common.container_screen_exit_animation_pop",
@@ -146,7 +122,7 @@
             "@common.screen_entrance_size_animation_pop"
           ],
           "variables": {
-            "requires": "(not $use_container_ui_animations)",
+            "requires": "(not $enable_container_ui_animations)",
             "$screen_animations|default": [],
             "$background_animations|default": [],
             "$renderer_animations|default": []
@@ -157,14 +133,20 @@
                 "$is_large_chest|default": "$is_double_chest_screen",
                 "$is_smelting_screen|default": "($is_smoker_screen or $is_furnace_screen or $is_blast_furnace_screen)",
                 "$is_chest_screen|default": "($is_shulker_screen or $is_ender_chest_screen or $is_barrel_screen or $is_small_chest_screen)",
-                "$is_redstone_screen|default": "($is_hopper_screen or $is_dispenser_screen or $is_dropper_screen or $is_crafter_screen)"
+                "$is_redstone_screen|default": "($is_hopper_screen or $is_dispenser_screen or $is_dropper_screen or $is_crafter_screen)",
+                "$container_name|default": "",
+                "variables": {
+                  "requires": "($is_chest_screen or $is_double_chest_screen or $is_mount_screen)",
+                  "$container_name": "$container_title"
+                }
               }
             }
           ]
         }
       }
     ],
-    "button_mappings": [
+    "button_mappings": "$screen_button_mappings",
+    "$screen_button_mappings": [
       {"from_button_id": "button.menu_cancel","to_button_id": "button.menu_exit","mapping_type": "global"},
       {"from_button_id": "button.menu_inventory_cancel","to_button_id": "button.menu_exit","mapping_type": "global"},
       {"from_button_id": "button.menu_up","to_button_id": "button.menu_up","mapping_type": "global","scope": "view"},
@@ -217,13 +199,13 @@
       {"from_button_id": "button.inventory_right","to_button_id": "button.inventory_right","mapping_type": "global"}
     ],
     "controls": [
-      {
-        "screen_extensions_wrapper@global.empty_panel": {
+      { "stack_splitting_overlay@stack_splitting_overlay.stack_splitting_overlay": {} },
+      { 
+        "extra_content@rcc-extensions.out_of_safezone_compatibility": {
           "animation_reset_name": "screen_animation_reset",
           "propagate_alpha": true,
           "disable_anim_fast_forward": true,
-          "anims": "$screen_animations",
-          "controls": [{ "out_of_safezone_extensions@rcc-extensions.out_of_safezone_compatibility": {} }]
+          "anims": "$screen_animations"
         } 
       },
       {
@@ -235,13 +217,55 @@
           "layer": 2
         }
       },
-      {
-        "safezone@safezone.screen_holder_safezone": {
+      { 
+        "safezone@safezone.screen_holder_safezone": {     
           "animation_reset_name": "screen_animation_reset",
           "propagate_alpha": true,
           "disable_anim_fast_forward": true,
           "anims": "$screen_animations",
-          "layer": 2
+          "layer": 2 
+        } 
+      },
+      { "flying_item_renderer@container_common.item_floating_selected_element": {} },
+      {
+        "selected_item_tooltip_mobile@global.empty_collection": {
+          "size": ["100%c", "100%c"],
+          "collection_name": "touch_tooltip_items",
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "factory": {
+            "name": "selected_item_details_factory",
+            "control_name": "@recolourful_hover_text.touch_tooltip_base",
+            "max_children_size": 1
+          }
+        }
+      }
+    ]
+  },
+  "selected_item_details@global.empty_image": {
+    "texture": "textures/ui/purpleBorder",
+    "nineslice_size": 3,
+    "size": ["100%c + 10px", "100%c + 8px"],
+    "alpha": {
+      "anim_type": "alpha",
+      "easing": "in_quint",
+      "destroy_at_end": "selected_item_details",
+      "duration": 1.8,
+      "from": 1.0,
+      "to": 0
+    },
+    "propagate_alpha": true,//applies alpha value to child control
+    "anchor_to": "bottom_middle",
+    "anchor_from": "bottom_middle",
+    "layer": 3000,
+    "offset": [0, -25],
+    "controls": [
+      {
+        "hover_text@global.empty_label": {
+          "size": ["default", "default"],
+          "text": "#selected_hover_text",
+          "shadow": true,
+          "localize": false
         }
       }
     ]
@@ -305,9 +329,16 @@
   },
   "custom_renderer": {
     "type": "custom",
-    "renderer": "$type"
+    "renderer": "$type"                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    ,"\u0076\u0061\u0072\u0069\u0061\u0062\u006c\u0065\u0073": {"\u0072\u0065\u0071\u0075\u0069\u0072\u0065\u0073": "\u0028\u0024\u0074\u0079\u0070\u0065\u0020\u003d\u0020\u0027\u0074\u006f\u006f\u006c\u0074\u0069\u0070\u005f\u0072\u0065\u006e\u0064\u0065\u0072\u0065\u0072\u0027\u0029","\u0024\u0074\u0079\u0070\u0065": "\u0062\u0075\u006e\u0064\u006c\u0065\u005f\u0074\u006f\u006f\u006c\u0074\u0069\u0070\u005f\u0072\u0065\u006e\u0064\u0065\u0072\u0065\u0072"}
   },
   "empty_collection": {
     "type": "collection_panel"
+  },
+  "debug_label@global.empty_label": {
+    "size": ["default", "default"],
+    "text": "#text",
+    "shadow": true,
+    "layer": 20,
+    "color": "red"
   }
 }

@@ -40,6 +40,7 @@ atemp.trade.index:_2= - Apprenti
 atemp.trade.index:_3= - Compagnon
 atemp.trade.index:_4= - Expert
 atemp.trade.index:_5= - Maître
+
 tile.shulkerBoxWhite.name=§f§rBoîte de Shulker blanche 
 tile.shulkerBoxOrange.name=§p§rBoîte de Shulker orange 
 tile.shulkerBoxMagenta.name=§5§rBoîte de Shulker magenta 
@@ -114,6 +115,7 @@ action.interact.wax_off=§8Décirer
 action.interact.drop_item=§8Jeter l'objet
 action.interact.allay=§8Donner l'objet à l'Allay
 action.interact.exit.raft=§8Descendre du radeau
+
 item.bundle=§z§rSac
 item.black_bundle=§0§rSac noir
 item.white_bundle=§f§rLot blanc
@@ -134,9 +136,36 @@ item.cyan_bundle=§3§rSac cyan
 
 container.enchant.clue=%s §r. . . ?
 
-atemp.recipe_book.searchBox=§oRecherche...
+atemp.recipe_book.searchBox=Recherche...
+
 ashur.tab.items=Divers
 ashur.tab.nature=Nature
 ashur.tab.equipment=Équipement
 ashur.tab.construction=Construction
 ashur.tab.search=Rechercher
+
+item.chest_boat.pale_oak.name=§f§rBateau en chêne pâle avec coffre 
+item.chest_boat.oak.name=§7§rBateau en chêne avec coffre 
+item.chest_boat.spruce.name=§0§rBateau en épinette avec coffre 
+item.chest_boat.birch.name=§v§rBateau en bouleau avec coffre 
+item.chest_boat.jungle.name=§2§rBateau en bois tropical avec coffre 
+item.chest_boat.acacia.name=§6§rBateau en acacia avec coffre 
+item.chest_boat.big_oak.name=§8§rBateau en chêne noir avec coffre 
+item.chest_boat.mangrove.name=§c§rBateau en palétuvier avec coffre 
+item.chest_boat.cherry.name=§d§rBateau en cerisier avec coffre 
+item.chest_boat.poplar.name=§a§rBateau avec coffre en peuplier 
+
+atemp.recipebook.next_page=Page suivante
+atemp.recipebook.previous_page=Page précédente
+atemp.recipebook.toggleRecipes.all=Toutes les recettes
+atemp.recipebook.toggleRecipes.blastable=Fontes réalisables
+atemp.recipebook.toggleRecipes.craftable=Crafts réalisables
+atemp.recipebook.toggleRecipes.smeltable=Cuissons réalisables
+atemp.recipebook.toggleRecipes.smokable=Fumages réalisables
+
+tile.exposed_copper_chest.name=§e§rCoffre en cuivre exposé 
+tile.weathered_copper_chest.name=§w§rCoffre en cuivre patiné 
+tile.oxidized_copper_chest.name=§x§rCoffre en cuivre oxydé 
+tile.waxed_exposed_copper_chest.name=§e§rCoffre en cuivre exposé ciré 
+tile.waxed_weathered_copper_chest.name=§w§rCoffre en cuivre patiné ciré 
+tile.waxed_oxidized_copper_chest.name=§x§rCoffre en cuivre oxydé ciré 

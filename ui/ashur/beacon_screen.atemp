@@ -1,5 +1,5 @@
 /**
-// © 2026 ashura_temps,    All Rights Reserved.
+// © 2026 Ashura_Tepes  All Rights Reserved.
 //
 // This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
 // Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
@@ -35,7 +35,9 @@
                 "size": [46, 72],
                 "controls": [
                   {
-                    "speed_and_haste@beacon_screen.primary_stack_template": {
+                    "speed_and_haste@global.empty_stack": {
+                      "orientation": "horizontal",
+                      "size": [46, 22],
                       "controls": [
                         { "primary_speed_effect@beacon_screen.primary_toggle": { "$button_name": "speed" } },
                         { "filler_1@global.empty_panel": { "size": [2, 22] } },
@@ -45,7 +47,9 @@
                   },
                   { "filler_2@global.empty_panel": { "size": [46, 3] } },
                   {
-                    "resist_and_jump@beacon_screen.primary_stack_template": {
+                    "resist_and_jump@global.empty_stack": {
+                      "orientation": "horizontal",
+                      "size": [46, 22],
                       "controls": [
                         { "primary_resist_effect@beacon_screen.primary_toggle": { "$button_name": "resist" } },
                         { "filler_3@global.empty_panel": { "size": [2, 22] } },
@@ -55,7 +59,9 @@
                   },
                   { "filler_4@global.empty_panel": { "size": [46, 3] } },
                   {
-                    "strength@beacon_screen.primary_stack_template": {
+                    "strength@global.empty_stack": {
+                      "orientation": "horizontal",
+                      "size": [46, 22],
                       "controls": [
                         { "filler_5@global.empty_panel": { "size": [12, 22] } },
                         { "primary_strength_effect@beacon_screen.primary_toggle": { "$button_name": "strength" } },
@@ -82,20 +88,9 @@
                 "anchor_from": "bottom_left",
                 "anchor_to": "bottom_left",
                 "controls": [
-                  { "regen@beacon_screen.primary_toggle": { "$button_name": "regen" } },
+                  { "regen@beacon_screen.secondary_left_toggle": {} },
                   { "filler_7@global.empty_panel": { "size": [2, 22] } },
-                  {
-                    "extra@global.empty_panel": {
-                      "size": [22, 22],
-                      "controls": [
-                        { "secondary_speed@beacon_screen.secondary_toggle_bridge": { "$effect_name": "speed" } },
-                        { "secondary_haste@beacon_screen.secondary_toggle_bridge": { "$effect_name": "haste" } },
-                        { "secondary_resist@beacon_screen.secondary_toggle_bridge": { "$effect_name": "resist" } },
-                        { "secondary_jump@beacon_screen.secondary_toggle_bridge": { "$effect_name": "jump" } },
-                        { "secondary_strength@beacon_screen.secondary_toggle_bridge": { "$effect_name": "strength" } }
-                      ]
-                    }
-                  }
+                  { "extra@beacon_screen.secondary_right_toggle": {} }
                 ]
               }
             }
@@ -116,15 +111,15 @@
                 "anchor_from": "bottom_right",
                 "anchor_to": "bottom_right",
                 "controls": [
-                  { "netherite@beacon_screen.beacon_ore_texture_template" : { "texture": "textures/items/netherite_ingot" } },
-                  { "filler_8@global.empty_panel"                         : { "size": [5, 16]                               } },
-                  { "emerald@beacon_screen.beacon_ore_texture_template"   : { "texture": "textures/items/emerald"         } },
-                  { "filler_9@global.empty_panel"                         : { "size": [6, 16]                               } },
-                  { "diamond@beacon_screen.beacon_ore_texture_template"   : { "texture": "textures/items/diamond"         } },
-                  { "filler_10@global.empty_panel"                        : { "size": [7, 16]                               } },
-                  { "gold@beacon_screen.beacon_ore_texture_template"      : { "texture": "textures/items/gold_ingot"      } },
-                  { "filler_11@global.empty_panel"                        : { "size": [6, 16]                               } },
-                  { "iron@beacon_screen.beacon_ore_texture_template"      : { "texture": "textures/items/iron_ingot"      } }
+                  { "netherite@beacon_screen.beacon_ore_texture_template": { "$ore_path": "textures/items/netherite_ingot" } },
+                  { "filler_8@global.empty_panel": { "size": [5, 16] } },
+                  { "emerald@beacon_screen.beacon_ore_texture_template": { "$ore_path": "textures/items/emerald" } },
+                  { "filler_9@global.empty_panel": { "size": [6, 16] } },
+                  { "diamond@beacon_screen.beacon_ore_texture_template": { "$ore_path": "textures/items/diamond" } },
+                  { "filler_10@global.empty_panel": { "size": [7, 16] } },
+                  { "gold@beacon_screen.beacon_ore_texture_template": { "$ore_path": "textures/items/gold_ingot" } },
+                  { "filler_11@global.empty_panel": { "size": [6, 16] } },
+                  { "iron@beacon_screen.beacon_ore_texture_template": { "$ore_path": "textures/items/iron_ingot" } }
                 ]
               }
             }
@@ -150,7 +145,11 @@
                       "size": [18, 22],
                       "controls": [
                         { "filler_12@global.empty_panel": { "size": [18, 2] } },
-                        { "payment_slot@jc_container_item.container_item": { "$item_collection": "beacon_payment_items" } },
+                        {
+                          "payment_slot@jc_container_item.container_item": {
+                            "$item_collection": "beacon_payment_items"
+                          }
+                        },
                         { "filler_13@global.empty_panel": { "size": [18, 2] } }
                       ]
                     }
@@ -158,20 +157,20 @@
                   { "filler_14@global.empty_panel": { "size": [11, 22] } },
                   {
                     "confirm_action@beacon_screen.primary_toggle": {
-                      "$locked_texture": "assets/sprites/container/beacon/confirm_locked.png",
-                      "$checked_texture": "assets/sprites/container/beacon/confirm_hover.png",
-                      "$hover_texture": "assets/sprites/container/beacon/confirm_hover.png",
-                      "$unchecked_texture": "assets/sprites/container/beacon/confirm_default.png",
+                      "$locked_texture": "assets/sprites/container/beacon/confirm_locked",
+                      "$checked_texture": "assets/sprites/container/beacon/confirm_hover",
+                      "$hover_texture": "assets/sprites/container/beacon/confirm_hover",
+                      "$unchecked_texture": "assets/sprites/container/beacon/confirm_default",
                       "$button_name": "confirm"
                     }
                   },
                   { "filler_15@global.empty_panel": { "size": [4, 22] } },
                   {
                     "cancel_action@beacon_screen.primary_toggle": {
-                      "$locked_texture": "assets/sprites/container/beacon/cancel_locked.png",
-                      "$checked_texture": "assets/sprites/container/beacon/cancel_hover.png",
-                      "$hover_texture": "assets/sprites/container/beacon/cancel_hover.png",
-                      "$unchecked_texture": "assets/sprites/container/beacon/cancel_default.png",
+                      "$locked_texture": "assets/sprites/container/beacon/cancel_locked",
+                      "$checked_texture": "assets/sprites/container/beacon/cancel_hover",
+                      "$hover_texture": "assets/sprites/container/beacon/cancel_hover",
+                      "$unchecked_texture": "assets/sprites/container/beacon/cancel_default",
                       "$button_name": "cancel"
                     }
                   }
@@ -193,7 +192,7 @@
                 "size": [26, 28],
                 "anchor_from": "bottom_left",
                 "anchor_to": "bottom_left",
-                "texture": "assets/sprites/container/beacon/beacon_secondary_underlay.png",
+                "texture": "assets/sprites/container/beacon/beacon_secondary_underlay",
                 "bindings": [
                   {
                     "binding_name": "#button_visible",
@@ -219,7 +218,7 @@
             {
               "inventory_grid_holder@global.empty_panel": {
                 "size": [162, 83],
-                "controls": [{ "inventory_and_hotbar@container_common.container_bottom_section": {} }]
+                "controls": [{ "inventory_and_hotbar@container_common.inventory_section_without_label": {} }]
               }
             },
             { "filler_17@global.empty_panel": { "size": [33, 83] } }
@@ -228,52 +227,66 @@
       }
     ]
   },
-  "primary_stack_template@global.empty_stack": {
-    "orientation": "horizontal",
-    "size": [46, 22]
+  "beacon_ore_texture_template@global.empty_image": { "size": [16, 16], "texture": "$ore_path" },
+  "secondary_left_toggle@global.empty_panel": {
+    "size": [22, 22],
+    "controls": [{ "secondary_regen@beacon_screen.primary_toggle": { "$button_name": "regen" } }]
   },
-  "beacon_ore_texture_template@global.empty_image": { "size": [16, 16] },
+  "secondary_right_toggle@global.empty_panel": {
+    "size": [22, 22],
+    "controls": [
+      { "secondary_speed@beacon_screen.secondary_toggle_bridge": { "$effect_name": "speed" } },
+      { "secondary_haste@beacon_screen.secondary_toggle_bridge": { "$effect_name": "haste" } },
+      { "secondary_resist@beacon_screen.secondary_toggle_bridge": { "$effect_name": "resist" } },
+      { "secondary_jump@beacon_screen.secondary_toggle_bridge": { "$effect_name": "jump" } },
+      { "secondary_strength@beacon_screen.secondary_toggle_bridge": { "$effect_name": "strength" } }
+    ]
+  },
   "secondary_toggle_bridge@beacon_screen.primary_toggle": {
     "$button_name": "extra",
     "$toggle_version": "secondary",
     "bindings": [
       {
-        "binding_name": "#extra_image_selection",
-        "binding_name_override": "#visible",
-        "binding_collection_name": "$effect_name",
         "binding_type": "collection",
-        "binding_condition": "always"
+        "binding_collection_name": "$effect_name",
+        "binding_name": "#extra_image_selection",
+        "binding_name_override": "#visible"
       }
     ]
   },
-  "primary_toggle": {
-    "type": "button",
-    "layer": 7,
+  "primary_toggle@global.empty_panel": {
     "size": [22, 22],
-    "focus_enabled": "$game_pad",
-    "focus_wrap_enabled": false,
-    "focus_magnet_enabled": false,
-    "default_focus_precedence": 1,
-    "hover_control": "hover_text",
-    "consume_event": false,
-    "button_mappings": [
-      { "to_button_id": "button.container_slot_hovered", "mapping_type": "pressed", "consume_event": false }
-    ],
-
     "$button_name|default": "none",
     "$effect_name|default": "$button_name",
     "$toggle_version|default": "primary",
-
     "controls": [
       {
-        "hover_text@global.hover_text": {
-          "offset": [11, -8],
-          "bindings": [
+        "toggle_static_hover": {
+          "type": "button",
+          "layer": 7,
+          "size": [22, 22],
+          "focus_enabled": "$game_pad",
+          "focus_wrap_enabled": false,
+          "focus_magnet_enabled": false,
+          "default_focus_precedence": 1,
+          "hover_control": "hover_text",
+          "consume_event": false,
+          "button_mappings": [
+            { "to_button_id": "button.container_slot_hovered", "mapping_type": "pressed", "consume_event": false }
+          ],
+          "controls": [
             {
-              "binding_name": "#button_hover",
-              "binding_name_override": "#hover_text",
-              "binding_collection_name": "$button_name",
-              "binding_type": "collection"
+              "hover_text@global.hover_text": {
+                "offset": [11, -11],
+                "bindings": [
+                  {
+                    "binding_type": "collection",
+                    "binding_collection_name": "$button_name",
+                    "binding_name": "#button_hover",
+                    "binding_name_override": "#hover_text"
+                  }
+                ]
+              }
             }
           ]
         }
@@ -281,7 +294,6 @@
       {
         "toggle_control@toggle.radio_toggle": {
           "size": [22, 22],
-          "layer": -5,//relative to the parents layer, the parent is the new 0
           "$is_radio_toggle": false,
           "$toggle_control_name": "('beacon_screen_' + $button_name)",
           "$toggle_name": "$button_name",
@@ -290,34 +302,32 @@
           "$hover_texture|default": "('assets/sprites/container/beacon/' + $toggle_version + '/' + $effect_name + '_unchecked_hover')",
           "$unchecked_texture|default": "('assets/sprites/container/beacon/' + $toggle_version + '/' + $effect_name + '_unchecked')",
           "$button_mappings": [
-            {
-              "from_button_id": "button.menu_select",
-              "to_button_id": "button.menu_ok",
-              "mapping_type": "pressed"
-            },
-            { "from_button_id": "button.menu_ok", "to_button_id": "button.menu_ok", "mapping_type": "pressed" }
+            { "from_button_id": "button.menu_select", "to_button_id": "button.menu_ok", "mapping_type": "pressed" },
+            { "from_button_id": "button.menu_ok"    , "to_button_id": "button.menu_ok", "mapping_type": "pressed" }
           ],
           "$bindings": [
-            { "binding_collection_name": "$button_name", "binding_type": "collection_details" },
+            {
+              "binding_collection_name": "$button_name",
+              "binding_type": "collection_details"
+            },
             {
               "binding_type": "collection",
+              "binding_name": "#selected",
               "binding_collection_name": "$button_name",
-              "binding_name": "#button_visible",
-              "binding_name_override": "#visible"
+              "binding_name_override": "#toggle_state"
             },
             {
               "binding_type": "collection",
               "binding_collection_name": "$button_name",
               "binding_name": "#active",
-              "binding_name_override": "#enabled",
-              "binding_condition": "always"
+              "binding_name_override": "#enabled"
             },
             {
               "binding_type": "collection",
               "binding_collection_name": "$button_name",
-              "binding_name": "#selected",
-              "binding_name_override": "#toggle_state",
-              "binding_condition": "always"
+              "binding_condition": "always",
+              "binding_name": "#button_visible",
+              "binding_name_override": "#visible"
             }
           ],
           "$unchecked": "beacon_screen.toggle_unchecked_visual",

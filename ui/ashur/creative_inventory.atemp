@@ -1,5 +1,5 @@
 /**
-// © 2026 ashura_temps,    All Rights Reserved.
+// © 2026 Ashura_Tepes  All Rights Reserved.
 //
 // This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
 // Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
@@ -16,76 +16,56 @@
 
 {
   "namespace": "creative_inventory",
+
   "screen_base@global.empty_panel": {
     "size": [195, 136],
     "anchor_from": "center",
     "anchor_to": "center",
-    "layer": 3,
     "controls": [
       // { "extensions@rcc-extensions.creative_inventory": {} },
       {
-        "disabled_scroller@screen_content.image_element": {
-          "texture": "assets/sprites/container/creative_inventory/scroller_disabled.png",
-          "layer": 20,
-          "offset": [-8, 18],
-          "anchor_from": "top_right",
-          "anchor_to": "top_right",
-          "size": [12, 15],
+        "disabled_scroller_wrapper@global.empty_panel": {
+          "controls": [
+            {
+              "disabled_scroller@screen_content.image_element": {
+                "texture": "assets/sprites/container/creative_inventory/scroller_disabled",
+                "layer": 7,
+                "offset": [-8, 18],
+                "anchor_from": "top_right",
+                "anchor_to": "top_right",
+                "size": [12, 15],
+                "bindings": [
+                  {
+                    "binding_type": "view",
+                    "binding_condition": "always",
+                    "source_control_name": "creative_recipe_grid",
+                    "source_property_name": "(#maximum_grid_items < 45)",
+                    "target_property_name": "#visible"
+                  }
+                ]
+              }
+            }
+          ],
           "bindings": [
             {
               "binding_type": "global",
-              "binding_name": "#is_left_tab_search",
-              "binding_name_override": "#is_search_tab"
-            },
-            {
-              "binding_type": "view",
-              "binding_condition": "always",
-              "source_control_name": "creative_recipe_grid",
-              "source_property_name": "(#maximum_grid_items < 45)",
-              "target_property_name": "#less_than_45_items"
-            },
-            {
-              "binding_type": "view",
-              "source_property_name": "(#less_than_45_items and #is_search_tab)",
-              "target_property_name": "#visible"
+              "binding_name": "(not #is_left_tab_inventory)",
+              "binding_name_override": "#visible"
             }
           ]
         }
       },
       {
-        "inventory_bottom_half_with_label@global.empty_stack": {
-          "orientation": "vertical",
-          "size": [162, 83],
-          "anchor_to": "bottom_left",
-          "anchor_from": "bottom_left",
+        "inventory_section@container_common.inventory_section_without_label": {
           "offset": [8, 0],
-          "controls": [
+          "anchor_from": "bottom_left",
+          "anchor_to": "bottom_left",
+          "$inventory_grid_control_bindings": [
             {
-              "inventory_grid@global.empty_panel": {
-                "size": [162, 54],
-                "controls": [
-                  {
-                    "inventory_grid@global.empty_grid": {
-                      "size": [162, 54],
-                      "grid_dimensions": [9, 3],
-                      "grid_item_template": "jc_container_item.container_item",
-                      "$item_collection": "inventory_items",
-                      "collection_name": "$item_collection",
-                      "bindings": [
-                        {
-                          "binding_type": "global",
-                          "binding_name": "#is_left_tab_inventory",
-                          "binding_name_override": "#visible"
-                        }
-                      ]
-                    }
-                  }
-                ]
-              }
-            },
-            { "below_inventory_grid_spacing@global.empty_panel": { "size": ["default", 4] } },
-            { "hotbar@global.hotbar": {} },
-            { "hotbar_bottom_spacing@global.empty_panel": { "size": ["default", 7] } }
+              "binding_type": "global",
+              "binding_name": "#is_left_tab_inventory",
+              "binding_name_override": "#visible"
+            }
           ]
         }
       },
@@ -132,12 +112,20 @@
                       "size": [90, 12],
                       "anchor_from": "bottom_left",
                       "anchor_to": "bottom_left",
-                      "$clipping_panel_size": ["100% - 4px", "100%"],
-                      "$default_control": "global.empty_panel",
-                      "$locked_control": "global.empty_panel",
+
+                      "$text_edit_label_size": ["default", 10],
                       "$edit_label_offset": [0, -2],
-                      "$hover_control": "global.empty_panel",
-                      "$pressed_control": "global.empty_panel"
+
+                      "$clipping_panel_size": ["100% - 4px", "100%"],
+
+                      "$clear_text_button_size": [12, 12],
+                      "$clear_text_icon_uv_size": [7, 7],
+                      "$clear_text_icon_size": [7, 7],
+                      "$clear_text_icon_uv": [4, 4],
+                      "$clear_text_button_default_texture": "textures/ui/close_X_button",
+                      "$clear_text_button_hover_texture": "textures/ui/close_X_button_hover",
+                      "$clear_text_button_pressed_texture": "textures/ui/close_X_button_hover",
+                      "$place_holder_text_offset": [0, -3]
                     }
                   }
                 ]
@@ -169,7 +157,7 @@
                                   "layer": 6,
                                   "localize": true,
                                   "text": "ashur.tab.search",
-                                  "color": "$container_title_color"
+                                  "color": "$creative_inventory_catagory_text_color"
                                 }
                               }
                             ]
@@ -294,14 +282,14 @@
                         { "left_slots_top_filler@global.empty_panel": { "size": [18, 5] } },
                         {
                           "hemlet_slot_button@jc_container_item.container_item": {
-                            "$background_control": "screen_content.armor_overlay_helmet",
+                            "$background_control": "screen_content.armor_helmet_icon",
                             "collection_index": 0
                           }
                         },
                         { "left_slots_middle_filler@global.empty_panel": { "size": [18, 9] } },
                         {
                           "chestplate_slot_button@jc_container_item.container_item": {
-                            "$background_control": "screen_content.armor_overlay_chest",
+                            "$background_control": "screen_content.armor_chestplate_icon",
                             "collection_index": 1
                           }
                         }
@@ -319,14 +307,14 @@
                         { "right_slots_top_filler@global.empty_panel": { "size": [18, 5] } },
                         {
                           "leggings_slot_button@jc_container_item.container_item": {
-                            "$background_control": "screen_content.armor_overlay_legs",
+                            "$background_control": "screen_content.armor_leggings_icon",
                             "collection_index": 2
                           }
                         },
                         { "right_slots_middle_filler@global.empty_panel": { "size": [18, 9] } },
                         {
                           "boots_slot_button@jc_container_item.container_item": {
-                            "$background_control": "screen_content.armor_image_feet",
+                            "$background_control": "screen_content.armor_boots_icon",
                             "collection_index": 3
                           }
                         }
@@ -338,18 +326,37 @@
             },
             {
               "live_player_panel@global.empty_panel": {
-                "anchor_from": "top_middle",
-                "anchor_to": "top_middle",
-                "size": [34, 20],
-                "offset": [-9, 8],
+                "size": [32, 43],
+                "anchor_from": "top_left",
+                "anchor_to": "top_left",
+                "layer": 18,
+                "offset": [73, 6],
+                "clips_children": "$clip_entity_renderers",
                 "controls": [
                   {
-                    "player_renderer@global.custom_renderer": {
-                      "$type": "live_player_renderer",
-                      "layer": 20,
-                      "animation_reset_name": "screen_animation_reset",
-                      "anims": "$renderer_animations",
-                      "property_bag": { "#look_at_cursor": true }
+                    "hide_armor_toggle_control@crafting_common.hide_armor_toggle": {
+                      "$hide_armor_icon_enabled": false
+                    }
+                  },
+                  {
+                    "renderer_wrapper@global.empty_panel": {
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
+                      "offset": [0, 2],
+                      "size": [32, 20],
+                      "controls": [
+                        {
+                          "player_renderer@global.custom_renderer": {
+                            "$type": "live_player_renderer",
+                            "size": ["100%", "100%"],
+                            "animation_reset_name": "screen_animation_reset",
+                            "anims": "$renderer_animations",
+                            "property_bag": {
+                              "#look_at_cursor": true
+                            }
+                          }
+                        }
+                      ]
                     }
                   }
                 ]
@@ -436,7 +443,6 @@
       }
     ]
   },
-  "highlight@screen_content.highlight_slot": { "ignored": "$touch", "size": [16, 16] },
   "remove_item_button": {
     "type": "toggle",
     "size": [18, 18],
@@ -446,7 +452,14 @@
     "focus_wrap_enabled": false,
     "focus_magnet_enabled": false,
     "default_focus_precedence": 1,
-    "controls": [{ "default_hover@creative_inventory.highlight": {} }],
+    "controls": [
+      {
+        "default_hover@jc_container_item.slot_highlight_control": {
+          "alpha": "((not $touch) * 1)",
+          "propagate_alpha": true
+        }
+      }
+    ],
     "button_mappings": [
       {
         "from_button_id": "button.menu_select",
@@ -472,11 +485,18 @@
   },
   "delete_zone_grid_item@creative_inventory.remove_item_button": {
     "controls": [
-      { "default_hover@creative_inventory.highlight": {} },
+      {
+        "default_hover@jc_container_item.slot_highlight_control": {
+          "alpha": "((not $touch) * 1)",
+          "propagate_alpha": true,
+          "layer": 1
+        }
+      },
       {
         "slot_icon@screen_content.image_element": {
           "nineslice_size": [1, 1, 1, 1],
-          "texture": "assets/sprites/container/slot.png",
+          "layer": 0,
+          "texture": "assets/sprites/container/slot",
           "size": [18, 18]
         }
       }
@@ -490,7 +510,7 @@
       {
         "delete_item_zone@global.empty_grid": {
           "size": [162, 90],
-          "layer": 2,
+          "layer": 1,
           "anchor_from": "bottom_middle",
           "anchor_to": "bottom_middle",
           "grid_item_template": "creative_inventory.delete_zone_grid_item",
@@ -500,6 +520,7 @@
       {
         "creative_recipe_grid@global.empty_grid": {
           "size": [162, "default"],
+          "layer": 2,
           "collection_name": "recipe_book",
           "grid_rescaling_type": "horizontal",
           "anchor_from": "top_left",
@@ -525,19 +546,35 @@
     "size": ["default", 10],
     "layer": 6,
     "localize": true,
-    "color": "$container_title_color",
+    "color": "$creative_inventory_catagory_text_color",
     "$label_visibility|default": "none",
     "bindings": [{ "binding_type": "global", "binding_name": "$label_visibility", "binding_name_override": "#visible" }]
   },
   "scroller@screen_content.image_element": {
-    "tiled": true,
-    "nineslice_size": [6, 7, 6, 6],
-    "tiled_scale": [1, 1],
+    "nineslice_size": 1,
     "offset": [2, 0],
+    "layer": 7,
     "anchor_to": "center",
     "anchor_from": "center",
-    "texture": "assets/sprites/container/creative_inventory/scroller.png",
-    "size": [12, "100% - 2px"]
+    "texture": "assets/sprites/container/creative_inventory/scroller",
+    "size": [12, "100% - 2px"],
+    "controls": [
+      {
+        "scroller_ridges@screen_content.image_element": {
+          "tiled": true,
+          "tiled_scale": [1, 1],
+          "ignored": "(not $tile_scroll_boxes)",
+          "layer": 1,
+          "nineslice_size": [0, 0, 0, 1],
+          "uv": [1, 1],
+          "uv_size": [10, 3],
+          "anchor_to": "center",
+          "anchor_from": "center",
+          "texture": "assets/sprites/container/creative_inventory/scroller",
+          "size": ["100% - 2px", "100% - 2px"]
+        }
+      }
+    ]
   },
   "top_tab_template@creative_inventory.tab_template": {
     "$tab_texture_unchecked_offset": [0, 4],

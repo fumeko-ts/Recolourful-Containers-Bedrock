@@ -40,6 +40,7 @@ atemp.trade.index:_2= - 수습
 atemp.trade.index:_3= - 장인
 atemp.trade.index:_4= - 전문가
 atemp.trade.index:_5= - 마스터
+
 tile.shulkerBoxWhite.name=§f§r흰색 셜커 상자 
 tile.shulkerBoxOrange.name=§p§r주황색 셜커 상자 
 tile.shulkerBoxMagenta.name=§5§r자홍색 셜커 상자 
@@ -57,6 +58,7 @@ tile.shulkerBoxGreen.name=§2§r녹색 셜커 상자
 tile.shulkerBoxRed.name=§c§r빨간색 셜커 상자 
 tile.shulkerBoxBlack.name=§0§r검은색 셜커 상자 
 container.shulkerbox=§z§r셜커 상자 
+
 item.bundle=§z§r꾸러미
 item.black_bundle=§0§r검정색 꾸러미
 item.white_bundle=§f§r흰색 꾸러미
@@ -76,9 +78,36 @@ item.purple_bundle=§5§r보라색 꾸러미
 item.cyan_bundle=§3§r청록색 꾸러미
 
 container.enchant.clue=%s §r. . . ?
-atemp.recipe_book.searchBox=§o검색 중...
+atemp.recipe_book.searchBox=검색 중...
+
 ashur.tab.items=기타
 ashur.tab.nature=자연
 ashur.tab.equipment=장비
 ashur.tab.construction=건축
 ashur.tab.search=검색
+
+item.chest_boat.pale_oak.name=§f§r상자가 실린 창백한 참나무 보트 
+item.chest_boat.oak.name=§7§r상자가 실린 참나무 보트 
+item.chest_boat.spruce.name=§0§r상자가 실린 가문비나무 보트 
+item.chest_boat.birch.name=§v§r상자가 실린 자작나무 보트 
+item.chest_boat.jungle.name=§2§r상자가 실린 정글나무 보트 
+item.chest_boat.acacia.name=§6§r상자가 실린 아카시아나무 보트 
+item.chest_boat.big_oak.name=§8§r상자가 실린 짙은 참나무 보트 
+item.chest_boat.mangrove.name=§c§r상자가 실린 맹그로브나무 보트 
+item.chest_boat.cherry.name=§d§r상자가 실린 벚나무 보트 
+item.chest_boat.poplar.name=§a§r상자가 실린 포플러 보트 
+
+atemp.recipebook.next_page=다음 페이지
+atemp.recipebook.previous_page=이전 페이지
+atemp.recipebook.toggleRecipes.all=모두 표시 중
+atemp.recipebook.toggleRecipes.blastable=용광 가능한 아이템 표시 중
+atemp.recipebook.toggleRecipes.craftable=제작 가능한 아이템 표시 중
+atemp.recipebook.toggleRecipes.smeltable=제련 가능한 아이템 표시 중
+atemp.recipebook.toggleRecipes.smokable=훈연 가능한 아이템 표시 중
+
+tile.exposed_copper_chest.name=§e§r약간 녹슨 구리 상자 
+tile.weathered_copper_chest.name=§w§r녹슨 구리 상자 
+tile.oxidized_copper_chest.name=§x§r산화된 구리 상자 
+tile.waxed_exposed_copper_chest.name=§e§r밀랍칠한 약간 녹슨 구리 상자 
+tile.waxed_weathered_copper_chest.name=§w§r밀랍칠한 녹슨 구리 상자 
+tile.waxed_oxidized_copper_chest.name=§x§r밀랍칠한 산화된 구리 상자 

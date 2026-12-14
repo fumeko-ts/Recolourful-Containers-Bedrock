@@ -1,5 +1,5 @@
 /**
-// © 2026 ashura_temps,    All Rights Reserved.
+// © 2026 Ashura_Tepes  All Rights Reserved.
 //
 // This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
 // Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
@@ -32,6 +32,7 @@
           "size": [122, 17],
           "clip_direction": "left",
           "clip_pixelperfect": false,
+          "color": "$stack_split_overlay_color",
           "bindings": [
             {
               "binding_name": "#progressive_select_bar_ratio",

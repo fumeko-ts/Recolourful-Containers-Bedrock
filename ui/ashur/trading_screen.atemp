@@ -1,5 +1,5 @@
 /**
-// © 2026 ashura_temps,    All Rights Reserved.
+// © 2026 Ashura_Tepes  All Rights Reserved.
 //
 // This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
 // Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
@@ -22,9 +22,8 @@
       { "common_panel@recolourful_villager.villager_panel": {} },
       { "extensions@rcc-extensions.trading_screen": {} },
       {
-        "close_button@screen_content.container_template": {
-          "$close_button_offset": [14, 2],
-          "$size": [276, 166]
+        "close_button@global.close_button": {
+          "$close_button_offset": [18, 6]
         }
       },
       {
@@ -127,107 +126,84 @@
           ]
         }
       },
-
       {
-        "exp_progress_bar@global.empty_stack": {
-          "orientation": "horizontal",
-          "size": [276, 21],
+        "label_holder@global.empty_panel": {
+          "size": [101, 21],
           "layer": 10,
-          "offset": [4, 0],
-          "anchor_to": "top_middle",
-          "anchor_from": "top_middle",
+          "anchor_to": "top_left",
+          "anchor_from": "top_left",
           "controls": [
             {
-              "label_holder@global.empty_panel": {
-                "size": [101, 21],
-                "controls": [
-                  {
-                    "label@global.empty_label": {
-                      "text": "atemp.merchant.trades",
-                      "size": ["default", 10],
-                      "color": "$villager_trade_color",
-                      "layer": 14,
-                      "anchor_to": "top_middle",
-                      "anchor_from": "top_middle",
-                      "offset": [0, 5]
-                    }
-                  }
-                ]
+              "trades_title@global.empty_label": {
+                "text": "atemp.merchant.trades",
+                "size": ["default", 10],
+                "color": [0.247, 0.247, 0.247],
+                "layer": 14,
+                "anchor_to": "top_middle",
+                "anchor_from": "top_middle",
+                "offset": [3, 5]
               }
-            },
-            { "filler_1@global.empty_panel": { "size": [35, "fill"] } },
+            }
+          ]
+        }
+      },
+      {
+        "exp_holder@global.empty_panel": {
+          "size": [171, 166],
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "controls": [
             {
-              "exp_and_profession_stack@global.empty_stack": {
-                "orientation": "vertical",
-                "size": [102, 21],
+              "exp_bars@global.empty_panel": {
+                "size": [101, 5],
+                "anchor_from": "top_middle",
+                "anchor_to": "top_middle",
+                "offset": [0, 16],
                 "controls": [
-                  { "filler@global.empty_panel": { "size": [102, "fill"] } },
                   {
-                    "exp_bars@global.empty_panel": {
+                    "empty_progress_bar@global.empty_image": {
                       "size": [101, 5],
+                      "texture": "assets/sprites/container/villager/experience_bar_background",
+                      "layer": 6
+                    }
+                  },
+                  {
+                    "green_progress_bar@trading_screen.progress_bar_template": {
+                      "texture": "assets/sprites/container/villager/experience_bar_current",
+                      "layer": 8,
                       "bindings": [
                         {
-                          "binding_name": "#exp_bar_visible",
-                          "binding_name_override": "#visible"
+                          "binding_name": "#exp_progress",
+                          "binding_name_override": "#clip_ratio",
+                          "binding_type": "global",
+                          "binding_condition": "always"
                         }
-                      ],
-                      "controls": [
+                      ]
+                    }
+                  },
+                  {
+                    "white_progress_bar@trading_screen.progress_bar_template": {
+                      "texture": "assets/sprites/container/villager/experience_bar_result",
+                      "layer": 7,
+                      "bindings": [
                         {
-                          "empty_progress_bar@screen_content.image_element": {
-                            "size": [101, 5],
-                            "anchor_to": "center",
-                            "anchor_from": "center",
-                            "texture": "assets/sprites/container/villager/experience_bar_background.png",
-                            "layer": 6,
-                            "controls": [
-                              {
-                                "green_progress_bar@screen_content.image_element": {
-                                  "size": [101, 5],
-                                  "anchor_to": "center",
-                                  "anchor_from": "center",
-                                  "texture": "assets/sprites/container/villager/experience_bar_current.png",
-                                  "clip_direction": "left",
-                                  "clip_pixelperfect": true,
-                                  "layer": 8,
-                                  "bindings": [
-                                    {
-                                      "binding_name": "#exp_progress",
-                                      "binding_name_override": "#clip_ratio",
-                                      "binding_type": "global",
-                                      "binding_condition": "always_when_visible"
-                                    }
-                                  ]
-                                }
-                              },
-                              {
-                                "white_progress_bar@screen_content.image_element": {
-                                  "size": [101, 5],
-                                  "anchor_to": "center",
-                                  "anchor_from": "center",
-                                  "texture": "assets/sprites/container/villager/experience_bar_result.png",
-                                  "clip_direction": "left",
-                                  "clip_pixelperfect": true,
-                                  "layer": 7,
-                                  "bindings": [
-                                    {
-                                      "binding_name": "#exp_possible_progress",
-                                      "binding_name_override": "#clip_ratio",
-                                      "binding_type": "global",
-                                      "binding_condition": "always"
-                                    }
-                                  ]
-                                }
-                              }
-                            ]
-                          }
+                          "binding_name": "#exp_possible_progress",
+                          "binding_name_override": "#clip_ratio",
+                          "binding_type": "global",
+                          "binding_condition": "always"
                         }
                       ]
                     }
                   }
+                ],
+                "bindings": [
+                  {
+                    "binding_name": "#exp_bar_visible",
+                    "binding_name_override": "#visible"
+                  }
                 ]
               }
-            },
-            { "filler_2@global.empty_panel": { "size": [38, "fill"] } }
+            }
           ]
         }
       },
@@ -236,7 +212,7 @@
           "size": [276, 166],
           "layer": 1,
           "uv_size": [276, 166],
-          "texture": "assets/variants/trade/trader.png",
+          "texture": "assets/variants/trade/trader",
           "controls": [
             {
               "eye_holder@global.empty_panel": {
@@ -253,7 +229,7 @@
                       "anchor_to": "bottom_left",
                       "uv": "@villager_animation.default_eyes_0",
                       "animation_reset_name": "screen_animation_reset",
-                      "texture": "assets/variants/animated/trade/wandering.png"
+                      "texture": "assets/variants/animated/trade/wandering"
                     }
                   }
                 ]
@@ -272,7 +248,7 @@
                       "size": ["default", 10],
                       "anchor_to": "top_middle",
                       "anchor_from": "top_middle",
-                      "color": "$villager_name_color",
+                      "color": [0.247, 0.247, 0.247],
                       "layer": 14
                     }
                   }
@@ -306,10 +282,10 @@
         }
       },
       {
-        "inventory_and_hotbar@container_common.container_bottom_section": {
-          "anchor_from": "bottom_right",
+        "inventory_section@container_common.inventory_section_with_label": {
+          "offset": [-7, 0],
           "anchor_to": "bottom_right",
-          "offset": [-7, 0]
+          "anchor_from": "bottom_right"
         }
       }
     ]
@@ -368,8 +344,8 @@
       {
         "binding_name": "#tier_visible",
         "binding_name_override": "#visible",
-        "ignored": "($use_unlocked_villager_trades or $use_view_villager_trades)",
         "binding_type": "collection",
+        "ignored": "($unlock_villager_trades or $show_villager_trades)",
         "binding_collection_name": "trade_tiers",
         "binding_condition": "always"
       }
@@ -378,25 +354,32 @@
   "trade_toggle@global.empty_panel": {
     "size": [88, 20],
     "controls": [
-      {
-        "trade_toggle_content@trade_global.toggle_contents": {}
-      },
+      //underlay used since theres no backdrop for the buttons
+      { "toggle_underlay@screen_content.unchecked_control": { "layer": 0 } },
+      { "trade_toggle_content@trade_global.toggle_contents": { "layer": 5 } },
       {
         "toggle@toggle.radio_toggle": {
           "size": [88, 20],
           "$toggle_name": "trade_toggle",
+          "layer": 3,
+          "$toggle_focus_enabled": false,
+
           "$unchecked": "screen_content.unchecked_control",
           "$unchecked_hover": "screen_content.unchecked_hover_control",
           "$checked": "screen_content.checked_control",
           "$checked_hover": "screen_content.checked_hover_control",
           "$locked": "screen_content.locked_control",
+
           "$toggle_binding_value": "#trade_toggle_state",
           "$toggle_enabled_binding_name": "#trade_toggle_enabled",
-          "variables": {
-            "requires": "$use_unlocked_villager_trades",
-            "$toggle_enabled_binding_name": "#none"
-          },
           "$toggle_binding_condition": "visible",
+
+          "variables": [
+            {
+              "requires": "$unlock_villager_trades",
+              "$toggle_enabled_binding_name": "#none"
+            }
+          ],
           "$button_mappings": [
             {
               "from_button_id": "button.menu_select",

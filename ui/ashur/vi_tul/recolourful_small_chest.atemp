@@ -1,0 +1,66 @@
+/**
+// © 2026 Ashura_Tepes  All Rights Reserved.
+//
+// This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
+// Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
+// layout structure, or design.
+//
+// Not allowed:
+//   - Editing the UI (even for private/personal use)
+//   - Using parts of the code or layout in your own pack
+//   - Reuploading, redistributing, or hosting these files elsewhere
+//   - Converting texture packs to Bedrock using this UI
+//
+// By using this project, you agree to these terms.
+*/
+
+{
+  "namespace": "recolourful_small_chest",
+  "small_chest@screen_content.image_element": {
+    "size": "$texture_size",
+    "$texture_size": [176, 167],
+    "anchor_from": "bottom_middle",
+    "anchor_to": "bottom_middle",
+    "texture": "$texture",
+    "$texture": "assets/variants/chests/small_chest",
+    "$close_button_offset|default": [6, 4],
+    "$container_name_prefix|default": "('%.6s' * $container_name)",
+    "controls": [
+      {
+        "close_button@global.close_button": {}
+      }
+    ],
+    /*
+      please do not steal
+    */
+    "variables": [
+      {"requires": "($container_name = 'entity.chest_minecart.name')" , "$texture":"assets/variants/chests/chest_minecart"                },
+      {"requires": "($container_name = 'entity.chest_boat.name')"     , "$texture":"assets/variants/chests/oak_chest_boat"                },
+      {"requires": "($container_name = 'entity.chest_raft.name')"     , "$texture":"assets/variants/chests/bamboo_chest_raft"             },
+
+      {"requires": "($container_name = 'container.chestCopper')"      , "$texture": "assets/variants/chests/copper_chest_small"           },
+      {"requires": "($container_name_prefix = '§e§r')"            , "$texture": "assets/variants/chests/exposed_copper_chest_small"   },
+      {"requires": "($container_name_prefix = '§x§r')"            , "$texture": "assets/variants/chests/oxidized_copper_chest_small"  },
+      {"requires": "($container_name_prefix = '§w§r')"            , "$texture": "assets/variants/chests/weathered_copper_chest_small" },
+
+      {"requires": "($container_name_prefix = '§a§r')"            , "$texture":"assets/variants/chests/poplar_chest_boat"             },
+      {"requires": "($container_name_prefix = '§f§r')"            , "$texture":"assets/variants/chests/pale_oak_chest_boat"           },
+      {"requires": "($container_name_prefix = '§0§r')"            , "$texture":"assets/variants/chests/spruce_chest_boat"             },
+      {"requires": "($container_name_prefix = '§v§r')"            , "$texture":"assets/variants/chests/birch_chest_boat"              },
+      {"requires": "($container_name_prefix = '§2§r')"            , "$texture":"assets/variants/chests/jungle_chest_boat"             },
+      {"requires": "($container_name_prefix = '§6§r')"            , "$texture":"assets/variants/chests/acacia_chest_boat"             },
+      {"requires": "($container_name_prefix = '§8§r')"            , "$texture":"assets/variants/chests/dark_oak_chest_boat"           },
+      {"requires": "($container_name_prefix = '§c§r')"            , "$texture":"assets/variants/chests/mangrove_chest_boat"           },
+      {"requires": "($container_name_prefix = '§d§r')"            , "$texture":"assets/variants/chests/cherry_chest_boat"             },
+      // eastereggs add here like holiday chest ($container_name outputs what a container is renamed to from anvil) use and '%.ns' outputs n ammount of bytes from the multiplied string
+      //{"requires": "($container_name = 'some-random-rename')", "$texture": "random/texture/path"},
+
+      //keep this entry last
+      {
+        "requires": "(not (($texture - 'boat' - 'raft' - 'minecart') = $texture))",
+        "$texture_size": [192, 175],
+        "$close_button_offset": [14, -4]
+      }
+    ]
+  }
+}

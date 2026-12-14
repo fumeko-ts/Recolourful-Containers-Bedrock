@@ -1,5 +1,5 @@
 /**
-// © 2026 ashura_temps,    All Rights Reserved.
+// © 2026 Ashura_Tepes  All Rights Reserved.
 //
 // This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
 // Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
@@ -19,9 +19,10 @@
   "colors@screen_content.image_element": {
     "texture": "#texture",
     "allow_debug_missing_texture": false,
+    "$is_item_slot|default": false,
     "property_bag": {
       /*
-        redstone chicken stay out of this file ik you been reading these if your going to yoink my code again atleast credit me this time
+        please do not steal
       */
       "#bundle_name": "Minecraft",
       "#bundle_§f§0§r": "textures/bundles/black_bundle",
@@ -46,13 +47,13 @@
       { "binding_condition": "always", "binding_name": "#bundle_name" },
       {
         "binding_type": "view",
-        "binding_condition": "always",
+        "binding_condition": "always_when_visible",
         "source_property_name": "('%.9s' * (#bundle_name - '§o'))",
         "target_property_name": "#first_9_bytes"
       },
       {
         "binding_type": "view",
-        "binding_condition": "always",
+        "binding_condition": "always_when_visible",
         "source_property_name": "(#first_9_bytes - '§f§0§r' - '§f§f§r' - '§f§c§r' - '§f§n§r' - '§f§e§r' - '§f§2§r' - '§f§a§r' - '§f§9§r' - '§f§7§r' - '§f§b§r' - '§f§u§r' - '§f§8§r' - '§f§p§r' - '§f§d§r' - '§f§5§r' - '§f§3§r')",
         "target_property_name": "#leftovers"
       },
@@ -63,11 +64,11 @@
         "target_property_name": "#texture"
       },
       {
-        "binding_name": "#show_bundle_item_slot",
-        "binding_name_override": "#visible",
-        "ignored": "(not $is_item_slot)",
         "binding_type": "collection",
-        "binding_collection_name": "$item_collection"
+        "binding_collection_name": "$item_collection",
+        "ignored": "(not $is_item_slot)",
+        "binding_name": "#show_bundle_item_slot",
+        "binding_name_override": "#visible"
       }
     ]
   }

@@ -1,5 +1,5 @@
 /**
-// © 2026 ashura_temps,    All Rights Reserved.
+// © 2026 Ashura_Tepes  All Rights Reserved.
 //
 // This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
 // Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
@@ -17,13 +17,13 @@
 {
   "namespace": "ender_chest_screen",
   "ender_chest@container_common.container_details": {
-    "size": [176, 166],
+    "size": [176, 167],
     "$screen_controls": [
       { "common_panel@screen_content.ender_chest": {} },
       { "extensions@rcc-extensions.ender_chest_screen": {} },
       {
         "ender_eye@screen_content.image_element": {
-          "texture": "assets/variants/animated/ender_eye.png",
+          "texture": "assets/variants/animated/ender_eye",
           "uv_size": [10, 10],
           "size": [10, 10],
           "layer": 5,
@@ -31,24 +31,24 @@
           "anchor_to": "top_middle",
           "anchor_from": "top_middle",
           "animation_reset_name": "screen_animation_reset",
-          "uv": "@eye_animation.eye_0",
+          "uv": "@recolourful_animations.ender_eye_0",
           "disable_anim_fast_forward": true
         }
       },
       {
-        "ender_chest_top_half@global.empty_stack": {
+        "ender_chest_top_section@global.empty_stack": {
           "orientation": "vertical",
-          "size": [176, 77],
-          "anchor_to": "top_middle",
+          "size": [176, 71],
           "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
           "controls": [
-            { "filler_0@global.empty_panel": { "size": [176, 17] } },
+            { "filler_0@global.empty_panel": { "size": ["fill", 17] } },
             {
-              "chest_grid_holder@global.empty_stack": {
+              "container_grid_stack@global.empty_stack": {
                 "orientation": "horizontal",
                 "size": [176, 54],
                 "controls": [
-                  { "filler_3@global.empty_panel": { "size": [7, "fill"] } },
+                  { "filler_1@global.empty_panel": { "size": [7, "fill"] } },
                   {
                     "ender_chest_grid@global.empty_grid": {
                       "size": [162, 54],
@@ -58,7 +58,7 @@
                       "collection_name": "$item_collection"
                     }
                   },
-                  { "filler_4@global.empty_panel": { "size": [7, "fill"] } }
+                  { "filler_2@global.empty_panel": { "size": [7, "fill"] } }
                 ]
               }
             }
@@ -66,7 +66,9 @@
         }
       },
       {
-        "inventory_and_hotbar@container_common.container_bottom_section": {}
+        "inventory_section@container_common.inventory_section_with_label": {
+          "$inventory_label_control_offset": [1, 0]
+        }
       }
     ]
   }

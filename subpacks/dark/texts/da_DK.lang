@@ -26,7 +26,7 @@ atemp.entity.id::lb:.villager=Bibliotekar
 atemp.entity.id::sh:.villager=Hyrde
 atemp.entity.id::tl:.villager=Værktøjsmager
 atemp.entity.id::ws:.villager=Våbensmed
-atemp.entity.id::ms:.villager=Mason
+atemp.entity.id::ms:.villager=Murer
 atemp.entity.villager.unskilled=Ufaglært landsbyboer
 entity.wandering_trader.name=§zHandelsrejsende
 ashur.mode.manifest=Lys tilstand
@@ -40,6 +40,7 @@ atemp.trade.index:_2= - Lærling
 atemp.trade.index:_3= - Faglært
 atemp.trade.index:_4= - Ekspert
 atemp.trade.index:_5= - Mester
+
 tile.shulkerBoxWhite.name=§f§rHvid shulkerboks 
 tile.shulkerBoxOrange.name=§p§rOrange shulkerboks 
 tile.shulkerBoxMagenta.name=§5§rMagentarød shulkerboks 
@@ -57,6 +58,7 @@ tile.shulkerBoxGreen.name=§2§rGrøn shulkerboks
 tile.shulkerBoxRed.name=§c§rRød shulkerboks 
 tile.shulkerBoxBlack.name=§0§rSort shulkerboks 
 container.shulkerbox=§z§rShulkerboks 
+
 item.bundle=§z§rBundle
 item.black_bundle=§0§rSort bundle
 item.white_bundle=§f§rHvid bundle
@@ -77,9 +79,36 @@ item.cyan_bundle=§3§rTurkis bundle
 
 container.enchant.clue=%s §r. . . ?
 
-atemp.recipe_book.searchBox=§oSøg ...
+atemp.recipe_book.searchBox=Søg ...
+
 ashur.tab.items=Diverse
 ashur.tab.nature=Natur
 ashur.tab.equipment=Udstyr
 ashur.tab.construction=Bygning
 ashur.tab.search=Søg
+
+item.chest_boat.pale_oak.name=§f§rBleg egebåd med kiste 
+item.chest_boat.oak.name=§7§rEgebåd med kiste 
+item.chest_boat.spruce.name=§0§rGranbåd med kiste 
+item.chest_boat.birch.name=§v§rBirkebåd med kiste 
+item.chest_boat.jungle.name=§2§rJunglebåd med kiste 
+item.chest_boat.acacia.name=§6§rAkaciebåd med kiste 
+item.chest_boat.big_oak.name=§8§rMørk egebåd med kiste 
+item.chest_boat.mangrove.name=§c§rMangrovebåd med kiste 
+item.chest_boat.cherry.name=§d§rBåd af kirsebærtræ med kiste 
+item.chest_boat.poplar.name=§a§rPoppelbåd med kiste 
+
+atemp.recipebook.next_page=Næste side
+atemp.recipebook.previous_page=Forrige side
+atemp.recipebook.toggleRecipes.all=Viser alle
+atemp.recipebook.toggleRecipes.blastable=Viser højovnbare
+atemp.recipebook.toggleRecipes.craftable=Viser fremstillingsbare
+atemp.recipebook.toggleRecipes.smeltable=Viser smeltbare
+atemp.recipebook.toggleRecipes.smokable=Viser rygbare
+
+tile.exposed_copper_chest.name=§e§rBlotlagt kobberkiste 
+tile.weathered_copper_chest.name=§w§rForvitret kobberkiste 
+tile.oxidized_copper_chest.name=§x§rOxideret kobberkiste 
+tile.waxed_exposed_copper_chest.name=§e§rVokset blotlagt kobberkiste 
+tile.waxed_weathered_copper_chest.name=§w§rVokset forvitret kobberkiste 
+tile.waxed_oxidized_copper_chest.name=§x§rVokset oxideret kobberkiste 

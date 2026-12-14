@@ -26,7 +26,7 @@ atemp.entity.id::lb:.villager=Kirjastonhoitaja
 atemp.entity.id::sh:.villager=Paimen
 atemp.entity.id::tl:.villager=Työkaluseppä
 atemp.entity.id::ws:.villager=Aseseppä
-atemp.entity.id::ms:.villager=Mason
+atemp.entity.id::ms:.villager=Muurari
 atemp.entity.villager.unskilled=Taitamaton kyläläinen
 entity.wandering_trader.name=§zKuljeskeleva kauppias
 ashur.mode.manifest=Vaalea tila
@@ -40,6 +40,7 @@ atemp.trade.index:_2= - Harjoittelija
 atemp.trade.index:_3= - Jokapaikan höylä
 atemp.trade.index:_4= - Asiantuntija
 atemp.trade.index:_5= - Mestari
+
 tile.shulkerBoxWhite.name=§f§rValkoinen kuoripiilijälaatikko 
 tile.shulkerBoxOrange.name=§p§rOranssi kuoripiilijälaatikko 
 tile.shulkerBoxMagenta.name=§5§rAniliininpunainen kuoripiilijälaatikko 
@@ -114,6 +115,7 @@ action.interact.wax_off=§8Vaha pois
 action.interact.drop_item=§8Pudota esine
 action.interact.allay=§8Anna esine apurille
 action.interact.exit.raft=§8Poistu lautalta
+
 item.bundle=§z§rNippu
 item.black_bundle=§0§rMusta nippu
 item.white_bundle=§f§rValkoinen nippu
@@ -134,9 +136,36 @@ item.cyan_bundle=§3§rSyaani nippu
 
 container.enchant.clue=%s §r. . . ?
 
-atemp.recipe_book.searchBox=§oHae...
+atemp.recipe_book.searchBox=Hae...
+
 ashur.tab.items=Sekalaista
 ashur.tab.nature=Luonto
 ashur.tab.equipment=Varusteet
 ashur.tab.construction=Rakentaminen
 ashur.tab.search=Etsi
+
+item.chest_boat.pale_oak.name=§f§rArkullinen hailakka tammivene 
+item.chest_boat.oak.name=§7§rArkullinen tammivene 
+item.chest_boat.spruce.name=§0§rArkullinen kuusivene 
+item.chest_boat.birch.name=§v§rArkullinen koivuvene 
+item.chest_boat.jungle.name=§2§rArkullinen viidakkovene 
+item.chest_boat.acacia.name=§6§rArkullinen akasiavene 
+item.chest_boat.big_oak.name=§8§rArkullinen tumma tammivene 
+item.chest_boat.mangrove.name=§c§rArkullinen mangrovevene 
+item.chest_boat.cherry.name=§d§rArkullinen kirsikkavene 
+item.chest_boat.poplar.name=§a§rArkullinen poppelivene 
+
+atemp.recipebook.next_page=Seuraava sivu
+atemp.recipebook.previous_page=Edellinen sivu
+atemp.recipebook.toggleRecipes.all=Näytetään kaikki
+atemp.recipebook.toggleRecipes.blastable=Näytetään masuunissa sulatettavat
+atemp.recipebook.toggleRecipes.craftable=Näytetään työstettävät
+atemp.recipebook.toggleRecipes.smeltable=Näytetään sulatettavat
+atemp.recipebook.toggleRecipes.smokable=Näytetään savustettavat
+
+tile.exposed_copper_chest.name=§e§rPaljas kupariarkku 
+tile.weathered_copper_chest.name=§w§rKulunut kupariarkku 
+tile.oxidized_copper_chest.name=§x§rHapettunut kupariarkku 
+tile.waxed_exposed_copper_chest.name=§e§rKiillotettu paljas kupariarkku 
+tile.waxed_weathered_copper_chest.name=§w§rKiillotettu kulunut kupariarkku 
+tile.waxed_oxidized_copper_chest.name=§x§rKiillotettu hapettunut kupariarkku 

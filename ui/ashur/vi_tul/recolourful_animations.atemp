@@ -1,0 +1,202 @@
+/**
+// © 2026 Ashura_Tepes  All Rights Reserved.
+//
+// This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
+// Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
+// layout structure, or design.
+//
+// Not allowed:
+//   - Editing the UI (even for private/personal use)
+//   - Using parts of the code or layout in your own pack
+//   - Reuploading, redistributing, or hosting these files elsewhere
+//   - Converting texture packs to Bedrock using this UI
+//
+// By using this project, you agree to these terms.
+*/
+
+{
+  "namespace": "recolourful_animations",
+
+  "basic_uv_anim_template": {
+    "anim_type": "uv",
+    "from": "$frame",
+    "to": "$frame",
+    "duration": "$frame_time",
+    "next": "(@recolourful_animations. + $next_frame)"
+  },
+
+  //anvil hammer - anvil_screen.atemp
+  "anvil_hammer_uv_anim@recolourful_animations.basic_uv_anim_template": {
+    "$frame_time": 0.025 // had java and bedrock open so i could get the speed more acurate
+  },
+  "anvil_hammer_uv_0@recolourful_animations.anvil_hammer_uv_anim": { "$frame": [0, 0], "$next_frame": "anvil_hammer_uv_1", "$frame_time": 10 },
+  "anvil_hammer_uv_1@recolourful_animations.anvil_hammer_uv_anim": { "$frame": [0, 23], "$next_frame": "anvil_hammer_uv_2" },
+  "anvil_hammer_uv_2@recolourful_animations.anvil_hammer_uv_anim": { "$frame": [0, 46], "$next_frame": "anvil_hammer_uv_3" },
+  "anvil_hammer_uv_3@recolourful_animations.anvil_hammer_uv_anim": { "$frame": [0, 69], "$next_frame": "anvil_hammer_uv_4" },
+  "anvil_hammer_uv_4@recolourful_animations.anvil_hammer_uv_anim": { "$frame": [0, 92], "$next_frame": "anvil_hammer_uv_5" },
+  "anvil_hammer_uv_5@recolourful_animations.anvil_hammer_uv_anim": { "$frame": [0, 115], "$next_frame": "anvil_hammer_uv_6" },
+  "anvil_hammer_uv_6@recolourful_animations.anvil_hammer_uv_anim": { "$frame": [0, 138], "$next_frame": "anvil_hammer_uv_7" },
+  "anvil_hammer_uv_7@recolourful_animations.anvil_hammer_uv_anim": { "$frame": [0, 161], "$next_frame": "anvil_hammer_uv_8" },
+  "anvil_hammer_uv_8@recolourful_animations.anvil_hammer_uv_anim": { "$frame": [0, 184], "$next_frame": "anvil_hammer_uv_9" },
+  "anvil_hammer_uv_9@recolourful_animations.anvil_hammer_uv_anim": { "$frame": [0, 207], "$next_frame": "anvil_hammer_uv_10" },
+  "anvil_hammer_uv_10@recolourful_animations.anvil_hammer_uv_anim": { "$frame": [0, 230], "$next_frame": "anvil_hammer_uv_11" },
+  "anvil_hammer_uv_11@recolourful_animations.anvil_hammer_uv_anim": { "$frame": [0, 253], "$next_frame": "anvil_hammer_uv_12" },
+  "anvil_hammer_uv_12@recolourful_animations.anvil_hammer_uv_anim": { "$frame": [0, 276], "$next_frame": "anvil_hammer_uv_13" },
+  "anvil_hammer_uv_13@recolourful_animations.anvil_hammer_uv_anim": { "$frame": [0, 299], "$next_frame": "anvil_hammer_uv_14" },
+  "anvil_hammer_uv_14@recolourful_animations.anvil_hammer_uv_anim": { "$frame": [0, 322], "$next_frame": "anvil_hammer_uv_0" },
+
+  //cartography table compass - cartography_screen.atemp
+  "cartography_compass_anim@recolourful_animations.basic_uv_anim_template": {
+    "$frame_time": 0.05
+  },
+  "cartography_compass_0@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 0 ], "$next_frame": "cartography_compass_1", "$frame_time": 7},
+  "cartography_compass_1@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 21 ], "$next_frame": "cartography_compass_2"},
+  "cartography_compass_2@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 42 ], "$next_frame": "cartography_compass_3", "$frame_time": 0.1},
+  "cartography_compass_3@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 63 ], "$next_frame": "cartography_compass_4", "$frame_time": 0.15000000000000002},
+  "cartography_compass_4@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 42 ], "$next_frame": "cartography_compass_5", "$frame_time": 0.1},
+  "cartography_compass_5@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 21 ], "$next_frame": "cartography_compass_6"},
+  "cartography_compass_6@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 0 ], "$next_frame": "cartography_compass_7"},
+  "cartography_compass_7@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 147 ], "$next_frame": "cartography_compass_8"},
+  "cartography_compass_8@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 168 ], "$next_frame": "cartography_compass_9"},
+  "cartography_compass_9@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 189 ], "$next_frame": "cartography_compass_10"},
+  "cartography_compass_10@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 210 ], "$next_frame": "cartography_compass_11", "$frame_time": 0.1},
+  "cartography_compass_11@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 189 ], "$next_frame": "cartography_compass_12"},
+  "cartography_compass_12@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 168 ], "$next_frame": "cartography_compass_13"},
+  "cartography_compass_13@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 147 ], "$next_frame": "cartography_compass_14"},
+  "cartography_compass_14@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 0 ], "$next_frame": "cartography_compass_15"},
+  "cartography_compass_15@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 21 ], "$next_frame": "cartography_compass_16"},
+  "cartography_compass_16@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 42 ], "$next_frame": "cartography_compass_17"},
+  "cartography_compass_17@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 63 ], "$next_frame": "cartography_compass_18"},
+  "cartography_compass_18@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 84 ], "$next_frame": "cartography_compass_19"},
+  "cartography_compass_19@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 105 ], "$next_frame": "cartography_compass_20", "$frame_time": 0.1},
+  "cartography_compass_20@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 126 ], "$next_frame": "cartography_compass_21", "$frame_time": 0.15000000000000002},
+  "cartography_compass_21@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 105 ], "$next_frame": "cartography_compass_22", "$frame_time": 0.1},
+  "cartography_compass_22@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 84 ], "$next_frame": "cartography_compass_23"},
+  "cartography_compass_23@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 63 ], "$next_frame": "cartography_compass_24"},
+  "cartography_compass_24@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 42 ], "$next_frame": "cartography_compass_25"},
+  "cartography_compass_25@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 21 ], "$next_frame": "cartography_compass_26"},
+  "cartography_compass_26@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 0 ], "$next_frame": "cartography_compass_27"},
+  "cartography_compass_27@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 147 ], "$next_frame": "cartography_compass_28"},
+  "cartography_compass_28@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 168 ], "$next_frame": "cartography_compass_29"},
+  "cartography_compass_29@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 189 ], "$next_frame": "cartography_compass_30"},
+  "cartography_compass_30@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 210 ], "$next_frame": "cartography_compass_31", "$frame_time": 0.1},
+  "cartography_compass_31@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 189 ], "$next_frame": "cartography_compass_32"},
+  "cartography_compass_32@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 168 ], "$next_frame": "cartography_compass_33"},
+  "cartography_compass_33@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 147 ], "$next_frame": "cartography_compass_34"},
+  "cartography_compass_34@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 0 ], "$next_frame": "cartography_compass_35"},
+  "cartography_compass_35@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 21 ], "$next_frame": "cartography_compass_36"},
+  "cartography_compass_36@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 42 ], "$next_frame": "cartography_compass_37", "$frame_time": 0.1},
+  "cartography_compass_37@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 21 ], "$next_frame": "cartography_compass_38"},
+  "cartography_compass_38@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 0 ], "$next_frame": "cartography_compass_39", "$frame_time": 0.1},
+  "cartography_compass_39@recolourful_animations.cartography_compass_anim": {"$frame": [ 0, 147 ], "$next_frame": "cartography_compass_0", "$frame_time": 0.1},
+
+  //dispenser bow - dispenser_screen.atemp
+  "dispenser_bow_anim@recolourful_animations.basic_uv_anim_template": {
+    "$frame_time": 0.1
+  },
+  "dispenser_bow_0@recolourful_animations.dispenser_bow_anim": { "$frame": [0, 0]   , "$next_frame": "dispenser_bow_1" , "$frame_time": 8   },
+  "dispenser_bow_1@recolourful_animations.dispenser_bow_anim": { "$frame": [0, 68]  , "$next_frame": "dispenser_bow_2" },
+  "dispenser_bow_2@recolourful_animations.dispenser_bow_anim": { "$frame": [0, 136] , "$next_frame": "dispenser_bow_3" , "$frame_time": 1   },
+  "dispenser_bow_3@recolourful_animations.dispenser_bow_anim": { "$frame": [0, 68]  , "$next_frame": "dispenser_bow_0" },
+
+  //stonecutter sawblade - stonecutter_screen.atemp
+  "stonecutter_sawblade_0@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 0 ], "$next_frame": "stonecutter_sawblade_1", "$frame_time": 0.05},
+  "stonecutter_sawblade_1@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 67 ], "$next_frame": "stonecutter_sawblade_0", "$frame_time": 0.05},
+
+  //smithing hammer - smithing_table_screen.atemp
+  "smithing_hammer_anim@recolourful_animations.basic_uv_anim_template": {
+    "$frame_time": 0.025
+  },
+  "smithing_hammer_0@recolourful_animations.smithing_hammer_anim": { "$frame": [0, 0], "$next_frame": "smithing_hammer_1","$frame_time": 10 },
+  "smithing_hammer_1@recolourful_animations.smithing_hammer_anim": { "$frame": [0, 23], "$next_frame": "smithing_hammer_2" },
+  "smithing_hammer_2@recolourful_animations.smithing_hammer_anim": { "$frame": [0, 46], "$next_frame": "smithing_hammer_3" },
+  "smithing_hammer_3@recolourful_animations.smithing_hammer_anim": { "$frame": [0, 69], "$next_frame": "smithing_hammer_4" },
+  "smithing_hammer_4@recolourful_animations.smithing_hammer_anim": { "$frame": [0, 92], "$next_frame": "smithing_hammer_5" },
+  "smithing_hammer_5@recolourful_animations.smithing_hammer_anim": { "$frame": [0, 115], "$next_frame": "smithing_hammer_6" },
+  "smithing_hammer_6@recolourful_animations.smithing_hammer_anim": { "$frame": [0, 138], "$next_frame": "smithing_hammer_7" },
+  "smithing_hammer_7@recolourful_animations.smithing_hammer_anim": { "$frame": [0, 161], "$next_frame": "smithing_hammer_8" },
+  "smithing_hammer_8@recolourful_animations.smithing_hammer_anim": { "$frame": [0, 184], "$next_frame": "smithing_hammer_9" },
+  "smithing_hammer_9@recolourful_animations.smithing_hammer_anim": { "$frame": [0, 207], "$next_frame": "smithing_hammer_10" },
+  "smithing_hammer_10@recolourful_animations.smithing_hammer_anim": { "$frame": [0, 230], "$next_frame": "smithing_hammer_11" },
+  "smithing_hammer_11@recolourful_animations.smithing_hammer_anim": { "$frame": [0, 253], "$next_frame": "smithing_hammer_12" },
+  "smithing_hammer_12@recolourful_animations.smithing_hammer_anim": { "$frame": [0, 276], "$next_frame": "smithing_hammer_13" },
+  "smithing_hammer_13@recolourful_animations.smithing_hammer_anim": { "$frame": [0, 299], "$next_frame": "smithing_hammer_14" },
+  "smithing_hammer_14@recolourful_animations.smithing_hammer_anim": { "$frame": [0, 322], "$next_frame": "smithing_hammer_0" },
+
+  //enchanting portal - enchanting_screen.atemp
+  "enchanting_portal_anim@recolourful_animations.basic_uv_anim_template": {
+    "$frame_time": 0.09
+  },
+  "enchanting_portal_0@recolourful_animations.enchanting_portal_anim": {"$frame": [ 0, 0 ], "$next_frame": "enchanting_portal_1"},
+  "enchanting_portal_1@recolourful_animations.enchanting_portal_anim": {"$frame": [ 0, 16 ], "$next_frame": "enchanting_portal_2"},
+  "enchanting_portal_2@recolourful_animations.enchanting_portal_anim": {"$frame": [ 0, 32 ], "$next_frame": "enchanting_portal_3"},
+  "enchanting_portal_3@recolourful_animations.enchanting_portal_anim": {"$frame": [ 0, 48 ], "$next_frame": "enchanting_portal_4"},
+  "enchanting_portal_4@recolourful_animations.enchanting_portal_anim": {"$frame": [ 0, 64 ], "$next_frame": "enchanting_portal_5"},
+  "enchanting_portal_5@recolourful_animations.enchanting_portal_anim": {"$frame": [ 0, 80 ], "$next_frame": "enchanting_portal_6"},
+  "enchanting_portal_6@recolourful_animations.enchanting_portal_anim": {"$frame": [ 0, 96 ], "$next_frame": "enchanting_portal_7"},
+  "enchanting_portal_7@recolourful_animations.enchanting_portal_anim": {"$frame": [ 0, 112 ], "$next_frame": "enchanting_portal_0"},
+
+  //dropper pistons - dropper_screen.atemp
+  "piston_one_0@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 0 ]  , "$next_frame": "piston_one_1"  , "$frame_time": 9                 },
+  "piston_one_1@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 32 ] , "$next_frame": "piston_one_2"  , "$frame_time": 0.05              },
+  "piston_one_2@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 64 ] , "$next_frame": "piston_one_3"  , "$frame_time": 2                 },
+  "piston_one_3@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 32 ] , "$next_frame": "piston_one_4"  , "$frame_time": 0.05              },
+  "piston_one_4@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 0 ]  , "$next_frame": "piston_one_5"  , "$frame_time": 10                },
+  "piston_one_5@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 96 ] , "$next_frame": "piston_one_6"  , "$frame_time": 1                 },
+  "piston_one_6@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 0 ]  , "$next_frame": "piston_one_7"  , "$frame_time": 5                 },
+  "piston_one_7@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 32 ] , "$next_frame": "piston_one_8"  , "$frame_time": 0.05              },
+  "piston_one_8@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 64 ] , "$next_frame": "piston_one_9"  , "$frame_time": 2                 },
+  "piston_one_9@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 32 ] , "$next_frame": "piston_one_10" , "$frame_time": 0.05              },
+  "piston_one_10@recolourful_animations.basic_uv_anim_template" : { "$frame": [ 0, 0 ]  , "$next_frame": "piston_one_11" , "$frame_time": 10                },
+  "piston_one_11@recolourful_animations.basic_uv_anim_template" : { "$frame": [ 0, 32 ] , "$next_frame": "piston_one_12" , "$frame_time": 0.05              },
+  "piston_one_12@recolourful_animations.basic_uv_anim_template" : { "$frame": [ 0, 64 ] , "$next_frame": "piston_one_13" , "$frame_time": 2                 },
+  "piston_one_13@recolourful_animations.basic_uv_anim_template" : { "$frame": [ 0, 32 ] , "$next_frame": "piston_one_14" , "$frame_time": 0.05              },
+  "piston_one_14@recolourful_animations.basic_uv_anim_template" : { "$frame": [ 0, 0 ]  , "$next_frame": "piston_one_0"  , "$frame_time": 1                 },
+
+  "piston_two_0@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 0 ]  , "$next_frame": "piston_two_1"  , "$frame_time": 9.200000000000001 },
+  "piston_two_1@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 16 ] , "$next_frame": "piston_two_2"  , "$frame_time": 0.05              },
+  "piston_two_2@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 32 ] , "$next_frame": "piston_two_3"  , "$frame_time": 2                 },
+  "piston_two_3@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 16 ] , "$next_frame": "piston_two_4"  , "$frame_time": 0.05              },
+  "piston_two_4@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 0 ]  , "$next_frame": "piston_two_5"  , "$frame_time": 10                },
+  "piston_two_5@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 0 ]  , "$next_frame": "piston_two_6"  , "$frame_time": 1                 },
+  "piston_two_6@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 0 ]  , "$next_frame": "piston_two_7"  , "$frame_time": 5                 },
+  "piston_two_7@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 16 ] , "$next_frame": "piston_two_8"  , "$frame_time": 0.05              },
+  "piston_two_8@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 32 ] , "$next_frame": "piston_two_9"  , "$frame_time": 2                 },
+  "piston_two_9@recolourful_animations.basic_uv_anim_template"  : { "$frame": [ 0, 16 ] , "$next_frame": "piston_two_10" , "$frame_time": 0.05              },
+  "piston_two_10@recolourful_animations.basic_uv_anim_template" : { "$frame": [ 0, 0 ]  , "$next_frame": "piston_two_11" , "$frame_time": 10                },
+  "piston_two_11@recolourful_animations.basic_uv_anim_template" : { "$frame": [ 0, 16 ] , "$next_frame": "piston_two_12" , "$frame_time": 0.05              },
+  "piston_two_12@recolourful_animations.basic_uv_anim_template" : { "$frame": [ 0, 32 ] , "$next_frame": "piston_two_13" , "$frame_time": 2                 },
+  "piston_two_13@recolourful_animations.basic_uv_anim_template" : { "$frame": [ 0, 16 ] , "$next_frame": "piston_two_14" , "$frame_time": 0.05              },
+  "piston_two_14@recolourful_animations.basic_uv_anim_template" : { "$frame": [ 0, 0 ]  , "$next_frame": "piston_two_0"  , "$frame_time": 0.8               },
+
+  //ender eye - ender_chest_screen.atemp
+  "ender_eye_0@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 0 ], "$next_frame": "ender_eye_1", "$frame_time": 1},
+  "ender_eye_1@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 30 ], "$next_frame": "ender_eye_2", "$frame_time": 0.1},
+  "ender_eye_2@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 40 ], "$next_frame": "ender_eye_3", "$frame_time": 0.5},
+  "ender_eye_3@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 30 ], "$next_frame": "ender_eye_4", "$frame_time": 0.1},
+  "ender_eye_4@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 0 ], "$next_frame": "ender_eye_5", "$frame_time": 0.05},
+  "ender_eye_5@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 50 ], "$next_frame": "ender_eye_6", "$frame_time": 0.1},
+  "ender_eye_6@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 60 ], "$next_frame": "ender_eye_7", "$frame_time": 0.5},
+  "ender_eye_7@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 70 ], "$next_frame": "ender_eye_8", "$frame_time": 0.1},
+  "ender_eye_8@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 20 ], "$next_frame": "ender_eye_9", "$frame_time": 0.1},
+  "ender_eye_9@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 10 ], "$next_frame": "ender_eye_10", "$frame_time": 0.1},
+  "ender_eye_10@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 0 ], "$next_frame": "ender_eye_11", "$frame_time": 6},
+  "ender_eye_11@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 80 ], "$next_frame": "ender_eye_0", "$frame_time": 1},
+
+  //villager eyes - recolourful_villager.atemp & trading_screen.atemp
+  "villager_eyes_0@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 0 ], "$next_frame": "villager_eyes_1", "$frame_time": 5.0},
+  "villager_eyes_1@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 5 ], "$next_frame": "villager_eyes_2", "$frame_time": 3.0},
+  "villager_eyes_2@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 0 ], "$next_frame": "villager_eyes_3", "$frame_time": 3.0},
+  "villager_eyes_3@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 10 ], "$next_frame": "villager_eyes_4", "$frame_time": 1.0},
+  "villager_eyes_4@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 20 ], "$next_frame": "villager_eyes_5", "$frame_time": 0.1},
+  "villager_eyes_5@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 25 ], "$next_frame": "villager_eyes_6", "$frame_time": 0.1},
+  "villager_eyes_6@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 30 ], "$next_frame": "villager_eyes_0", "$frame_time": 0.1},
+  
+  "weaponsmith_villager_eyes_0@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 0 ], "$next_frame": "weaponsmith_villager_eyes_1", "$frame_time": 5.0},
+  "weaponsmith_villager_eyes_1@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 5 ], "$next_frame": "weaponsmith_villager_eyes_2", "$frame_time": 1.0},
+  "weaponsmith_villager_eyes_2@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 15 ], "$next_frame": "weaponsmith_villager_eyes_3", "$frame_time": 0.1},
+  "weaponsmith_villager_eyes_3@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 20 ], "$next_frame": "weaponsmith_villager_eyes_4", "$frame_time": 0.1},
+  "weaponsmith_villager_eyes_4@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 25 ], "$next_frame": "weaponsmith_villager_eyes_5", "$frame_time": 0.1},
+  "weaponsmith_villager_eyes_5@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 0 ], "$next_frame": "weaponsmith_villager_eyes_6", "$frame_time": 3.0},
+  "weaponsmith_villager_eyes_6@recolourful_animations.basic_uv_anim_template": {"$frame": [ 0, 10 ], "$next_frame": "weaponsmith_villager_eyes_0", "$frame_time": 2.0}
+}

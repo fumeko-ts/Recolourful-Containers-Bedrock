@@ -1,5 +1,5 @@
 /**
-// © 2026 ashura_temps,    All Rights Reserved.
+// © 2026 Ashura_Tepes  All Rights Reserved.
 //
 // This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
 // Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
@@ -19,10 +19,10 @@
   "text_edit_box": {
     "type": "edit_box",
     "text_box_name": "$text_box_name",
-    "max_length": 30,
+    "max_length": 50,
     "text_type": "ExtendedASCII",
-    "text_control": "$text_edit_text_control",
-    "place_holder_control": "place_holder_text_label",
+    "text_control": "$text_edit_label_control_name",
+    "place_holder_control": "$placeholder_control",
     "locked_control": "locked",
     "default_control": "default",
     "hover_control": "hover",
@@ -43,6 +43,20 @@
         "handle_select": false,
         "handle_deselect": true,
         "consume_event": false
+      },
+      {
+        "from_button_id": "button.menu_secondary_select",
+        "to_button_id": "button.text_edit_box_selected",
+        "mapping_type": "pressed",
+        "handle_select": true,
+        "handle_deselect": true
+      },
+      {
+        "from_button_id": "button.menu_secondary_select",
+        "to_button_id": "button.text_edit_box_selected",
+        "mapping_type": "global",
+        "handle_select": false,
+        "handle_deselect": true
       },
       {
         "from_button_id": "button.menu_ok",
@@ -75,22 +89,21 @@
       }
     ],
     "$text_edit_color|default": "white",
-    "$text_edit_locked_color|default": "",
+    "$text_edit_locked_color|default": "white",
     "$text_box_content|default": "#text_box_item_name",
     "$clipping_panel_size|default": ["100% - 4px", "100% - 4px"],
-    "$text_edit_text_control|default": "display_text",
-    "$default_control|default": "common.edit_box_indent",
-    "$locked_control|default": "common.edit_box_indent",
-    "$hover_control|default": "common.edit_box_indent_hover",
-    "$pressed_control|default": "common.edit_box_indent_hover",
+    "$text_edit_label_control_name|default": "display_text",
+
     "$extra_contents|default": "global.empty_panel",
+
+    "$default_control|default": "global.empty_panel",
+    "$locked_control|default": "global.empty_panel",
+    "$hover_control|default": "global.empty_panel",
+    "$pressed_control|default": "global.empty_panel",
+
     "$text_box_name|default": "#text_box_name",
     "$edit_label_offset|default": [0, 0],
-    "$place_holder_text|default": "",
-    "$place_holder_text_color|default": "",
-    "$place_holder_text_shadow_color|default": "",
-    "$place_holder_text_offset|default": [2, 0],
-    "$use_text_clear_button|default": false,
+
     "enabled": "#enabled",
     "bindings": [
       {
@@ -100,10 +113,39 @@
         "binding_name_override": "#enabled"
       }
     ],
+    "$text_box_input_label_bindings|default": [
+      {
+        "binding_type": "global",
+        "binding_condition": "visible",
+        "binding_collection_name": "Minecraft",
+        "binding_name": "$text_box_content",
+        "binding_name_override": "#item_name"
+      }
+    ],
+    "$text_edit_label_size|default": ["default", 10],
+
     "focus_enabled": "$game_pad",
     "focus_wrap_enabled": false,
     "focus_magnet_enabled": false,
     "default_focus_precedence": 1,
+
+    //clear text button variables
+    "$ignore_clear_text_button|default": false,
+    "$clear_text_icon_size|default": [14, 14],
+    "$clear_text_button_size|default": [14, 14],
+    "$clear_text_icon_uv_size|default": [14, 14],
+    "$clear_text_icon_uv|default": [0, 0],
+    "$clear_text_button_default_texture|default": "textures/ui/ashur/search_clear",
+    "$clear_text_button_hover_texture|default": "textures/ui/ashur/search_clear_hover",
+    "$clear_text_button_pressed_texture|default": "textures/ui/ashur/search_clear",
+
+    "$place_holder_text|default": "_",
+    "$placeholder_text_anims|default": ["@container_common.text_blink_1"],
+    "$edit_area_placeholder_text_color|default": [1.0, 1.0, 1.0],
+    "$edit_area_placeholder_text_shadow_color|default": [0.251, 0.251, 0.251],
+    "$place_holder_text_offset|default": [2, 0],
+    "$placeholder_control|default": "text_edit_area.default_placeholder_text",
+
     "controls": [
       {
         "text_clipping_panel@global.empty_panel": {
@@ -114,7 +156,7 @@
           "clips_children": true,
           "controls": [
             {
-              "$text_edit_text_control@text_edit_area.label_template": {
+              "$text_edit_label_control_name@text_edit_area.label_template": {
                 "layer": 4,
                 "text": "#item_name",
                 "offset": "$edit_label_offset",
@@ -122,46 +164,18 @@
                 "locked_color": "$text_edit_locked_color",
                 "localize": false,
                 "property_bag": { "#property_field": "#item_name" },
-                "bindings": [
-                  {
-                    "binding_type": "global",
-                    "binding_condition": "visible",
-                    "binding_collection_name": "Minecraft",
-                    "binding_name": "$text_box_content",
-                    "binding_name_override": "#item_name"
-                  }
-                ]
+                "bindings": "$text_box_input_label_bindings"
               }
             },
             {
-              "place_holder_text_label@global.empty_label": {
-                "size": ["100%", "100%"],
-                "offset": "$place_holder_text_offset",
-                "controls": [
-                  {
-                    "overlay@text_edit_area.label_template": {
-                      "layer": 3,
-                      "text": "$place_holder_text",
-                      "color": "$place_holder_text_color",
-                      "localize": true
-                    }
-                  },
-                  {
-                    "underlay@text_edit_area.label_template": {
-                      "offset": [1, 1],
-                      "text": "$place_holder_text",
-                      "color": "$place_holder_text_shadow_color",
-                      "localize": true
-                    }
-                  }
-                ],
+              "$placeholder_control@$placeholder_control": {
                 "bindings": [
                   {
                     "binding_type": "view",
-                    "source_control_name": "$text_edit_text_control",
+                    "resolve_sibling_scope": true,
+                    "source_control_name": "$text_edit_label_control_name",
                     "source_property_name": "(#item_name = '')",
-                    "target_property_name": "#visible",
-                    "resolve_sibling_scope": true
+                    "target_property_name": "#visible"
                   }
                 ]
               }
@@ -174,32 +188,35 @@
       { "hover@$hover_control": {} },
       { "pressed@$pressed_control": {} },
       { "$extra_contents@$extra_contents": {} },
-
       {
-        "text_clear_button": {
-          "ignored": "(not $use_text_clear_button)",
-          "type": "button",
-          "layer": 7,
-          "size": [14, 14],
+        "input_test@global.root_panel": {
+          "$size": "$clear_text_button_size",
+          "layer": 20,
+          "ignored": "$ignore_clear_text_button",
           "anchor_from": "right_middle",
           "anchor_to": "right_middle",
-          "default_control": "default",
-          "hover_control": "hover",
-          "pressed_control": "pressed",
-          "sound_name": "random.click",
-          "sound_volume": 1,
-          "sound_pitch": 1,
-          "button_mappings": [
-            {
-              "from_button_id": "button.menu_select",
-              "to_button_id": "button.text_edit_box_clear",
-              "mapping_type": "pressed"
-            }
-          ],
           "controls": [
-            { "default@text_edit_area.clear_text_icon_template": { "texture": "textures/search_clear.png" } },
-            { "hover@text_edit_area.clear_text_icon_template": { "texture": "textures/search_clear_hover.png" } },
-            { "pressed@text_edit_area.clear_text_icon_template": { "texture": "textures/search_clear_hover.png" } }
+            {
+              "clear_text_button": {
+                "type": "button",
+                "layer": 2,
+                "default_control": "default",
+                "hover_control": "hover",
+                "pressed_control": "pressed",
+                "button_mappings": [
+                  {
+                    "from_button_id": "button.menu_select",
+                    "to_button_id": "button.text_edit_box_clear",
+                    "mapping_type": "pressed"
+                  }
+                ],
+                "controls": [
+                  { "default@text_edit_area.text_clear_icon": {} },
+                  { "hover@text_edit_area.text_clear_icon": { "texture": "$clear_text_button_hover_texture" } },
+                  { "pressed@text_edit_area.text_clear_icon": { "texture": "$clear_text_button_pressed_texture" } }
+                ]
+              }
+            }
           ],
           "bindings": [
             {
@@ -212,16 +229,44 @@
       }
     ]
   },
-  "clear_text_icon_template@global.empty_image": {
-    "size": [14, 14]
+  "text_clear_icon@screen_content.image_element": {
+    "size": "$clear_text_icon_size",
+    "uv": "$clear_text_icon_uv",
+    "uv_size": "$clear_text_icon_uv_size",
+    "texture": "$clear_text_button_default_texture"
   },
   "label_template": {
     "type": "label",
-    "size": ["default", 10],
+    "size": "$text_edit_label_size",
     "layer": 2,
     "anchor_from": "left_middle",
     "anchor_to": "left_middle",
     "font_size": "normal",
     "text_alignment": "left"
+  },
+
+  "default_placeholder_text@global.empty_image": {
+    "propagate_alpha": true,
+    "disable_anim_fast_forward": true,
+    "controls": [
+      {
+        "overlay@text_edit_area.label_template": {
+          "layer": 4,
+          "text": "$place_holder_text",
+          "color": "$edit_area_placeholder_text_color",
+          "localize": true
+        }
+      },
+      {
+        "underlay@text_edit_area.label_template": {
+          "offset": [1, 1],
+          "text": "$place_holder_text",
+          "color": "$edit_area_placeholder_text_shadow_color",
+          "localize": true
+        }
+      }
+    ],
+    "offset": "$place_holder_text_offset",
+    "anims": "$placeholder_text_anims"
   }
 }

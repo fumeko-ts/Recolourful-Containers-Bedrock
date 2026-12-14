@@ -40,6 +40,7 @@ atemp.trade.index:_2= - 見習い
 atemp.trade.index:_3= - 一人前
 atemp.trade.index:_4= - 熟練者
 atemp.trade.index:_5= - 達人
+
 tile.shulkerBoxWhite.name=§f§r白色のシュルカーボックス 
 tile.shulkerBoxOrange.name=§p§r橙色のシュルカーボックス 
 tile.shulkerBoxMagenta.name=§5§r赤紫色のシュルカーボックス 
@@ -115,6 +116,7 @@ action.interact.drop_item=§8アイテムを落とす
 action.interact.allay=§8アレイにアイテムを渡す
 action.interact.exit.raft=§8イカダを降りる
 
+
 item.bundle=§z§rバンドル
 item.black_bundle=§0§r黒色のバンドル
 item.white_bundle=§f§r白色のバンドル
@@ -135,9 +137,36 @@ item.cyan_bundle=§3§r青緑色のバンドル
 
 container.enchant.clue=%s §r. . . ?
 
-atemp.recipe_book.searchBox=§o検索…
+atemp.recipe_book.searchBox=検索…
+
 ashur.tab.items=雑貨
 ashur.tab.nature=自然
 ashur.tab.equipment=装備
 ashur.tab.construction=建築
 ashur.tab.search=検索
+
+item.chest_boat.pale_oak.name=§f§rチェスト付きのペールオークのボート 
+item.chest_boat.oak.name=§7§rチェスト付きのオークのボート 
+item.chest_boat.spruce.name=§0§rチェスト付きのトウヒのボート 
+item.chest_boat.birch.name=§v§rチェスト付きのシラカバのボート 
+item.chest_boat.jungle.name=§2§rチェスト付きのジャングルのボート 
+item.chest_boat.acacia.name=§6§rチェスト付きのアカシアのボート 
+item.chest_boat.big_oak.name=§8§rチェスト付きのダークオークのボート 
+item.chest_boat.mangrove.name=§c§rチェスト付きのマングローブのボート 
+item.chest_boat.cherry.name=§d§rチェスト付きのサクラのボート 
+item.chest_boat.poplar.name=§a§rチェスト付きのポプラのボート 
+
+atemp.recipebook.next_page=次のページ
+atemp.recipebook.previous_page=前のページ
+atemp.recipebook.toggleRecipes.all=すべてのアイテムを表示中
+atemp.recipebook.toggleRecipes.blastable=溶鉱可能なアイテムを表示中
+atemp.recipebook.toggleRecipes.craftable=クラフト可能なアイテムを表示中
+atemp.recipebook.toggleRecipes.smeltable=製錬可能なアイテムを表示中
+atemp.recipebook.toggleRecipes.smokable=燻製可能なアイテムを表示中
+
+tile.exposed_copper_chest.name=§e§r風化した銅のチェスト 
+tile.weathered_copper_chest.name=§w§r錆びた銅のチェスト 
+tile.oxidized_copper_chest.name=§x§r酸化した銅のチェスト 
+tile.waxed_exposed_copper_chest.name=§e§r錆止めされた風化した銅のチェスト 
+tile.waxed_weathered_copper_chest.name=§w§r錆止めされた錆びた銅のチェスト 
+tile.waxed_oxidized_copper_chest.name=§x§r錆止めされた酸化した銅のチェスト 

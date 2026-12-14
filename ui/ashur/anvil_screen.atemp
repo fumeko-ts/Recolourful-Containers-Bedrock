@@ -1,5 +1,5 @@
 /**
-// © 2026 ashura_temps,    All Rights Reserved.
+// © 2026 Ashura_Tepes  All Rights Reserved.
 //
 // This UI is custom-made. You are allowed to use it **only as-is**, inside the game.
 // Do not modify, extract, reuse, or share any part of this UI including .json, .atemp files,
@@ -23,7 +23,7 @@
       { "extensions@rcc-extensions.anvil_screen": {} },
       {
         "anvil_hammer_anim@screen_content.image_element": {
-          "texture": "assets/variants/animated/anvil.png",
+          "texture": "assets/variants/animated/anvil",
           "uv_size": [23, 23],
           "size": [23, 23],
           "layer": 2,
@@ -31,7 +31,7 @@
           "anchor_to": "top_left",
           "anchor_from": "top_left",
           "animation_reset_name": "screen_animation_reset",
-          "uv": "@anvil_hammer.hammer_0",
+          "uv": "@recolourful_animations.anvil_hammer_uv_0",
           "disable_anim_fast_forward": true
         }
       },
@@ -53,13 +53,12 @@
                     "anvil_text_control@text_edit_area.text_edit_box": {
                       "size": [110, 16],
                       "$edit_label_offset": [1, 0],
+                      "$ignore_clear_text_button": true,
+                      "$text_edit_label_size": ["default", 10],
                       "$text_edit_color": [0.231, 0.231, 0.231, 1],
-                      "$default_control": "global.empty_panel",
-                      "$locked_control": "global.empty_panel",
-                      "$hover_control": "global.empty_panel",
-                      "$pressed_control": "global.empty_panel",
                       "$extra_contents": "anvil_screen.edit_area_background",
-                      "$text_edit_text_control": "anvil_text_input",
+                      "$text_edit_label_control_name": "anvil_text_input",
+                      "$place_holder_text_offset": [1, 0],
                       "bindings": [
                         {
                           "binding_type": "collection",
@@ -164,42 +163,49 @@
           "anchor_from": "top_left",
           "controls": [
             {
-              "status@global.empty_panel": {
-                "size": ["100%c", "100%c"],
+              "anvil_status_label@screen_content.image_element": {
+                "texture": "textures/ui/Gray",
+                "size": ["100%c + 6px", "100%c + 4px"],
                 "anchor_to": "bottom_right",
                 "anchor_from": "bottom_right",
+                "alpha": 0.3,
+                "layer": 4,
                 "controls": [
                   {
-                    "anvil_status_label@screen_content.image_element": {
-                      "texture": "textures/ui/Gray",
-                      "layer": 4,
-                      "size": ["100%c + 6px", "100%c + 4px"],
-                      "alpha": 0.3,
-                      "controls": [
-                        {
-                          "cost_text_red@anvil_screen.cost_label": {
-                            "color": [1.0, 0.35, 0.35],
-                            "$cost_bindings": "#cost_text_red"
-                          }
-                        },
-                        {
-                          "cost_text_green@anvil_screen.cost_label": {
-                            "color": [0.494, 0.988, 0.125, 1.0],
-                            "$cost_bindings": "#cost_text_green"
-                          }
-                        }
-                      ],
+                    "cost_label@global.empty_label": {
+                      "shadow": true,
+                      "layer": 10,
+                      "text": "#text",
+                      "property_bag": {
+                        "#color_1": [1.0, 0.35, 0.35, 1.0],
+                        "#color_2": [0.494, 0.988, 0.125, 1.0]
+                      },
                       "bindings": [
-                        { "binding_name": "#cost_text_red" },
-                        { "binding_name": "#cost_text_green" },
+                        //using these incase someone has gamemode changed wilst inside container
+                        { "binding_name": "#cost_text_red", "binding_condition": "always" },
+                        { "binding_name": "#cost_text_green", "binding_condition": "always" },
                         {
                           "binding_type": "view",
-                          "binding_condition": "always",
-                          "source_property_name": "(#cost_text_red or #cost_text_green)",
-                          "target_property_name": "#visible"
+                          "binding_condition": "always_when_visible",
+                          "source_property_name": "('#color_' + ((#cost_text_red * 1) + (#cost_text_green * 2)))",
+                          "target_property_name": "#color"
+                        },
+                        {
+                          "binding_name": "#cost_text",
+                          "binding_condition": "always_when_visible",
+                          "binding_name_override": "#text"
                         }
                       ]
                     }
+                  }
+                ],
+                "bindings": [
+                  {
+                    "binding_type": "view",
+                    "binding_condition": "always",
+                    "source_control_name": "cost_label",
+                    "source_property_name": "(#cost_text_red or #cost_text_green)",
+                    "target_property_name": "#visible"
                   }
                 ]
               }
@@ -207,40 +213,7 @@
           ]
         }
       },
-      {
-        "anvil_highlight@global.empty_image": {
-          "texture": "textures/anvil_highlight.png",
-          "alpha": "@anvil_screen.anvil_highlight_alpha_1",
-          "size": [68, 33],
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "layer": 18,
-          "bindings": [
-            {
-              "binding_type": "view",
-              "binding_condition": "always",
-              "source_control_name": "anvil_text_input",
-              "source_property_name": "(#item_name = '')",
-              "target_property_name": "#no_text"
-            },
-            {
-              "binding_type": "collection",
-              "binding_collection_name": "anvil_input_items",
-              "binding_name": "#item_id_aux",
-              "binding_name_override": "#anvil_input_items"
-            },
-            {
-              "binding_type": "view",
-              "binding_condition": "always",
-              "source_property_name": "(#no_text and (#anvil_input_items = -1))",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "inventory_and_hotbar@container_common.container_bottom_section": {}
-      }
+      { "inventory_section@container_common.inventory_section_with_label": {} }
     ]
   },
   "edit_area_background@global.empty_panel": {
@@ -252,7 +225,7 @@
             {
               "binding_type": "view",
               "binding_condition": "always",
-              "source_control_name": "anvil_highlight",
+              "source_control_name": "anvil_text_control",
               "source_property_name": "(#anvil_input_items = -1)",
               "target_property_name": "#visible"
             }
@@ -265,7 +238,7 @@
             {
               "binding_type": "view",
               "binding_condition": "always",
-              "source_control_name": "anvil_highlight",
+              "source_control_name": "anvil_text_control",
               "source_property_name": "(not (#anvil_input_items = -1))",
               "target_property_name": "#visible"
             }
@@ -273,23 +246,5 @@
         }
       }
     ]
-  },
-  "cost_label@global.empty_label": {
-    "shadow": true,
-    "layer": 10,
-    "text": "#text",
-    "bindings": [
-      { "binding_name": "#cost_text", "binding_name_override": "#text" },
-      { "binding_name": "$cost_bindings", "binding_name_override": "#visible" }
-    ]
-  },
-  "blitsprite_alpha_template": {
-    "anim_type": "alpha",
-    "duration": 0.4,
-    "from": "$frame",
-    "to": "$frame",
-    "next": "('@anvil_screen.' + $next)"
-  },
-  "anvil_highlight_alpha_1@anvil_screen.blitsprite_alpha_template": { "$frame": 0, "$next": "anvil_highlight_alpha_2" },
-  "anvil_highlight_alpha_2@anvil_screen.blitsprite_alpha_template": { "$frame": 1, "$next": "anvil_highlight_alpha_1" }
+  }
 }

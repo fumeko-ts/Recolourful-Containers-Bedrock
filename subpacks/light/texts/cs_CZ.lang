@@ -40,6 +40,7 @@ atemp.trade.index:_2= - Učedník
 atemp.trade.index:_3= - Nádeník
 atemp.trade.index:_4= - Expert
 atemp.trade.index:_5= - Mistr
+
 tile.shulkerBoxWhite.name=§f§rBílá krabice z krabicovce 
 tile.shulkerBoxOrange.name=§p§rOranžová krabice z krabicovce 
 tile.shulkerBoxMagenta.name=§5§rPurpurová krabice z krabicovce 
@@ -114,6 +115,7 @@ action.interact.wax_off=§8Odvoskovat
 action.interact.drop_item=§8Zahodit předmět
 action.interact.allay=§8Dát předmět nádeníkovi
 action.interact.exit.raft=§8Opustit Raft
+
 item.bundle=§z§rSada
 item.black_bundle=§0§rČerná sada
 item.white_bundle=§f§rBílá sada
@@ -134,9 +136,36 @@ item.cyan_bundle=§3§rAzurová sada
 
 container.enchant.clue=%s §r. . . ?
 
-atemp.recipe_book.searchBox=§oHledat...
+atemp.recipe_book.searchBox=Hledat...
+
 ashur.tab.items=Různé
 ashur.tab.nature=Příroda
 ashur.tab.equipment=Vybavení
 ashur.tab.construction=Stavba
 ashur.tab.search=Hledat
+
+item.chest_boat.pale_oak.name=§f§rČlun ze sinalého dubu s truhlou 
+item.chest_boat.oak.name=§7§rDubový člun s truhlou 
+item.chest_boat.spruce.name=§0§rSmrkový člun s truhlou 
+item.chest_boat.birch.name=§v§rBřezový člun s truhlou 
+item.chest_boat.jungle.name=§2§rSekvojový člun s truhlou 
+item.chest_boat.acacia.name=§6§rAkáciový člun s truhlou 
+item.chest_boat.big_oak.name=§8§rČlun z tmavého dubu s truhlou 
+item.chest_boat.mangrove.name=§c§rMangrovový člun s truhlou 
+item.chest_boat.cherry.name=§d§rTřešňový člun s truhlou 
+item.chest_boat.poplar.name=§a§rTopolový člun s truhlou 
+
+atemp.recipebook.next_page=Další strana
+atemp.recipebook.previous_page=Předchozí strana
+atemp.recipebook.toggleRecipes.all=Zobrazení všech
+atemp.recipebook.toggleRecipes.blastable=Zobrazení vytavitelných
+atemp.recipebook.toggleRecipes.craftable=Zobrazení vytvořitelných
+atemp.recipebook.toggleRecipes.smeltable=Zobrazení tepelně zpracovatelných
+atemp.recipebook.toggleRecipes.smokable=Zobrazení upečitelných
+
+tile.exposed_copper_chest.name=§e§rOdhalená měděná truhla 
+tile.weathered_copper_chest.name=§w§rZvětralá měděná truhla 
+tile.oxidized_copper_chest.name=§x§rZoxidovaná měděná truhla 
+tile.waxed_exposed_copper_chest.name=§e§rVoskovaná odhalená měděná truhla 
+tile.waxed_weathered_copper_chest.name=§w§rVoskovaná zvětralá měděná truhla 
+tile.waxed_oxidized_copper_chest.name=§x§rVoskovaná zoxidovaná měděná truhla 

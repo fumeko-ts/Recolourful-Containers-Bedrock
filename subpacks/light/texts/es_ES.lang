@@ -40,6 +40,7 @@ atemp.trade.index:_2= - Aprendiz
 atemp.trade.index:_3= - Viajero
 atemp.trade.index:_4= - Experto
 atemp.trade.index:_5= - Maestro
+
 tile.shulkerBoxWhite.name=§f§rCaja de Shulker blanca 
 tile.shulkerBoxOrange.name=§p§rCaja de Shulker naranja 
 tile.shulkerBoxMagenta.name=§5§rCaja de Shulker magenta 
@@ -114,6 +115,7 @@ action.interact.wax_off=§8Quitar cera
 action.interact.drop_item=§8Soltar objeto
 action.interact.allay=§8Regala un artículo al ayudante
 action.interact.exit.raft=§8Abandonar balsa
+
 item.bundle=§z§rLote
 item.black_bundle=§0§rLote negro
 item.white_bundle=§f§rLote blanco
@@ -134,9 +136,36 @@ item.cyan_bundle=§3§rLote cian
 
 container.enchant.clue=%s §r. . . ?
 
-atemp.recipe_book.searchBox=§oBuscar...
+atemp.recipe_book.searchBox=Buscar...
+
 ashur.tab.items=Miscelánea
 ashur.tab.nature=Naturaleza
 ashur.tab.equipment=Equipamiento
 ashur.tab.construction=Construcción
 ashur.tab.search=Buscar
+
+item.chest_boat.pale_oak.name=§f§rBarco de roble pálido con cofre 
+item.chest_boat.oak.name=§7§rBarco de roble con cofre 
+item.chest_boat.spruce.name=§0§rBarco de abeto con cofre 
+item.chest_boat.birch.name=§v§rBarco de abedul con cofre 
+item.chest_boat.jungle.name=§2§rBarco de jungla con cofre 
+item.chest_boat.acacia.name=§6§rBarco de acacia con cofre 
+item.chest_boat.big_oak.name=§8§rBarco de roble oscuro con cofre 
+item.chest_boat.mangrove.name=§c§rBarco del manglar con cofre 
+item.chest_boat.cherry.name=§d§rBarco de cerezo con cofre 
+item.chest_boat.poplar.name=§a§rBarca de álamo con cofre 
+
+atemp.recipebook.next_page=Siguiente página
+atemp.recipebook.previous_page=Página anterior
+atemp.recipebook.toggleRecipes.all=Mostrando todas
+atemp.recipebook.toggleRecipes.blastable=Mostrando fundibles en alto horno
+atemp.recipebook.toggleRecipes.craftable=Mostrando fabricables
+atemp.recipebook.toggleRecipes.smeltable=Mostrando fundibles
+atemp.recipebook.toggleRecipes.smokable=Mostrando ahumables
+
+tile.exposed_copper_chest.name=§e§rCofre de cobre expuesto 
+tile.weathered_copper_chest.name=§w§rCofre de cobre degradado 
+tile.oxidized_copper_chest.name=§x§rCofre de cobre oxidado 
+tile.waxed_exposed_copper_chest.name=§e§rCofre de cobre expuesto encerado 
+tile.waxed_weathered_copper_chest.name=§w§rCofre de cobre degradado encerado 
+tile.waxed_oxidized_copper_chest.name=§x§rCofre de cobre oxidado encerado 

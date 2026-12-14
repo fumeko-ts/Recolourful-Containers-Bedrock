@@ -26,7 +26,7 @@ atemp.entity.id::lb:.villager=Könyvtáros
 atemp.entity.id::sh:.villager=Pásztor
 atemp.entity.id::tl:.villager=Eszközkovács
 atemp.entity.id::ws:.villager=Fegyverkovács
-atemp.entity.id::ms:.villager=Mason
+atemp.entity.id::ms:.villager=Kőműves
 atemp.entity.villager.unskilled=Képzetlen falusi
 entity.wandering_trader.name=§zVándorkereskedő
 ashur.mode.manifest=Világos mód
@@ -40,6 +40,7 @@ atemp.trade.index:_2= - Tanuló
 atemp.trade.index:_3= - Iparos
 atemp.trade.index:_4= - Szakértő
 atemp.trade.index:_5= - Mester
+
 tile.shulkerBoxWhite.name=§f§rFehér Shulker-doboz 
 tile.shulkerBoxOrange.name=§p§rNarancssárga Shulker-doboz 
 tile.shulkerBoxMagenta.name=§5§rBíborvörös Shulker-doboz 
@@ -114,6 +115,7 @@ action.interact.wax_off=§8Viaszozás ki
 action.interact.drop_item=§8Tárgy eldobása
 action.interact.allay=§8Tárgy átadása egy munkásnak
 action.interact.exit.raft=§8Tutaj elhagyása
+
 item.bundle=§z§rCsomaggyűjtemény
 item.black_bundle=§0§rFekete zsák
 item.white_bundle=§f§rFehér zsák
@@ -134,9 +136,36 @@ item.cyan_bundle=§3§rTürkizkék zsák
 
 container.enchant.clue=%s §r. . . ?
 
-atemp.recipe_book.searchBox=§oKeresés...
+atemp.recipe_book.searchBox=Keresés...
+
 ashur.tab.items=Egyéb
 ashur.tab.nature=Természet
 ashur.tab.equipment=Felszerelés
 ashur.tab.construction=Építés
 ashur.tab.search=Keresés
+
+item.chest_boat.pale_oak.name=§f§rFakótölgy csónak ládával 
+item.chest_boat.oak.name=§7§rTölgyfa csónak ládával 
+item.chest_boat.spruce.name=§0§rFenyőfa csónak ládával 
+item.chest_boat.birch.name=§v§rNyírfa csónak ládával 
+item.chest_boat.jungle.name=§2§rTrópusi fa csónak ládával 
+item.chest_boat.acacia.name=§6§rAkáciafa csónak ládával 
+item.chest_boat.big_oak.name=§8§rSötéttölgy csónak ládával 
+item.chest_boat.mangrove.name=§c§rMangrove csónak ládával 
+item.chest_boat.cherry.name=§d§rCseresznyefa csónak ládával 
+item.chest_boat.poplar.name=§a§rNyárfa csónak ládával 
+
+atemp.recipebook.next_page=Következő oldal
+atemp.recipebook.previous_page=Előző oldal
+atemp.recipebook.toggleRecipes.all=Összes megjelenítve
+atemp.recipebook.toggleRecipes.blastable=Olvaszthatóak megjelenítve
+atemp.recipebook.toggleRecipes.craftable=Barkácsolhatóak megjelenítve
+atemp.recipebook.toggleRecipes.smeltable=Süthetőek megjelenítve
+atemp.recipebook.toggleRecipes.smokable=Füstölhetőek megjelenítve
+
+tile.exposed_copper_chest.name=§e§rKopott rézláda 
+tile.weathered_copper_chest.name=§w§rViharvert rézláda 
+tile.oxidized_copper_chest.name=§x§rPatinás rézláda 
+tile.waxed_exposed_copper_chest.name=§e§rViaszolt, kopott rézláda 
+tile.waxed_weathered_copper_chest.name=§w§rViaszolt viharvert rézláda 
+tile.waxed_oxidized_copper_chest.name=§x§rViaszolt patinás rézláda 
