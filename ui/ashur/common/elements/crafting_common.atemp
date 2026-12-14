@@ -200,6 +200,39 @@
     "anchor_to": "bottom_right",
     "offset": "$recipe_layout_texture_offset",
     "$recipe_book_toggle_spritesheet|default": "assets/sprites/recipe_book/extras/recipe_default",
+    "$layout_default_bindings|default": [
+      {
+        "binding_type": "global",
+        "binding_name": "(not #is_recipe_book_layout)",
+        "binding_name_override": "#visible"
+      }
+    ],
+    "$layout_hover_bindings|default": [
+      {
+        "binding_type": "global",
+        "binding_name": "#is_recipe_book_layout",
+        "binding_name_override": "#visible"
+      }
+    ],
+    "variables": {
+      "requires": "($is_smelting_screen and $pocket_screen)",
+      "$layout_default_bindings": [
+        {
+          "binding_type": "view",
+          "source_control_name": "survival_inventory_toggle",
+          "source_property_name": "#visible",
+          "target_property_name": "#visible"
+        }
+      ],
+      "$layout_hover_bindings": [
+        {
+          "binding_type": "view",
+          "source_control_name": "survival_inventory_toggle",
+          "source_property_name": "(not #visible)",
+          "target_property_name": "#visible"
+        }
+      ]
+    },
     "controls": [
       {
         "recipe_book_closed@screen_content.image_element": {
@@ -207,13 +240,7 @@
           "texture": "$recipe_book_toggle_spritesheet",
           "uv": [0, 0],
           "uv_size": [21, 21],
-          "bindings": [
-            {
-              "binding_type": "global",
-              "binding_name": "(not #is_recipe_book_layout)",
-              "binding_name_override": "#visible"
-            }
-          ]
+          "bindings": "$layout_default_bindings"
         }
       },
       {
@@ -222,13 +249,7 @@
           "texture": "$recipe_book_toggle_spritesheet",
           "uv": [21, 0],
           "uv_size": [21, 21],
-          "bindings": [
-            {
-              "binding_type": "global",
-              "binding_name": "#is_recipe_book_layout",
-              "binding_name_override": "#visible"
-            }
-          ]
+          "bindings": "$layout_hover_bindings"
         }
       }
     ]
