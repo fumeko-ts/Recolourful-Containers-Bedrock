@@ -56,9 +56,9 @@
                   {
                     "search_toggle@d\u00e9esse_searchItems.search_bar_button_2": {
                       "size": [20, 20],
-                      "anchor_from": "top_right",
-                      "anchor_to": "top_left",
-                      "offset": [2, 0]
+                      "anchor_from": "bottom_right",
+                      "anchor_to": "bottom_left",
+                      "offset": [2, -2]
                     }
                   }
                 ]
